@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-07T01:38:00-08:00",
+  "updated_at": "2026-12-07T10:03:20-08:00",
   "completed_count": 1,
   "total_files": 16,
   "files": [
@@ -21,7 +21,13 @@
       "file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
       "title": "语文知识手册 (《语文知识手册》编写组编) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 7.9,
-      "status": "pending"
+      "status": "in_progress",
+      "completed_batches": [
+        "第1章 现代汉语语法",
+        "第2章 修辞",
+        "第3章 逻辑（概念/判断/归纳推理）"
+      ],
+      "entries": 64
     },
     {
       "order": 3,

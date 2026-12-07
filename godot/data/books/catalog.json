@@ -34,5 +34,11 @@
     "name": "高中语文·学而思知识手册",
     "count": 113,
     "source_tag": "cn_xes_gk_yuwen"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p1",
+    "name": "语文知识手册·语法修辞逻辑",
+    "count": 64,
+    "source_tag": "cn_bianxiezu_yuwen_p1"
   }
 ]
