@@ -1,0 +1,17 @@
+{
+  "updated_at": "2026-12-07T01:38:00-08:00",
+  "total_books": 1,
+  "total_entries": 113,
+  "books": [
+    {
+      "id": "cn_xes_gk_yuwen",
+      "name": "高中语文·学而思知识手册",
+      "source_pdf": "学而思-希望学-高中语文知识手册 (学而思)",
+      "drive_file_id": "1eZVyLghzPb_qZL46VKOgq74jB7WNviBn",
+      "count": 113,
+      "csv_path": "wordbooks/chinese/cn_xes_gk_yuwen.csv",
+      "godot_json_path": "godot/data/books/cn_xes_gk_yuwen.json",
+      "csv_bytes": 21213
+    }
+  ]
+}
