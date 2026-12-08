@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T10:03:20-08:00",
-  "total_books": 2,
-  "total_entries": 177,
+  "updated_at": "2026-12-07T18:02:00-08:00",
+  "total_books": 3,
+  "total_entries": 241,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -22,6 +22,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p1.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p1.json",
       "csv_bytes": 17461
+    },
+    {
+      "id": "cn_lixilan_zx_yuwen_p1",
+      "name": "中学语文基础知识·阅读与语体文",
+      "source_pdf": "中学基础知识手册 语文 (李锡澜编写) 第一部分·一至二（P1-P68）",
+      "drive_file_id": "18y93TAby3miWOibQYJRcVcoAWR6nYov4",
+      "count": 64,
+      "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p1.csv",
+      "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p1.json",
+      "csv_bytes": 14016
     }
   ]
 }

@@ -40,5 +40,11 @@
     "name": "语文知识手册·语法修辞逻辑",
     "count": 64,
     "source_tag": "cn_bianxiezu_yuwen_p1"
+  },
+  {
+    "id": "cn_lixilan_zx_yuwen_p1",
+    "name": "中学语文基础知识·阅读与语体文",
+    "count": 64,
+    "source_tag": "cn_lixilan_zx_yuwen_p1"
   }
 ]

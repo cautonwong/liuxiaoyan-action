@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-07T10:03:20-08:00",
+  "updated_at": "2026-12-07T18:02:00-08:00",
   "completed_count": 1,
   "total_files": 16,
   "files": [
@@ -35,7 +35,12 @@
       "file_id": "18y93TAby3miWOibQYJRcVcoAWR6nYov4",
       "title": "中学基础知识手册 语文 (李锡澜编写) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 12.8,
-      "status": "pending"
+      "status": "in_progress",
+      "completed_batches": [
+        "第一部分·第一 有关阅读的说明（P3-P15）",
+        "第一部分·第二 怎样阅读语体文（P16-P68：词语/语法/修辞/结构）"
+      ],
+      "entries": 64
     },
     {
       "order": 4,
