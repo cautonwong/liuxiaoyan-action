@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T04:18:20-08:00",
-  "total_books": 10,
-  "total_entries": 553,
+  "updated_at": "2026-12-08T05:18:40-08:00",
+  "total_books": 11,
+  "total_entries": 574,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -102,6 +102,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p2.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p2.json",
       "csv_bytes": 7334
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p3",
+      "name": "语文知识手册·古汉语字词精辨",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第7章·一至六节（古汉语字词 P170-P193）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 21,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p3.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p3.json",
+      "csv_bytes": 6253
     }
   ]
 }

@@ -88,5 +88,11 @@
     "name": "语文知识手册·成语与词义辨析",
     "count": 23,
     "source_tag": "cn_bianxiezu_yuwen_p2"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3",
+    "name": "语文知识手册·古汉语字词精辨",
+    "count": 21,
+    "source_tag": "cn_bianxiezu_yuwen_p3"
   }
 ]

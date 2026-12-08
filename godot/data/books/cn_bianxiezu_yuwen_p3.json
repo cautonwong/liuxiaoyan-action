@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0001",
+    "word": "古汉语联绵字与拆字误区",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "“蒙笼/朦胧/礞眬”“匍匐/扶伏”皆为联绵字异写。",
+    "translation": "第七章·第一节 单音词和复音词",
+    "meaning": "联绵字是双音单纯词，多具双声（倜傥/仿佛）或叠韵（徘徊/彷徨）关系，两字只标音不可拆解。如《史记》“沐猴而冠”的“沐猴”与“母猴”皆为“猕猴”一音之转，切忌拆解为“沐浴之猴”。",
+    "frequency": 1,
+    "phonetic": "lián mián zì"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0002",
+    "word": "古汉语常见词头与词尾",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "叠字（古称重言）如昭昭、赫赫、侃侃、关关多用于摹态拟声。",
+    "translation": "第七章·第一节 单音词和复音词",
+    "meaning": "常见词头：有（有忡/有苗）、阿（阿蒙/阿母/阿爷）；常见词尾：然（庞然/慭慭然）、焉（勃焉/忽焉）、乎（郁乎苍苍）、尔（率尔）、如（晏如）。",
+    "frequency": 1,
+    "phonetic": "cí tóu cí wěi"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0003",
+    "word": "易误为双音词的古汉语连用单音词",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "如《战国策》“今齐地方千里”意为土地方圆千里。",
+    "translation": "第七章·第一节 单音词和复音词",
+    "meaning": "古汉语中两个单音词连用不可按现代双音词望文生义：身体=亲身实践（身体力行）；妻子=妻子和子女；地方=土地方圆（地方千里）；首领=头和颈；指示=指给…看（请指示王）；寻常=八尺与十六尺。",
+    "frequency": 1,
+    "phonetic": "gǔ jīn dān shuāng yīn"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0004",
+    "word": "古汉语偏义复词经典例证",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "“国家”在后世也由“国与家”演变为偏义专指“国”。",
+    "translation": "第七章·第一节 单音词和复音词",
+    "meaning": "由两个意义对立或并列的字组成，但只取一字之义、另一字陪衬：缓急（偏“急”：缓急无可使者）；异同（偏“异”：陟罚臧否，不宜异同）；作息（偏“作”：昼夜勤作息）；市朝（偏“市”：过市朝者）。",
+    "frequency": 1,
+    "phonetic": "piān yì fù cí"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0005",
+    "word": "古今异义（完全不同）高频词（上）",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "现代成语如“走马观花”“去留”“苟且偷安”“乖僻”仍保留古义。",
+    "translation": "第七章·第二节 古今词义差异",
+    "meaning": "走=跑（弃甲曳兵而走）；去=离开（逝将去女）；偷=苟且马虎（不偷于农）；稍=渐渐（稍夺之权）；完=完整（出入无完裙）；乖=违背不顺（上下乖离）。",
+    "frequency": 1,
+    "phonetic": "gǔ jīn yì yì"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0006",
+    "word": "古今异义（完全不同）高频词（下）",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "另有：好=貌美（是女子不好）；告诉=诉说痛苦冤屈（欲苟顺私情，则告诉不许）。",
+    "translation": "第七章·第二节 古今词义差异",
+    "meaning": "快=愉快高兴（快意当前）；卑鄙=地位低微见识浅陋（先帝不以臣卑鄙）；封建=封国土建诸侯（分封制）；交通=勾结（交通王侯）；劝=勉励鼓励（《劝学》）；购=悬赏重金收买（高祖购求布千金）。",
+    "frequency": 1,
+    "phonetic": "gǔ jīn yì yì"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0007",
+    "word": "古今词义有同有异高频词",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "另有：祥=吉凶预兆（非专指吉利）；恶=丑（美之反面）；少=略微（太后之色少解）。",
+    "translation": "第七章·第二节 古今词义差异",
+    "meaning": "谒=拜见，古又指告诉/请/名帖；报=告知/报答，古又指判决/答复；爱=喜爱，古又指吝惜舍不得（臣不敢爱死）；假=不真，古又指代理/副职（以吴叔为假王）；仅=只，唐诗常表“将近/差不多”（山城仅百层）；取=拿，唐宋诗词常作动词后助词（留取丹心照汗青）。",
+    "frequency": 1,
+    "phonetic": "gǔ jīn tóng yì"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0008",
+    "word": "古汉语同义词辨析：疾 vs 病、士 vs 卒",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "同理：筵（铺底下的席）vs 席（铺在筵上面坐的席）。",
+    "translation": "第七章·第三节 古汉语同义词",
+    "meaning": "泛称则同，特指则异：先秦“疾”是一般的轻病，“病”是重病（《左传》“余病矣”“公疾病”）；先秦车战“士”是战车上的甲士，“卒”是步兵（春秋一乘甲士3人、步兵72人）。",
+    "frequency": 1,
+    "phonetic": "jí yǔ bìng"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0009",
+    "word": "古汉语同义词辨析：征、辟、召",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "“告”是一般告知，“诉（愬）”专指诉说痛苦冤屈。",
+    "translation": "第七章·第三节 古汉语同义词",
+    "meaning": "皆有“上召下”之意，但层级有别：“征”是朝廷/天子征召授官；“辟”是三公以下官府征召（如张衡“连辟公府，不就”）；“召”使用范围最广，朝廷、官府及一般上对下召唤皆可用。",
+    "frequency": 1,
+    "phonetic": "zhēng pì zhào"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0010",
+    "word": "古汉语同义词辨析：领、颈、项 与 五种红色",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "记住“前颈后项、绛深红浅”。",
+    "translation": "第七章·第三节 古汉语同义词",
+    "meaning": "“领”是脖子统称，“颈”是脖子前部（刎颈之交不可说刎领），“项”是脖子后部（项背相望）。古代五种红色由深到浅次序为：绛（深红）> 朱（大红）> 赤（浅于朱）> 丹（丹砂红）> 红（浅红）。",
+    "frequency": 1,
+    "phonetic": "lǐng jǐng xiàng"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0011",
+    "word": "古汉语同义词辨析：视 vs 见、听 vs 闻",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "严格而言动作词与结果词在古汉语中并非等义词。",
+    "translation": "第七章·第三节 古汉语同义词",
+    "meaning": "“视”是看（动作），“见”是看见（结果）；“听”是听（动作），“闻”是听见（结果）。故《礼记·大学》有“视而不见，听而不闻”。",
+    "frequency": 1,
+    "phonetic": "shì jiàn tīng wén"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0012",
+    "word": "古汉语同义词辨析：畏 vs 惧、耻 vs 辱",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "另有“适”一般不用于主语前，而“会”（正巧）常用于主语前。",
+    "translation": "第七章·第三节 古汉语同义词",
+    "meaning": "“畏”常带宾语，不带宾语时常含被动（后生可畏）；“惧”多不带宾语，带宾语时常作使动（奈何以死惧之=使之惧）。作动词时，“辱”是辱没/侮辱，“耻”是意动“以……为耻”（不耻下问）。",
+    "frequency": 1,
+    "phonetic": "wèi jù chǐ rǔ"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0013",
+    "word": "古汉语同义词辨析：征 vs 伐、怨 vs 恨",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "另有第二人称：“若”为一般称呼，“汝/尔”常带轻视或憎恶色彩。",
+    "translation": "第七章·第三节 古汉语同义词",
+    "meaning": "“征”含褒义，指上伐下、有道伐无道；“伐”为中性词，指公开军事进攻。“怨”在古汉语中程度重，指仇恨或埋怨；“恨”在古汉语中程度轻，多指遗憾（恨相知晚也）或悔恨。",
+    "frequency": 1,
+    "phonetic": "zhēng fá yuàn hèn"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0014",
+    "word": "古汉语反义对应：进退 vs 出入",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "阅读古籍须注意词义系统内部对立关系。",
+    "translation": "第七章·第三节 古汉语同义词",
+    "meaning": "现代“进”与“入”常混用，但古汉语“进”的反面是“退”，“入”的反面是“出”（《左传》“能进不能退”）；表示进去/进来，古代只说“入”不说“进”。",
+    "frequency": 1,
+    "phonetic": "jìn yǔ rù"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0015",
+    "word": "汉字六书与造字/用字区分",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "转注有创造新字的倾向，假借则限制新字增殖。",
+    "translation": "第七章·第四节 汉字的构成",
+    "meaning": "象形（日月）、指事（上下、刃本末）、会意（武=止戈、信=人言、休、祭）、形声（江河）四种为造字法；转注（同义互训如考老、邦国）与假借（纯借音如汝/其/所/焉，久假不归如草/颂）两种为用字法。",
+    "frequency": 1,
+    "phonetic": "liù shū"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0016",
+    "word": "高频易混形似偏旁辨析（上）",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "另有：束（束缚：速/整）vs 朿（芒刺：刺/策/棘/枣）。",
+    "translation": "第七章·第五节 字形辨似",
+    "meaning": "卩（符节：却/卸/印）vs 右阝（邑/城邦：邦/郡/邻）；厂（山崖：厉/厌）vs 广（房屋：府/库/廉）；廴（引申：延/建）vs 辶（行走：道/远）；礻（示部与祭祀有关：福/祈/礼）vs 衤（衣部：袍/袖/补）。",
+    "frequency": 1,
+    "phonetic": "xíng sì piān páng"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0017",
+    "word": "高频易混形似偏旁辨析（下）",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "辨清形旁本义即可彻底消灭形近错别字。",
+    "translation": "第七章·第五节 字形辨似",
+    "meaning": "戊（天干第五：威/盛）、戌（地支十一）、戍（防守：蔑）、戎（兵器）；己（自己）、已（已经）、巳（地支第六）；攵（同攴pū，敲打：教/敏）vs 欠（哈欠/欠缺：歌/欧）；冖（覆盖：幂/冠）vs 宀（房屋：家/室/宿）。",
+    "frequency": 1,
+    "phonetic": "xíng sì piān páng"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0018",
+    "word": "古汉语本义与引申义：年、理、习、课",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "掌握本义即可提纲挈领贯通一词多义。",
+    "translation": "第七章·第六节 本义、引申义",
+    "meaning": "年：本义禾成熟（古禾一年一熟）→年岁；理：本义治玉→治理→条理道理；习：本义雏鸟屡次飞→复习学习→习惯；课：本义试验考核（课群臣）→功课课程。",
+    "frequency": 1,
+    "phonetic": "běn yì yǐn shēn"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0019",
+    "word": "古汉语本义与引申义：兵、亡、朝",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "引申义有时会伴随变调（如长短cháng→长辈zhǎng）。",
+    "translation": "第七章·第六节 本义、引申义",
+    "meaning": "兵：本义武器（兵甲器备）→执武器之战士→军队→军事（兵者国之大事）；亡：本义逃跑（今亡亦死）→死亡灭亡→丢失；朝：本义早晨（朝饮木兰）→朝见朝拜→朝廷→朝代。",
+    "frequency": 1,
+    "phonetic": "bīng wáng cháo"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0020",
+    "word": "古汉语本义与引申义：发、道、谢",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "“多谢后世人”之“谢”意为告诫/告诉，非感谢。",
+    "translation": "第七章·第六节 本义、引申义",
+    "meaning": "发：本义发射箭（百发百中）→出发（朝发白帝）→派遣→散发→发动/发露；道：本义道路→途径办法→道理规律；谢：本义辞去告辞（谢家来贵门）→告诉→道歉→感谢→衰退凋谢。",
+    "frequency": 1,
+    "phonetic": "fā dào xiè"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p3_0021",
+    "word": "古汉语本义与引申义：间、内",
+    "pack": "cn_bianxiezu_yuwen_p3",
+    "example": "“间”作动词或隙缝义常读去声 jiàn。",
+    "translation": "第七章·第六节 本义、引申义",
+    "meaning": "间（本作閒）：本义门缝间隙→中间→参与（又何间焉）→离间→小路（从郦山下道芷阳间行）→暗中（间令吴广）→病愈（病间）；内：本义纳/接纳（恶内诸侯客）→放进→内外之“内”。",
+    "frequency": 1,
+    "phonetic": "jiān yǔ nèi"
+  }
+]
