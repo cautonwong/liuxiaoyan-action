@@ -100,5 +100,11 @@
     "name": "语文知识手册·诗词格律精要",
     "count": 27,
     "source_tag": "cn_bianxiezu_yuwen_p4"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p5",
+    "name": "语文知识手册·古代历法与官制常识",
+    "count": 24,
+    "source_tag": "cn_bianxiezu_yuwen_p5"
   }
 ]

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T14:17:17Z",
-  "total_books": 12,
-  "total_entries": 601,
+  "updated_at": "2026-12-08T15:53:34Z",
+  "total_books": 13,
+  "total_entries": 625,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -122,6 +122,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p4.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p4.json",
       "csv_bytes": 13607
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p5",
+      "name": "语文知识手册·古代历法与官制常识",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第10章·第一至二节（古代历法/官制 P274-P287）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 24,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p5.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p5.json",
+      "csv_bytes": 13362
     }
   ]
 }
