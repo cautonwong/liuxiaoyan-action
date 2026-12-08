@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T16:25:34Z",
-  "total_books": 14,
-  "total_entries": 647,
+  "updated_at": "2026-12-08T17:26:49Z",
+  "total_books": 15,
+  "total_entries": 665,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -142,6 +142,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p6.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p6.json",
       "csv_bytes": 12241
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p7",
+      "name": "语文知识手册·古代刑法衣食住行与姓名",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第10章·第六至八节（刑法/衣食住行/姓名称呼 P300-P311）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 18,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p7.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p7.json",
+      "csv_bytes": 10466
     }
   ]
 }
