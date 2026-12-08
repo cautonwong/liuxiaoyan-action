@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T21:17:33Z",
-  "total_books": 19,
-  "total_entries": 720,
+  "updated_at": "2026-12-08T22:36:45Z",
+  "total_books": 20,
+  "total_entries": 737,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -192,6 +192,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p11.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p11.json",
       "csv_bytes": 7751
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p12",
+      "name": "语文知识手册·唐宋作家作品精要（上）",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第12章·唐代与北宋作家作品（王勃/李白/杜甫/白居易/韩柳/杜牧/范仲淹/欧阳修/王安石/司马光/苏轼/沈括/黄庭坚 P368-P383）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 17,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p12.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p12.json",
+      "csv_bytes": 10207
     }
   ]
 }
