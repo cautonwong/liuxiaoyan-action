@@ -1,0 +1,472 @@
+[
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0001",
+    "word": "多音字辨析：堡（bǎo / bǔ / pù）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以词定音",
+    "translation": "",
+    "meaning": "堡垒 bǎo；堡子/吴堡 bǔ（多用于地名）；十里堡 pù（驿站/地名）。",
+    "frequency": 1,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0002",
+    "word": "多音字辨析：削（xuē / xiāo）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "合成词 vs 单音动词",
+    "translation": "",
+    "meaning": "合成词读 xuē（剥削、瘦削、削足适履）；单独作动词读 xiāo（削铅笔、削苹果）。",
+    "frequency": 2,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0003",
+    "word": "多音字辨析：薄（báo / bó / bò）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "口语 vs 书面 vs 专名",
+    "translation": "",
+    "meaning": "单用/口语形容厚度读 báo（薄脆、薄片）；书面合成词读 bó（薄礼、薄酒、日薄西山）；“薄荷”专用读 bò。",
+    "frequency": 3,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0004",
+    "word": "多音字辨析：澄清（chéng / dèng）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "中考/高考高频辨音",
+    "translation": "",
+    "meaning": "读 chéng 指清亮（湖水澄清）、弄清楚（澄清事实）或肃清混乱（澄清天下）；读 dèng 指使液体变清（把浑水澄清一下）。",
+    "frequency": 4,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0005",
+    "word": "多音字辨析：处（chǔ / chù）与 创（chuāng / chuàng）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "词性定音",
+    "translation": "",
+    "meaning": "动词读 chǔ（处理、惩处、处心积虑、设身处地、独处）；名词读 chù（到处、处所）。伤痛读 chuāng（创伤、重创、创可贴）；制造读 chuàng（创造）。",
+    "frequency": 5,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0006",
+    "word": "多音字辨析：大夫（dài / dà）与 大王（dà / dài）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "语义定音",
+    "translation": "",
+    "meaning": "大夫：医生读 dài fu，古代官职读 dà fū。大王：行业垄断/擅长者读 dà wáng（石油大王），戏曲/旧小说称国王或强盗首领读 dài wang（山大王）。",
+    "frequency": 6,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0007",
+    "word": "多音字辨析：当时/当年（dāng / dàng）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "语境定音",
+    "translation": "",
+    "meaning": "读 dāng 表示已经过去的某一时间；读 dàng 表示“就在那个时刻/就在那一年”（当天、当年就见效）。",
+    "frequency": 7,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0008",
+    "word": "多音字辨析：叨（dāo / dáo / tāo）与 塞（sāi / sài / sè）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以词定音",
+    "translation": "",
+    "meaning": "叨念/叨唠 dāo，叨咕 dáo，叨光/叨教/叨扰 tāo。塞车/瓶塞 sāi，边塞 sài，堵塞/搪塞/敷衍塞责 sè。",
+    "frequency": 8,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0009",
+    "word": "多音字辨析：称（chèn / chēng）与 券（quàn / xuàn）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "注意：入场券不读 juàn",
+    "translation": "",
+    "meaning": "适合/相当读 chèn（对称、称职、称心）；叫作/赞扬读 chēng（称呼）。票据读 quàn（入场券、国库券）；拱形建筑读 xuàn（拱券）。",
+    "frequency": 9,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0010",
+    "word": "多音字辨析：颤（zhàn / chàn）与 喝（hē / hè）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以词定音",
+    "translation": "",
+    "meaning": "寒颤/颤栗 zhàn；颤抖 chàn。饮用读 hē（喝水）；大声喊叫读 hè（当头棒喝、喝彩、大喝一声、吆喝）。",
+    "frequency": 10,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0011",
+    "word": "多音字辨析：和（hé / hè / huó / huò / hú）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "五音多音字典范",
+    "translation": "",
+    "meaning": "和盘托出 hé；和诗/附和/曲高和寡 hè；和面/和泥 huó；和稀泥/和药 huò；打牌和了 hú。",
+    "frequency": 11,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0012",
+    "word": "多音字辨析：荷（hé / hè）与 哄（hōng / hǒng / hòng）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以义定音",
+    "translation": "",
+    "meaning": "荷花 hé；背负/承受读 hè（荷枪实弹、荷载、负荷、感荷）。许多人同时发声读 hōng（哄堂大笑、哄抬）；骗/逗读 hǒng（哄骗）；吵闹起哄读 hòng（一哄而散）。",
+    "frequency": 12,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0013",
+    "word": "多音字辨析：糊（hū / hú / hù）与 载（zǎi / zài）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以义定音",
+    "translation": "",
+    "meaning": "涂抹读 hū（糊一层泥）；粘/不明白读 hú（糊口、糊涂）；粥状/敷衍读 hù（芝麻糊、糊弄）。年/记录读 zǎi（三年两载、记载）；装载/充满/又读 zài（载歌载舞、怨声载道、下载、文以载道）。",
+    "frequency": 13,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0014",
+    "word": "多音字辨析：夹（gā / jiā / jiá）与 间（jiān / jiàn）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以义定音",
+    "translation": "",
+    "meaning": "夹肢窝 gā；夹击 jiā；双层衣被读 jiá（夹被、夹袄）。中间/空间读 jiān（间架、间不容发）；隔开/缝隙/挑拨读 jiàn（间隔、间或、离间、亲密无间）。",
+    "frequency": 14,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0015",
+    "word": "多音字辨析：监（jiān / jiàn）、渐（jiān / jiàn）与 结果（jiē / jié）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以义定音",
+    "translation": "",
+    "meaning": "监狱 jiān，国子监/监生 jiàn；渐染/东渐入海 jiān，渐渐 jiàn；结果读 jiē 指长出果实，读 jié 指事物发展的最终状态。",
+    "frequency": 15,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0016",
+    "word": "多音字辨析：解（jiě / jiè / xiè）与 尽（jǐn / jìn）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以义定音",
+    "translation": "",
+    "meaning": "解放 jiě；押送/乡试第一读 jiè（押解、解差、解元）；浑身解数 xiè。力求达到最大限度读 jǐn（尽管、尽快、尽量）；完/竭力读 jìn（尽心）。",
+    "frequency": 16,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0017",
+    "word": "多音字辨析：累（léi / lěi / lèi）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "中考/高考高频辨音",
+    "translation": "",
+    "meaning": "读 léi 表接连成串或颓丧（果实累累、累赘）；读 lěi 表累积/牵连（罪行累累、累计、连累、危如累卵、连篇累牍）；读 lèi 表疲乏（劳累）。",
+    "frequency": 17,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0018",
+    "word": "多音字辨析：量（liáng / liàng / liang）与 露（lù / lòu）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "书面 vs 口语定音",
+    "translation": "",
+    "meaning": "测量/丈量 liáng；衡量/限度读 liàng（量体裁衣、量入为出）；轻声读 liang（掂量、估量、思量）。书面读 lù（露骨、披露、藏头露尾）；口语显现读 lòu（露丑、露马脚、露脸、露馅、露一手）。",
+    "frequency": 18,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0019",
+    "word": "多音字辨析：落（luò / là / lào / luō）与 槛（kǎn / jiàn）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以词定音",
+    "translation": "",
+    "meaning": "落笔 luò；遗漏读 là（丢三落四、落在后面）；口语读 lào（落价、落枕）；大大落落 luō。门槛 kǎn；栏杆/囚车读 jiàn（槛车、直栏横槛）。",
+    "frequency": 19,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0020",
+    "word": "多音字辨析：蔓（màn / mán / wàn）与 蒙（mēng / méng / měng）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以词定音",
+    "translation": "",
+    "meaning": "蔓延/蔓草 màn；蔓菁 mán；细长茎读 wàn（顺蔓摸瓜、蔓儿）。欺骗/昏迷读 mēng（蒙骗、蒙头转向、蒙蒙亮）；覆盖/遭受读 méng（蒙难、蒙蔽、蒙蒙细雨）；内蒙古 měng。",
+    "frequency": 20,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0021",
+    "word": "多音字辨析：靡（mí / mǐ）与 抹（mǒ / mò / mā）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以义定音",
+    "translation": "",
+    "meaning": "浪费读 mí（靡费、奢靡）；倒下/华丽/无读 mǐ（靡靡之音、所向披靡、靡丽）。涂/擦读 mǒ（抹黑、抹杀）；绕/涂灰读 mò（转弯抹角）；擦拭读 mā（抹布、抹脸）。",
+    "frequency": 21,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0022",
+    "word": "多音字辨析：炮（páo / pào / bāo）与 缪（miù / móu / Miào）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以词定音",
+    "translation": "",
+    "meaning": "炮烙/炮制 páo；炮击 pào；爆炒读 bāo（炮羊肉）。纰缪 miù；未雨绸缪 móu；姓氏读 Miào。",
+    "frequency": 22,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0023",
+    "word": "多音字辨析：朴（pǔ / pò / pō / Piáo）与 劲（jìng / jìn）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "词性定音",
+    "translation": "",
+    "meaning": "朴素/朴学 pǔ；朴树/朴硝 pò；朴刀 pō；姓氏读 Piáo。形容词强健有力读 jìng（强劲、刚劲、劲旅）；名词力气读 jìn（使劲）。",
+    "frequency": 23,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0024",
+    "word": "多音字辨析：强（qiáng / qiǎng / jiàng）与 遂（suì / suí）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "特例牢记：半身不遂 suí",
+    "translation": "",
+    "meaning": "强烈 qiáng；勉强/强人所难/牵强 qiǎng；倔强 jiàng。顺心/成功读 suì（抢劫未遂、遂心）；唯独“半身不遂”读 suí。",
+    "frequency": 24,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0025",
+    "word": "多音字辨析：禁（jīn / jìn）、轧（yà / zhá / gá）与 壳（qiào / ké）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以词定音",
+    "translation": "",
+    "meaning": "承受读 jīn（情不自禁、弱不禁风），制止读 jìn（禁止）。倾轧 yà，轧钢 zhá，轧账 gá（方言）。书面读 qiào（躯壳、地壳、金蝉脱壳），口语读 ké（外壳）。",
+    "frequency": 25,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0026",
+    "word": "多音字辨析：当（dāng / dàng）与 鲜（xiān / xiǎn）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以义定音",
+    "translation": "",
+    "meaning": "面对/充当读 dāng（锐不可当、独当一面、螳臂当车、罚不当罪）；当作/合适读 dàng（安步当车）。新鲜/常见读 xiān（屡见不鲜）；少读 xiǎn（鲜为人知、寡廉鲜耻）。",
+    "frequency": 26,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0027",
+    "word": "多音字辨析：宿（sù / xiǔ / xiù）与 帖（tiē / tiě / tiè）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "三音多音字典范",
+    "translation": "",
+    "meaning": "住宿/旧有读 sù（宿舍、宿命）；计夜量词读 xiǔ（三天两宿）；星官读 xiù（星宿）。顺服/妥当读 tiē（妥帖、帖切）；柬帖/便条读 tiě（请帖、帖子）；临摹范本读 tiè（字帖、碑帖）。",
+    "frequency": 27,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0028",
+    "word": "多音字辨析：场（chǎng / cháng）、幢（zhuàng / chuáng）与 晕（yūn / yùn）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以词定音",
+    "translation": "",
+    "meaning": "文体活动读 chǎng（一场球赛），事情经过读 cháng（一场大战）；楼房量词读 zhuàng（一幢楼房），摇曳晃动读 chuáng（灯影幢幢）；昏迷读 yūn（晕头转向、晕厥），光圈/头昏读 yùn（日晕、晕车）。",
+    "frequency": 28,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0029",
+    "word": "多音字辨析：熨（yùn / yù）、拗（niù / ǎo / ào）与 贾（gǔ / jià / Jiǎ）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "以词定音",
+    "translation": "",
+    "meaning": "熨斗 yùn，熨帖 yù；执拗 niù，拗断 ǎo，拗口 ào；商贾/直言贾祸 gǔ，善贾而沽 jià，姓氏 Jiǎ。",
+    "frequency": 29,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0030",
+    "word": "多音字辨析：见（jiàn / xiàn）、着（zhuó / zháo / zhāo / zhe）与 琢磨（zhuó mó / zuó mo）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "高频易混双音词",
+    "translation": "",
+    "meaning": "捉襟见肘/瑕瑜互见 jiàn，图穷匕见 xiàn（通“现”）。着落/着手/着陆 zhuó，着慌/着急 zháo，着数 zhāo。琢磨读 zhuó mó 指雕刻打磨或加工文章；读 zuó mo 指思索考虑。",
+    "frequency": 30,
+    "phonetic": "语音·多音字辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0031",
+    "word": "惯用语的四大结构类型与拆分特点",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "区别于不可拆分的成语",
+    "translation": "",
+    "meaning": "多为三字口语短语，分动宾式（跑龙套、钻空子、炒鱿鱼、泼冷水、穿小鞋）、偏正式（半吊子、醋坛子、定心丸、白眼狼）、并列式（鸡毛蒜皮、吹胡子瞪眼）和主谓式（鬼推磨、耳朵软）；动宾式可拆开插入成分（如“炒了他的鱿鱼”）。",
+    "frequency": 31,
+    "phonetic": "词语·熟语"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0032",
+    "word": "歇后语的三大创制方式",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "民俗与口语修辞",
+    "translation": "",
+    "meaning": "前部分比喻引申、后部分点明真意，创制方式有三：①谐音双关（孔夫子搬家——尽是书/输；外甥打灯笼——照舅/旧；上鞋不用锥子——针/真好）；②生活常识推理（肉包子打狗——有去无回）；③历史典故引申（周瑜打黄盖——一个愿打，一个愿挨；姜太公钓鱼——愿者上钩）。",
+    "frequency": 32,
+    "phonetic": "词语·熟语"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0033",
+    "word": "常见经典谚语（俗语）精选",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "单独成句，通俗精辟",
+    "translation": "",
+    "meaning": "以固定句子形式传达生活经验与劝诫，如“不打不成交”“枪打出头鸟”“得饶人处且饶人”“好马不吃回头草”“病来如山倒，病去如抽丝”“秀才遇到兵，有理说不清”。",
+    "frequency": 33,
+    "phonetic": "词语·熟语"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0034",
+    "word": "主动句与被动句变换的三大使用条件",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "主动变被动：宾语+被+主语+谓语",
+    "translation": "",
+    "meaning": "①动词必须是及物动词且具支配宾语能力（不能说“办法被有了”）；②动词不能是光杆单动词，须带“了/过”或补语/宾语（他被我说服了）；③否定副词、时间副词或能愿动词必须放在“被”字前面（能被我们吃掉，不可说“被我们能吃掉”）。",
+    "frequency": 34,
+    "phonetic": "句子·句式变换"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0035",
+    "word": "肯定句、否定句与双重否定句的语气强弱",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "例：刮起的沙也不多 < 也很少 < 无一不是",
+    "translation": "",
+    "meaning": "表达同一意思时，语气由弱到强为：否定句 < 肯定句 < 双重否定句（如“全是”弱于“无一不是”）。注意：双重否定表肯定（形式仍属否定句），三重否定表否定。",
+    "frequency": 35,
+    "phonetic": "句子·句式变换"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0036",
+    "word": "自带否定意味词的“否定失当”陷阱",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "中考/高考病句高频陷阱",
+    "translation": "",
+    "meaning": "“避免、忘、防止、否认、禁止、忌”等词本身已含“设法阻止”之意，其后再加否定词“不”会把原意说反（如“防止交通事故不再发生”应删去“不”）。",
+    "frequency": 36,
+    "phonetic": "句子·句式变换"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0037",
+    "word": "陈述句与反问句互换规则",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "反问句语气比陈述句更肯定强烈",
+    "translation": "",
+    "meaning": "陈述变反问：①加反问词（难道…吗/怎么…呢）；②将原句肯否定反过来，加问号。反问变陈述：去反问词与问号，原句无否定词则添否定词，原句有否定词则删否定词，句末改句号。",
+    "frequency": 37,
+    "phonetic": "句子·句式变换"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0038",
+    "word": "常式句与变式句的三种倒装类型",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "倒装兼具强调与补充效果",
+    "translation": "",
+    "meaning": "变式句为突出某成分而打破常规语序，常见三种：①主谓倒装（起来，不愿做奴隶的人们！）；②状语前置（龇牙咧嘴地，你笑什么啊？）；③定语后置（他们应该有新的生活，为我们所未经生活过的）。",
+    "frequency": 38,
+    "phonetic": "句子·句式变换"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0039",
+    "word": "长句与短句互换的操作步骤",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "长句严密精确，短句明快有力",
+    "translation": "",
+    "meaning": "长句变短句：先提取主干独立成句，再把复杂定语、状语或并列成分拆成若干短分句按逻辑排列。短句变长句：先确定一个主要句为主干，再把其余短句化为定语或状语融入主干。",
+    "frequency": 39,
+    "phonetic": "句子·句式变换"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0040",
+    "word": "整句与散句互换技巧",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "句式变换四原则：不改原意、不增删内容、可调虚词、顺逻辑",
+    "translation": "",
+    "meaning": "整句指结构相同/相似、字数大体相等的排比/对偶/对比/反复句，节奏鲜明；散句长短不一、活泼自然。散变整须找相似点划类归一、统一句式结构；整变散则打破重复框架、合并精简。",
+    "frequency": 40,
+    "phonetic": "句子·句式变换"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0041",
+    "word": "病句类型一：语序不当的四种常见情形",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "语序是汉语核心语法手段",
+    "translation": "",
+    "meaning": "①定语位置不当造成歧义（“许多首长的新指示”应为“首长的许多新指示”）；②状语次序错乱；③定语与状语位置混置（“细腻而深刻地抒发思想感情”或“抒发细腻而深刻的思想感情”）；④复句关联词位置错误。",
+    "frequency": 41,
+    "phonetic": "句子·病句辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0042",
+    "word": "复句关联词语位置的黄金判断规则",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "主同在后，主异在前",
+    "translation": "",
+    "meaning": "复句中两个分句主语一致时，关联词放在主语后面；两个分句主语不一致时，关联词放在第一个主语前面（如“你如果不能实事求是，我们的事业就会受损”应把“如果”移到“你”前）。",
+    "frequency": 42,
+    "phonetic": "句子·病句辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0043",
+    "word": "病句类型二：搭配不当的五种常见情形",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "提主干、看并列、查两面",
+    "translation": "",
+    "meaning": "①主谓搭配不当（病情不能“治愈”，应改“疾病”）；②动宾搭配不当（“聚集”不能配“队伍”，应配“人才”）；③主宾搭配不当（“最后一天的劳动是…一天”应删“的劳动”）；④修饰语与中心语搭配不当（“广泛地交换意见”非“广泛的意见”）；⑤一面与两面照应失当。",
+    "frequency": 43,
+    "phonetic": "句子·病句辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0044",
+    "word": "一面与两面搭配不当及并列短语搭配检查",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "病句高频失分点",
+    "translation": "",
+    "meaning": "前文出现两面词（白眼与青眼、能否、是否、高低）时，后文须用两面词呼应（“温暖”应改“冷暖”）；遇并列短语（如“培养和提高师资水平”）须逐一配对检查，“培养”不能配“水平”。",
+    "frequency": 44,
+    "phonetic": "句子·病句辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0045",
+    "word": "病句类型三：成分残缺（缺主语/谓语/宾语）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "压缩主干一眼识别残缺",
+    "translation": "",
+    "meaning": "①缺主语：滥用介词掩盖主语（“从这一件小事中，说明了一个大问题”应删“从…中”）；②缺谓语（“这些角色不同类型”应加“属于”）；③缺宾语中心语（“走上机械化、规模化”句末应加“的道路”）。",
+    "frequency": 45,
+    "phonetic": "句子·病句辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0046",
+    "word": "病句类型三：成分赘余（主/谓/宾/定/状/补重复）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "留意文言词/合成词隐含语义",
+    "translation": "",
+    "meaning": "常见语义重复：①定语赘余（“无声的潜台词”删“无声的”）；②状语赘余（“多次反复”删其一）；③补语赘余（“略加删改一些”删“略加”或“一些”）；④谓语/宾语赘余（“正在进行打印”删“进行”；“指出‘…’的指示”删“的指示”）。",
+    "frequency": 46,
+    "phonetic": "句子·病句辨析"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1_0047",
+    "word": "病句类型四：结构混乱（句式杂糅与偷换主语）",
+    "pack": "cn_caoweinian_cz_yuwen_p1",
+    "example": "看清每一分句的主语与句式边界",
+    "translation": "",
+    "meaning": "①句式杂糅：两套句式硬揉在一起（如“那怎么能有好成绩是可想而知的”杂糅了反问句与判断句）；②偷换主语：前分句主语为甲，后分句暗中省略了乙作主语导致搭配错乱（“一席话深深触动了小明的心，久久不能平静”应在后句加“使”或补主语）。",
+    "frequency": 47,
+    "phonetic": "句子·病句辨析"
+  }
+]

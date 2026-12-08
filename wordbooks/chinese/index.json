@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T18:47:00-08:00",
-  "total_books": 4,
-  "total_entries": 323,
+  "updated_at": "2026-12-07T21:39:00-08:00",
+  "total_books": 5,
+  "total_entries": 370,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -42,6 +42,16 @@
       "csv_path": "wordbooks/chinese/cn_caoweinian_gz_yuwen_p1.csv",
       "godot_json_path": "godot/data/books/cn_caoweinian_gz_yuwen_p1.json",
       "csv_bytes": 19351
+    },
+    {
+      "id": "cn_caoweinian_cz_yuwen_p1",
+      "name": "初中语文基础知识·多音字句式与病句",
+      "source_pdf": "初中语文基础知识手册 (魏新磊/曹慰年主编) 第一部分·一至四（P1-P70）",
+      "drive_file_id": "1B3tX_B53AS0S_V4wEzyujii9QOkLzqu4",
+      "count": 47,
+      "csv_path": "wordbooks/chinese/cn_caoweinian_cz_yuwen_p1.csv",
+      "godot_json_path": "godot/data/books/cn_caoweinian_cz_yuwen_p1.json",
+      "csv_bytes": 13273
     }
   ]
 }

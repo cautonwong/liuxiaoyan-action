@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-07T18:47:00-08:00",
+  "updated_at": "2026-12-07T21:39:00-08:00",
   "completed_count": 1,
   "total_files": 16,
   "files": [
@@ -63,7 +63,13 @@
       "file_id": "1B3tX_B53AS0S_V4wEzyujii9QOkLzqu4",
       "title": "初中语文基础知识手册 (曹慰年主编, 魏新磊主编 , 王荣[等]编写, 魏新磊, 王荣, 卢秋轶, 孙连玉) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 14.4,
-      "status": "pending"
+      "status": "in_progress",
+      "completed_batches": [
+        "第一部分·一 语音（30组多音字深度辨析）",
+        "第一部分·三 词语（惯用语/歇后语/谚语精选）",
+        "第一部分·四 句子（句式变换规则与常见病句四大类型）"
+      ],
+      "entries": 47
     },
     {
       "order": 6,

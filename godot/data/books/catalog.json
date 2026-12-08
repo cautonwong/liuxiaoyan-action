@@ -52,5 +52,11 @@
     "name": "高中语文基础知识·语音汉字词语复句",
     "count": 82,
     "source_tag": "cn_caoweinian_gz_yuwen_p1"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p1",
+    "name": "初中语文基础知识·多音字句式与病句",
+    "count": 47,
+    "source_tag": "cn_caoweinian_cz_yuwen_p1"
   }
 ]
