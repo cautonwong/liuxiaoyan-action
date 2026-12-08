@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T20:00:08Z",
-  "total_books": 17,
-  "total_entries": 693,
+  "updated_at": "2026-12-08T20:54:36Z",
+  "total_books": 18,
+  "total_entries": 707,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -172,6 +172,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p9.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p9.json",
       "csv_bytes": 8533
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p10",
+      "name": "语文知识手册·先秦作家作品精要",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第12章·先秦作家作品（诗经/诸子/先秦史传/屈原/吕氏春秋 P339-P353）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 14,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p10.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p10.json",
+      "csv_bytes": 8537
     }
   ]
 }
