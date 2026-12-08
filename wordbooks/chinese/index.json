@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T20:54:36Z",
-  "total_books": 18,
-  "total_entries": 707,
+  "updated_at": "2026-12-08T21:17:33Z",
+  "total_books": 19,
+  "total_entries": 720,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -182,6 +182,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p10.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p10.json",
       "csv_bytes": 8537
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p11",
+      "name": "语文知识手册·两汉魏晋南北朝作家作品",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第12章·两汉魏晋南北朝作家作品（贾谊/王充/司马迁/班固/乐府/三曹建安/诸葛亮/陶渊明/范晔/陈寿/郦道元 P354-P368）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 13,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p11.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p11.json",
+      "csv_bytes": 7751
     }
   ]
 }
