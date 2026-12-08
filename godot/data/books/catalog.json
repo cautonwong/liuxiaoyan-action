@@ -106,5 +106,11 @@
     "name": "语文知识手册·古代历法与官制常识",
     "count": 24,
     "source_tag": "cn_bianxiezu_yuwen_p5"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p6",
+    "name": "语文知识手册·古代地理学校与科举",
+    "count": 22,
+    "source_tag": "cn_bianxiezu_yuwen_p6"
   }
 ]

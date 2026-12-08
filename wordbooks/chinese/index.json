@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T15:53:34Z",
-  "total_books": 13,
-  "total_entries": 625,
+  "updated_at": "2026-12-08T16:25:34Z",
+  "total_books": 14,
+  "total_entries": 647,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -132,6 +132,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p5.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p5.json",
       "csv_bytes": 13362
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p6",
+      "name": "语文知识手册·古代地理学校与科举",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第10章·品阶勋爵及第三至五节（地理/学校/科举 P288-P299）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 22,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p6.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p6.json",
+      "csv_bytes": 12241
     }
   ]
 }
