@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T18:38:26Z",
-  "total_books": 16,
-  "total_entries": 680,
+  "updated_at": "2026-12-08T20:00:08Z",
+  "total_books": 17,
+  "total_entries": 693,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -162,6 +162,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p8.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p8.json",
       "csv_bytes": 10162
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p9",
+      "name": "语文知识手册·古籍工具书与检字法",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第11章 工具书的使用（字典词典/目录索引/类书政书/检字法 P326-P338）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 13,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p9.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p9.json",
+      "csv_bytes": 8533
     }
   ]
 }

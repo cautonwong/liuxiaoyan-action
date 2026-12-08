@@ -124,5 +124,11 @@
     "name": "语文知识手册·古代诗文体裁与经史子集",
     "count": 15,
     "source_tag": "cn_bianxiezu_yuwen_p8"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p9",
+    "name": "语文知识手册·古籍工具书与检字法",
+    "count": 13,
+    "source_tag": "cn_bianxiezu_yuwen_p9"
   }
 ]
