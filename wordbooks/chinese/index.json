@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T18:02:00-08:00",
-  "total_books": 3,
-  "total_entries": 241,
+  "updated_at": "2026-12-07T18:47:00-08:00",
+  "total_books": 4,
+  "total_entries": 323,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -32,6 +32,16 @@
       "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p1.csv",
       "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p1.json",
       "csv_bytes": 14016
+    },
+    {
+      "id": "cn_caoweinian_gz_yuwen_p1",
+      "name": "高中语文基础知识·语音汉字词语复句",
+      "source_pdf": "高中语文基础知识手册 (曹慰年/白丽主编) 第一部分·一至四（P1-P70）",
+      "drive_file_id": "1RT8ZBlKJiuTWJi0c7nRRM9mxL3UnsvZL",
+      "count": 82,
+      "csv_path": "wordbooks/chinese/cn_caoweinian_gz_yuwen_p1.csv",
+      "godot_json_path": "godot/data/books/cn_caoweinian_gz_yuwen_p1.json",
+      "csv_bytes": 19351
     }
   ]
 }

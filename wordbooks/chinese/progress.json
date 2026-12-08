@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-07T18:02:00-08:00",
+  "updated_at": "2026-12-07T18:47:00-08:00",
   "completed_count": 1,
   "total_files": 16,
   "files": [
@@ -48,7 +48,14 @@
       "file_id": "1RT8ZBlKJiuTWJi0c7nRRM9mxL3UnsvZL",
       "title": "高中语文基础知识手册 (Pdg2Pic, 曹慰年主编) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 14.4,
-      "status": "pending"
+      "status": "in_progress",
+      "completed_batches": [
+        "第一部分·一 语音（拼音/音变/易错字音/多音字/审音表）",
+        "第一部分·二 汉字（六书/高考易错字形/数字用法）",
+        "第一部分·三 词语（词类/近义词/40+音同义异词辨析/熟语/短语）",
+        "第一部分·四 句子（主干/特殊单句/多项定状语/十大复句/句群）"
+      ],
+      "entries": 82
     },
     {
       "order": 5,

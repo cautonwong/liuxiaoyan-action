@@ -46,5 +46,11 @@
     "name": "中学语文基础知识·阅读与语体文",
     "count": 64,
     "source_tag": "cn_lixilan_zx_yuwen_p1"
+  },
+  {
+    "id": "cn_caoweinian_gz_yuwen_p1",
+    "name": "高中语文基础知识·语音汉字词语复句",
+    "count": 82,
+    "source_tag": "cn_caoweinian_gz_yuwen_p1"
   }
 ]
