@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-08T03:58:30-08:00",
+  "updated_at": "2026-12-08T04:18:20-08:00",
   "completed_count": 2,
   "total_files": 16,
   "files": [
@@ -25,9 +25,11 @@
       "completed_batches": [
         "第1章 现代汉语语法",
         "第2章 修辞",
-        "第3章 逻辑（概念/判断/归纳推理）"
+        "第3章 逻辑（概念/判断/归纳推理）",
+        "第4章 成语（结构/来源/修辞/运用与辨析，P78-P85）",
+        "第5章 词义辨析（同义词四维辨析/反义词/词义交叉，P86-P97）"
       ],
-      "entries": 64
+      "entries": 87
     },
     {
       "order": 3,

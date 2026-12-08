@@ -1,0 +1,232 @@
+[
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0001",
+    "word": "成语的三大结构特点",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "如“井底之蛙”非单纯讲蛙，而是喻见识短浅之人。",
+    "translation": "第四章·第一节 什么是成语",
+    "meaning": "①词序固定一般不能变动（事半功倍 vs 事倍功半词序变则义反）；②字眼固定不能随意用同义词替换；③字数原则上不能增减，意义由整体表达而非字面简单相加。",
+    "frequency": 1,
+    "phonetic": "chéng yǔ tè diǎn"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0002",
+    "word": "成语的四大来源",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "出自《战国策》有狐假虎威、画蛇添足、惊弓之鸟等。",
+    "translation": "第四章·第二节 成语的来源",
+    "meaning": "①古代文献（史实概括如围魏救赵/负荆请罪/草木皆兵；寓言神话如愚公移山/叶公好龙/精卫填海/画蛇添足；诗文摘节如一鼓作气/青出于蓝）；②民间口头俗谚（辅车相依/水到渠成）；③外来语（佛经如五体投地/回头是岸，法语如象牙之塔/火中取栗）；④现代新成语。",
+    "frequency": 1,
+    "phonetic": "chéng yǔ lái yuán"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0003",
+    "word": "成语的五种语法结构",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "分辨内部结构有助于准确理解词义和避免语病。",
+    "translation": "第四章·第三节 成语的结构",
+    "meaning": "①主谓结构（精神抖擞/老骥伏枥/愚公移山）；②动宾结构（好为人师/独树一帜/平分秋色）；③偏正结构（前车之鉴/中流砥柱/背道而驰）；④并列结构（天翻地覆/知彼知己/一暴十寒）；⑤兼语结构（有目共睹/放虎归山/点铁成金）。",
+    "frequency": 1,
+    "phonetic": "chéng yǔ jié gòu"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0004",
+    "word": "成语的五大修辞作用",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "恰当选用成语可使文章言简意赅、生动有力。",
+    "translation": "第四章·第四节 成语的修辞作用",
+    "meaning": "①语音美（抑扬顿挫、平仄和谐，如去粗取精/去伪存真/由此及彼/由表及里）；②比喻（中流砥柱/锦上添花/雪中送炭）；③夸张（一目十行/气冲牛斗/垂涎三尺）；④对照（貌合神离/反败为胜/弃旧图新）；⑤讽刺（掩耳盗铃/杯弓蛇影/蚍蜉撼树）。",
+    "frequency": 1,
+    "phonetic": "chéng yǔ xiū cí"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0005",
+    "word": "正确运用成语四原则",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "“欲盖弥彰”中“弥彰”意为更加明显；“讳疾忌医”中“讳”为隐瞒、“忌”为畏惧。",
+    "translation": "第四章·第五节 怎样运用成语",
+    "meaning": "①确切了解整体意义（如脍炙人口/东山再起/骨鲠在喉）；②掌握关键语素义（既往不咎“咎”=责备、偃旗息鼓“偃”=放倒、不卑不亢“亢”=高傲、居心叵测“叵”=不可、责无旁贷“贷”=推卸）；③辨析近义/形近成语与褒贬；④读准字音写准字形。",
+    "frequency": 1,
+    "phonetic": "chéng yǔ yùn yòng"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0006",
+    "word": "成语辨析：一挥而就 vs 一蹴而就",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "注意适用对象与肯定/否定语境差异。",
+    "translation": "第四章·第五节 成语辨析",
+    "meaning": "二者都有“轻易成功”之意，但“一挥而就”的“挥”指挥笔，专用于书画作文敏捷完成，多用于肯定句；“一蹴而就”的“蹴”指踏步，用于艰巨工程或伟大事业，多用于否定句（难以一蹴而就）。",
+    "frequency": 1,
+    "phonetic": "yī huī / yī cù"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0007",
+    "word": "成语辨析：忠心耿耿 vs 耿耿忠心",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "语素换位导致词性与句法功能转换。",
+    "translation": "第四章·第五节 成语辨析",
+    "meaning": "语素相同但词序、结构与句法功能不同：“忠心耿耿”是主谓结构，相当于形容词（前可加“多么”）；“耿耿忠心”是偏正结构，相当于名词（多作宾语）。",
+    "frequency": 1,
+    "phonetic": "zhōng xīn gěng gěng"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0008",
+    "word": "成语辨析：无微不至 vs 无所不至",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "褒贬误用是成语题最高频陷阱。",
+    "translation": "第四章·第五节 成语辨析",
+    "meaning": "字面均含“没有一处不到”之意，但感情色彩截然相反：“无微不至”是褒义词，形容关怀照顾极细致周到；“无所不至”是贬义词（出自《礼记·大学》），近“无所不为”，形容坏事做绝。",
+    "frequency": 1,
+    "phonetic": "wú wēi / wú suǒ"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0009",
+    "word": "成语易错音形精选十三例",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "规范运用成语必须同时过读音关与字形关。",
+    "translation": "第四章·第五节 读法与写法",
+    "meaning": "病入膏肓(huāng非máng/盲)、草菅(jiān非管)人命、汗流浃(jiā非夹)背、锋芒毕(非必)露、刚愎(bì非复)自用、鬼鬼祟祟(suì非崇)、好(hào)逸恶(wù)劳、虎视眈眈(dān非耽)、按部(非步)就班、中流砥(非抵)柱、重蹈覆(非复)辙、名副(非符)其实、自怨自艾(yì)。",
+    "frequency": 1,
+    "phonetic": "yì cuò chéng yǔ"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0010",
+    "word": "等义词与近义词的区别",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "汉语同义词中近义词占绝大多数，是词义辨析核心。",
+    "translation": "第五章·第一节 同义词",
+    "meaning": "同义词分两类：等义词意义几乎完全相同、一般可任意互换（如爸爸/父亲、荷花/莲花、演讲/讲演）；近义词意义相近但有细微差别，应用中不能任意替换（如时代/时期、改革/改进、正确/准确）。",
+    "frequency": 1,
+    "phonetic": "tóng yì cí"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0011",
+    "word": "同义词的四大语言作用",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "鲁迅《孔乙己》借口语“偷”与书面语“窃”刻画迂腐性格。",
+    "translation": "第五章·第一节 同义词的作用",
+    "meaning": "①准确选用避免重复单调（如表“看”有望/眺/瞻仰/鸟瞰/窥/盯/瞥/察/阅/目击等）；②同义词连用加强语意（如坚决彻底干净全部、聪明伶俐、摧枯拉朽）；③表现不同风格与人物性格（如孔乙己拒认“偷书”而称“窃书”）；④构成委婉语（后进/挂彩/去世）。",
+    "frequency": 1,
+    "phonetic": "tóng yì cí zuò yòng"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0012",
+    "word": "同义词辨析总纲（四大维度）",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "意义、用法、色彩、语体四维紧密联系。",
+    "translation": "第五章·第二节 同义词辨析",
+    "meaning": "辨析近义词须从四个维度切入：①词义（词素异同、范围大小、语意轻重、具体与概括）；②用法（固定搭配、词性与句法功能）；③感情色彩（褒义/贬义/中性）；④语体风格（口语/书面语、普通用语/文学或公文用语）。",
+    "frequency": 1,
+    "phonetic": "cí yì biàn xī"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0013",
+    "word": "词素异同辨析：追求/寻求、感染/感动、和蔼/和睦",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "抓不同语素是区分近义词最直接的突破口。",
+    "translation": "第五章·第二节 从意义辨析",
+    "meaning": "追求（朝着既定目标迫切争取）vs 寻求（寻找取得，尚未有定目标）；感染（思想情绪潜移默化熏染）vs 感动（激起积极向上的情感共鸣）；和蔼（性格温和可亲，多用于长辈）vs 和睦（相处融洽不争吵）。",
+    "frequency": 1,
+    "phonetic": "cí sù biàn xī"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0014",
+    "word": "同素近义词辨析：严重/严肃/严谨/严密",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "四词分别侧重程度、神情气氛、治学态度与结构防备。",
+    "translation": "第五章·第二节 从意义辨析",
+    "meaning": "共含语素“严”（不松懈）：严重（事关重大情势危急，配问题/后果）；严肃（认真郑重令人敬畏，配态度/气氛）；严谨（严格谨慎认真对待，配治学/作风）；严密（结构紧密防备周到无空隙，配消毒/逻辑/防守）。",
+    "frequency": 1,
+    "phonetic": "yán zhòng / yán sù"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0015",
+    "word": "词义范围大小辨析",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "大范围词常可概括小范围词，反之则不行。",
+    "translation": "第五章·第二节 从意义辨析",
+    "meaning": "事情（泛指一切，大）> 事件（突发重大，中）> 事故（偶然不幸，小）；同理：时间 > 时期 > 期间；房屋 > 房子 > 屋子；性质（一切事物属性，大）> 品质（人的修养或物品质量，小）；战争 > 战役；局面 > 场面；边疆 > 边境。",
+    "frequency": 1,
+    "phonetic": "fàn wéi dà xiǎo"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0016",
+    "word": "语意轻重辨析七组",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "须按语境程度精准匹配，切忌大词小用或轻重倒置。",
+    "translation": "第五章·第二节 从意义辨析",
+    "meaning": "请求（一般要求）< 恳求（诚恳迫切）；努力 < 竭力；优良 < 优异；揭露 < 揭穿；损坏 < 毁坏；固执 < 顽固；爱好 < 嗜好；轻视 < 蔑视。前词程度轻，后词程度重。",
+    "frequency": 1,
+    "phonetic": "yǔ yì qīng zhòng"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0017",
+    "word": "具体个体与概括集体辨析",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "集体概括词一般不能直接受具体数量词修饰（如不说“三本书籍”）。",
+    "translation": "第五章·第二节 从意义辨析",
+    "meaning": "前者指具体个体，后者指概括集体：树/树木、湖/湖泊、河/河流、书/书籍、花/花卉、纸/纸张、信/信件、船/船只、马/马匹、布/布匹。",
+    "frequency": 1,
+    "phonetic": "jù tǐ yǔ gài kuò"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0018",
+    "word": "近义词固定搭配辨析",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "搭配习惯是高考/中考实词填空核心考点。",
+    "translation": "第五章·第二节 从用法辨析",
+    "meaning": "改正（错误/缺点）vs 改进（工作/方法/技术）；发扬（精神/传统/民主/作风）vs 发挥（作用/威力/干劲/积极性）；交流（思想/经验/物资）vs 交换（意见/礼物/资料）；执行（命令/任务/协定）vs 履行（条约/诺言/义务）。",
+    "frequency": 1,
+    "phonetic": "gù dìng dā pèi"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0019",
+    "word": "近义词词性与句法功能辨析",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "先判空格所需句子成分（谓语/宾语/状语），即可快速排错。",
+    "translation": "第五章·第二节 从用法辨析",
+    "meaning": "勇敢(形) vs 勇气(名)；阻碍(动) vs 障碍(名)；充分(形) vs 充满(动)；深刻(形) vs 深入(动)；刚毅(形) vs 毅力(名)。词性相同但句法功能也可不同：如“特别”常作状语（特别好），“特殊”较少作状语。",
+    "frequency": 1,
+    "phonetic": "cí xìng yǔ jù fǎ"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0020",
+    "word": "感情色彩辨析：耸立/屹立/矗立/挺立 与 成果/后果/结果",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "同理褒贬对立：深厚/深重、赞成/附和、保护/庇护、果断/武断、积存/积压、依靠/依赖、鼓动/煽动、技巧/伎俩。",
+    "translation": "第五章·第二节 从色彩辨析",
+    "meaning": "耸立（中性，高直不动用于物）、矗立（中性，高耸向上用于物）vs 屹立（褒义，可喻人/精神）、挺立（褒义，清秀坚强）；成果（褒义收获）、后果（贬义坏结果）、结果（中性）。",
+    "frequency": 1,
+    "phonetic": "gǎn qíng sè cǎi"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0021",
+    "word": "语体风格辨析（口语/书面语/文学/公文）",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "根据交际场合与文体选择恰当语体，做到语言得体。",
+    "translation": "第五章·第二节 从语体辨析",
+    "meaning": "口语 vs 书面语：小气/吝啬、害怕/畏惧、溜达/散步、剃头/理发、信/函；普通用语 vs 文学用语：心/心灵、半夜/子夜、寂寞/寂寥；普通用语 vs 公文用语：可以/准予、私下/擅自、给/给予、现在/兹、安排/部署。",
+    "frequency": 1,
+    "phonetic": "yǔ tǐ fēng gé"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0022",
+    "word": "反义词的界定与构成规律",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "反义词常构成合成词（出纳/开关/呼吸）、成语（推陈出新/弃暗投明）与格言（满招损，谦受益）。",
+    "translation": "第五章·第三节 反义词",
+    "meaning": "意义互相矛盾、对立的词叫反义词，须同属一个意义范畴（如方位南/北、时间古/今）。不能仅靠加否定副词凑反义词（“不积极”是词组非词，且“不好”≠“坏”）。多义词对应多个反义词（如“老”相对“少/幼”或“新”）。",
+    "frequency": 1,
+    "phonetic": "fǎn yì cí"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p2_0023",
+    "word": "词义交叉现象三大辨析法",
+    "pack": "cn_bianxiezu_yuwen_p2",
+    "example": "借反义词反推近义词细微差异，是极高效的词义辨析技巧。",
+    "translation": "第五章·第四节 词义交叉现象",
+    "meaning": "①利用同义词定多义词义项（如“发”对应送出/生出/产生/放射/显现）；②利用反义词定多义词义项（酒太薄↔浓，地太薄↔肥沃）；③利用反义词分辨近义词细微差别（果断↔迟疑，武断↔审慎）。",
+    "frequency": 1,
+    "phonetic": "cí yì jiāo chā"
+  }
+]
