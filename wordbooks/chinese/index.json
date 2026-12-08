@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T22:40:00-08:00",
-  "total_books": 7,
-  "total_entries": 426,
+  "updated_at": "2026-12-07T23:16:00-08:00",
+  "total_books": 8,
+  "total_entries": 490,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -72,6 +72,16 @@
       "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p1.csv",
       "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p1.json",
       "csv_bytes": 8037
+    },
+    {
+      "id": "cn_xuejinxing_gz_yuwen_p1",
+      "name": "高中语文薛金星·字音汉字与标点",
+      "source_pdf": "高中语文基础知识手册：第十七次修订 (薛金星) 第一编·一至三（P1-P68）",
+      "drive_file_id": "1VCXU-J1XfmF86i3o4ilviXz4LRTHG9Mr",
+      "count": 64,
+      "csv_path": "wordbooks/chinese/cn_xuejinxing_gz_yuwen_p1.csv",
+      "godot_json_path": "godot/data/books/cn_xuejinxing_gz_yuwen_p1.json",
+      "csv_bytes": 12764
     }
   ]
 }

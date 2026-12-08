@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-07T22:40:00-08:00",
+  "updated_at": "2026-12-07T23:16:00-08:00",
   "completed_count": 1,
   "total_files": 16,
   "files": [
@@ -103,7 +103,8 @@
       "file_id": "1ZHaGdYxmZ16h9chHffLzxNNjq4mjybLJ",
       "title": "初中语文知识手册 (作业帮) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 19.9,
-      "status": "pending"
+      "status": "pending",
+      "note": "无文本层扫描版PDF，延后至OCR批次处理"
     },
     {
       "order": 9,
@@ -111,7 +112,13 @@
       "file_id": "1VCXU-J1XfmF86i3o4ilviXz4LRTHG9Mr",
       "title": "高中语文基础知识手册：第十七次修订 (薛金星) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 29.6,
-      "status": "pending"
+      "status": "in_progress",
+      "completed_batches": [
+        "第一编·第一部分 字音（拼音/音变/多音字辨析/成语易错音/姓氏地名/审音表）",
+        "第一编·第二部分 汉字（七体演变/六书/笔顺/纠错十法/工具书/咬文嚼字100别字/易混字）",
+        "第一编·第三部分 标点符号（16种标点体系与高考高频易错规则）"
+      ],
+      "entries": 64
     },
     {
       "order": 10,
