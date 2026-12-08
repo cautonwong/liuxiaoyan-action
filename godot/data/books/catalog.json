@@ -94,5 +94,11 @@
     "name": "语文知识手册·古汉语字词精辨",
     "count": 21,
     "source_tag": "cn_bianxiezu_yuwen_p3"
+  },
+  {
+    "id": "cn_bianxiezu_yuwen_p4",
+    "name": "语文知识手册·诗词格律精要",
+    "count": 27,
+    "source_tag": "cn_bianxiezu_yuwen_p4"
   }
 ]
