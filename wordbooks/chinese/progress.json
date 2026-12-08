@@ -1,8 +1,8 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-07T23:16:00-08:00",
-  "completed_count": 1,
+  "updated_at": "2026-12-08T03:58:30-08:00",
+  "completed_count": 2,
   "total_files": 16,
   "files": [
     {
@@ -134,7 +134,17 @@
       "file_id": "1SJnwJWqvtZPSiA_B0bx2G08aH89TyxxQ",
       "title": "初中数学知识手册【无封面版权页】 (作业帮) (Z-Library).pdf",
       "size_mb": 4.3,
-      "status": "pending"
+      "status": "completed",
+      "entries": 40,
+      "completed_at": "2026-12-08T03:58:30-08:00",
+      "completed_batches": [
+        "模块一 数与式（实数/整式/分式/二次根式）",
+        "模块二 方程与不等式（整式方程/分式方程/不等式组）",
+        "模块三 函数（一次函数/反比例函数/二次函数）",
+        "模块四 三角形、四边形（重要线段与四心/特殊三角形/勾股与三角函数/四边形性质判定）",
+        "模块五 全等及相似（角平分线与中点辅助线/A字8字/射影定理/一线三等角）",
+        "模块六 圆（垂径定理知二推三/圆周角定理/切线判定与切线长定理）"
+      ]
     },
     {
       "order": 12,

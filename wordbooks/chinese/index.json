@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T23:16:00-08:00",
-  "total_books": 8,
-  "total_entries": 490,
+  "updated_at": "2026-12-08T03:58:30-08:00",
+  "total_books": 9,
+  "total_entries": 530,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -82,6 +82,16 @@
       "csv_path": "wordbooks/chinese/cn_xuejinxing_gz_yuwen_p1.csv",
       "godot_json_path": "godot/data/books/cn_xuejinxing_gz_yuwen_p1.json",
       "csv_bytes": 12764
+    },
+    {
+      "id": "cn_zyb_cz_math",
+      "name": "初中数学·作业帮知识手册（全册）",
+      "source_pdf": "初中数学知识手册【无封面版权页】 (作业帮) 模块一至六（全册 P1-P49）",
+      "drive_file_id": "1SJnwJWqvtZPSiA_B0bx2G08aH89TyxxQ",
+      "count": 40,
+      "csv_path": "wordbooks/chinese/cn_zyb_cz_math.csv",
+      "godot_json_path": "godot/data/books/cn_zyb_cz_math.json",
+      "csv_bytes": 9949
     }
   ]
 }

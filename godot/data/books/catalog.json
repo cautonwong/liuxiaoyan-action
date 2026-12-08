@@ -76,5 +76,11 @@
     "name": "高中语文薛金星·字音汉字与标点",
     "count": 64,
     "source_tag": "cn_xuejinxing_gz_yuwen_p1"
+  },
+  {
+    "id": "cn_zyb_cz_math",
+    "name": "初中数学·作业帮知识手册（全册）",
+    "count": 40,
+    "source_tag": "cn_zyb_cz_math"
   }
 ]
