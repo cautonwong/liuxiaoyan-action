@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T22:36:45Z",
-  "total_books": 20,
-  "total_entries": 737,
+  "updated_at": "2026-12-08T23:32:18Z",
+  "total_books": 21,
+  "total_entries": 748,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -202,6 +202,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p12.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p12.json",
       "csv_bytes": 10207
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p13",
+      "name": "语文知识手册·南宋元明作家与三大名著",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第12章·南宋元明作家作品（李清照/陆游/杨万里/辛弃疾/文天祥/姜夔/宋濂/关汉卿/三国/水浒/西游 P383-P394）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 11,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p13.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p13.json",
+      "csv_bytes": 6764
     }
   ]
 }
