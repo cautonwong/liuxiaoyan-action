@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-07T21:39:00-08:00",
+  "updated_at": "2026-12-07T21:53:00-08:00",
   "completed_count": 1,
   "total_files": 16,
   "files": [
@@ -77,7 +77,12 @@
       "file_id": "1djcUBokOMh3ziGZxT1PvD35DfDAookWf",
       "title": "新课标初中语文必备知识手册 (张仁贤主编, 张仁贤主编, 张仁贤) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 17.8,
-      "status": "pending"
+      "status": "in_progress",
+      "completed_batches": [
+        "第一篇 现代汉语（方言/汉字演变/笔顺/工具书/仿写/易混标点与修辞/语用四原则）",
+        "第二篇 古代汉语（异读/通假古今字/实词活用/虚词/四大特殊句式/固定句式/翻译与断句技法）"
+      ],
+      "entries": 29
     },
     {
       "order": 7,

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T21:39:00-08:00",
-  "total_books": 5,
-  "total_entries": 370,
+  "updated_at": "2026-12-07T21:53:00-08:00",
+  "total_books": 6,
+  "total_entries": 399,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -52,6 +52,16 @@
       "csv_path": "wordbooks/chinese/cn_caoweinian_cz_yuwen_p1.csv",
       "godot_json_path": "godot/data/books/cn_caoweinian_cz_yuwen_p1.json",
       "csv_bytes": 13273
+    },
+    {
+      "id": "cn_zhangrenxian_cz_yuwen_p1",
+      "name": "新课标初中语文·文言语法与现代语用",
+      "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编) 第一至二篇（P1-P60）",
+      "drive_file_id": "1djcUBokOMh3ziGZxT1PvD35DfDAookWf",
+      "count": 29,
+      "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p1.csv",
+      "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p1.json",
+      "csv_bytes": 8668
     }
   ]
 }
