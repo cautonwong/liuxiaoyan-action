@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T15:58:00Z",
-  "total_books": 75,
-  "total_entries": 1334,
+  "updated_at": "2026-12-09T16:30:00Z",
+  "total_books": 77,
+  "total_entries": 1350,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -752,6 +752,26 @@
       "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p12.csv",
       "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p12.json",
       "csv_bytes": 7949
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p13",
+      "name": "博尔初中语文·第13辑（年龄称谓与作家雅号·常见阅读方法·五大表达方式·文学体裁四分法）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part07_p211-245.pdf（原书 P201-P225）",
+      "drive_file_id": "1lyThfSbw0GdWzp-RWUP29_S_pGvsndyj",
+      "count": 8,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p13.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p13.json",
+      "csv_bytes": 7703
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p14",
+      "name": "博尔初中语文·第14辑（现代文阅读核心技法：记叙文阅读全套答题模板与议论文三要素论证攻略）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part07_p211-245.pdf（原书 P225-P235）",
+      "drive_file_id": "1lyThfSbw0GdWzp-RWUP29_S_pGvsndyj",
+      "count": 8,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p14.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p14.json",
+      "csv_bytes": 7344
     }
   ]
 }
