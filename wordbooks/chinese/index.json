@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T11:03:00Z",
-  "total_books": 67,
-  "total_entries": 1273,
+  "updated_at": "2026-12-09T12:58:00Z",
+  "total_books": 69,
+  "total_entries": 1289,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -672,6 +672,26 @@
       "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p4.csv",
       "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p4.json",
       "csv_bytes": 6927
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p5",
+      "name": "博尔初中语文·第5辑（六大虚词与词义分类·16种短语与熟语·附录三高频误用混淆近义与99易错写成语）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part03_p71-105.pdf（原书 P061-P084）",
+      "drive_file_id": "1XmKuXiz_z-IhghNQwb7GOi-MPJTQFM9E",
+      "count": 10,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p5.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p5.json",
+      "csv_bytes": 13090
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p6",
+      "name": "博尔初中语文·第6辑（单句六大成分与主干提取·语气与结构句型及十大复句·七大病句类型与辨析修改口诀）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part03_p71-105.pdf（原书 P085-P095）",
+      "drive_file_id": "1XmKuXiz_z-IhghNQwb7GOi-MPJTQFM9E",
+      "count": 6,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p6.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p6.json",
+      "csv_bytes": 6343
     }
   ]
 }

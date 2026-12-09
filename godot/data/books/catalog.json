@@ -430,5 +430,17 @@
     "name": "博尔初中语文·第4辑（语素分类辨析·单纯词与合成词构词法·六大实词语法特征）",
     "count": 8,
     "source_tag": "cn_boer_cz_yuwen_p4"
+  },
+  {
+    "id": "cn_boer_cz_yuwen_p5",
+    "name": "博尔初中语文·第5辑（六大虚词与词义分类·16种短语与熟语·附录三高频误用混淆近义与99易错写成语）",
+    "count": 10,
+    "source_tag": "cn_boer_cz_yuwen_p5"
+  },
+  {
+    "id": "cn_boer_cz_yuwen_p6",
+    "name": "博尔初中语文·第6辑（单句六大成分与主干提取·语气与结构句型及十大复句·七大病句类型与辨析修改口诀）",
+    "count": 6,
+    "source_tag": "cn_boer_cz_yuwen_p6"
   }
 ]
