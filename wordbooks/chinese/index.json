@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T01:14:46Z",
-  "total_books": 26,
-  "total_entries": 823,
+  "updated_at": "2026-12-09T01:16:11Z",
+  "total_books": 27,
+  "total_entries": 837,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -262,6 +262,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p18.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p18.json",
       "csv_bytes": 6948
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p19",
+      "name": "语文知识手册·古音通借与一字异读",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第7章·七至九节（古音通借/古今字/异体字/繁简字/一字异读 P194-P205）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 14,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p19.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p19.json",
+      "csv_bytes": 6002
     }
   ]
 }
