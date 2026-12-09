@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T01:13:55Z",
-  "total_books": 25,
-  "total_entries": 807,
+  "updated_at": "2026-12-09T01:14:46Z",
+  "total_books": 26,
+  "total_entries": 823,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -252,6 +252,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p17.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p17.json",
       "csv_bytes": 7490
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p18",
+      "name": "语文知识手册·外国作家作品精要",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第14章·外国作家作品介绍（天方夜谭/都德/小林多喜二/海涅/法捷耶夫/契诃夫/奥斯特洛夫斯基/高尔基/伏契克/莫泊桑/塞万提斯/巴尔扎克/果戈里/莎士比亚/马克·吐温/安徒生 P461-P478）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 16,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p18.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p18.json",
+      "csv_bytes": 6948
     }
   ]
 }
