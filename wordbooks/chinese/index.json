@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T18:51:00Z",
-  "total_books": 81,
-  "total_entries": 1379,
+  "updated_at": "2026-12-09T19:10:00Z",
+  "total_books": 83,
+  "total_entries": 1391,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -812,6 +812,26 @@
       "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p18.csv",
       "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p18.json",
       "csv_bytes": 4968
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p19",
+      "name": "博尔初中语文·第19辑（写作中：作文提纲六步法·仿写法与八规法·作文修改三步七查与12种修改符号）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part10_p316-350.pdf（原书 P306-P320）",
+      "drive_file_id": "15R_D-4ARpGoH1HMXh_xheoTfQtO-xM6U",
+      "count": 6,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p19.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p19.json",
+      "csv_bytes": 5353
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p20",
+      "name": "博尔初中语文·第20辑（写作下：记叙文九要点·说明文四要求·议论文五步法·材料作文“引议联结”与十种应用文格式）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part10_p316-350.pdf（原书 P320-P333）",
+      "drive_file_id": "15R_D-4ARpGoH1HMXh_xheoTfQtO-xM6U",
+      "count": 6,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p20.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p20.json",
+      "csv_bytes": 5591
     }
   ]
 }
