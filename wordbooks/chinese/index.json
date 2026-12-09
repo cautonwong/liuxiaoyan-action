@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T01:25:53Z",
-  "total_books": 33,
-  "total_entries": 926,
+  "updated_at": "2026-12-09T02:28:12Z",
+  "total_books": 34,
+  "total_entries": 945,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -332,6 +332,16 @@
       "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p2.csv",
       "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p2.json",
       "csv_bytes": 16811
+    },
+    {
+      "id": "cn_caoweinian_cz_yuwen_p2",
+      "name": "初中语文基础知识手册·第2辑（拼音正词与音变·审音表·错别字·45组同音词辨析·句子成分与复句）",
+      "source_pdf": "初中语文基础知识手册 (曹慰年主编, 魏新磊主编 , 王荣[等]编写, 魏新磊, 王荣, 卢秋轶, 孙连玉) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "drive_file_id": "1B3tX_B53AS0S_V4wEzyujii9QOkLzqu4",
+      "count": 19,
+      "csv_path": "wordbooks/chinese/cn_caoweinian_cz_yuwen_p2.csv",
+      "godot_json_path": "godot/data/books/cn_caoweinian_cz_yuwen_p2.json",
+      "csv_bytes": 19203
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-09T01:25:53Z",
+  "updated_at": "2026-12-09T02:28:12Z",
   "completed_count": 3,
   "total_files": 16,
   "files": [
@@ -91,9 +91,10 @@
       "completed_batches": [
         "第一部分·一 语音（30组多音字深度辨析）",
         "第一部分·三 词语（惯用语/歇后语/谚语精选）",
-        "第一部分·四 句子（句式变换规则与常见病句四大类型）"
+        "第一部分·四 句子（句式变换规则与常见病句四大类型）",
+        "p2_语音音变与字词句全解"
       ],
-      "entries": 47
+      "entries": 66
     },
     {
       "order": 6,
