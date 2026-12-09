@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T08:40:00Z",
-  "total_books": 61,
-  "total_entries": 1218,
+  "updated_at": "2026-12-09T09:35:00Z",
+  "total_books": 63,
+  "total_entries": 1238,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -612,6 +612,26 @@
       "csv_path": "wordbooks/chinese/cn_xuejinxing_gz_yuwen_p9.csv",
       "godot_json_path": "godot/data/books/cn_xuejinxing_gz_yuwen_p9.json",
       "csv_bytes": 9570
+    },
+    {
+      "id": "cn_xuejinxing_gz_yuwen_p10",
+      "name": "薛金星高中语文·第10辑（古今异义双音节词·120文言实词精选·礼敬与数词·18虚词句式断句翻译）",
+      "source_pdf": "高中语文基础知识手册：第十七次修订 (薛金星) (z-library.sk, 1lib.sk, z-lib.sk)_part04_p412-548.pdf（原书 P400-P479）",
+      "drive_file_id": "1BAJR-q6Mv0GGyWiVASMs9DS8OIRAmhhc",
+      "count": 12,
+      "csv_path": "wordbooks/chinese/cn_xuejinxing_gz_yuwen_p10.csv",
+      "godot_json_path": "godot/data/books/cn_xuejinxing_gz_yuwen_p10.json",
+      "csv_bytes": 14913
+    },
+    {
+      "id": "cn_xuejinxing_gz_yuwen_p11",
+      "name": "薛金星高中语文·第11辑（小说与剧本阅读·现代诗鉴赏·新闻访谈传记与论述类文本解题全法）",
+      "source_pdf": "高中语文基础知识手册：第十七次修订 (薛金星) (z-library.sk, 1lib.sk, z-lib.sk)_part05_p549-563.pdf（原书 P537-P550）",
+      "drive_file_id": "1xpBjYVMdKzP8H0Ij67AaUwJyTNDDRmk7",
+      "count": 8,
+      "csv_path": "wordbooks/chinese/cn_xuejinxing_gz_yuwen_p11.csv",
+      "godot_json_path": "godot/data/books/cn_xuejinxing_gz_yuwen_p11.json",
+      "csv_bytes": 7291
     }
   ]
 }
