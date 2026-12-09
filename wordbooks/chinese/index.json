@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T01:18:30Z",
-  "total_books": 31,
-  "total_entries": 896,
+  "updated_at": "2026-12-09T01:19:14Z",
+  "total_books": 32,
+  "total_entries": 908,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -312,6 +312,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p23.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p23.json",
       "csv_bytes": 6973
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p24",
+      "name": "语文知识手册·常用文体与文学体裁写作",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第6章·第二节 常用文体写作（记叙文/说明文/文学评论/读后感/通讯/报告文学/诗歌/散文/小说/戏剧 P122-P169）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 12,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p24.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p24.json",
+      "csv_bytes": 6282
     }
   ]
 }
