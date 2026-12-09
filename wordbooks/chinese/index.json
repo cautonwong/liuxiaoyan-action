@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T21:48:00Z",
-  "total_books": 87,
-  "total_entries": 1416,
+  "updated_at": "2026-12-09T22:45:00Z",
+  "total_books": 89,
+  "total_entries": 1428,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -872,6 +872,26 @@
       "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p24.csv",
       "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p24.json",
       "csv_bytes": 5165
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p25",
+      "name": "博尔初中语文·第25辑（实践探究收官上：古诗词中的十二大传统节日与中考民俗探究真题模板）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part13_p421-439.pdf（原书 P411-P416）",
+      "drive_file_id": "1Qslxhin9hy8q9PRHwyOQHAnJAqwWcmCo",
+      "count": 6,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p25.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p25.json",
+      "csv_bytes": 5123
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p26",
+      "name": "博尔初中语文·第26辑（实践探究收官下：“与马共舞”专题——汉字演变、驿传马帮、成语诗文与名马典故）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part13_p421-439.pdf（原书 P416-P428）",
+      "drive_file_id": "1Qslxhin9hy8q9PRHwyOQHAnJAqwWcmCo",
+      "count": 6,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p26.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p26.json",
+      "csv_bytes": 5998
     }
   ]
 }

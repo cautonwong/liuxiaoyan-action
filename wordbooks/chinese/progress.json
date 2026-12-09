@@ -1,8 +1,8 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-09T21:48:00Z",
-  "completed_count": 4,
+  "updated_at": "2026-12-09T22:45:00Z",
+  "completed_count": 5,
   "total_files": 16,
   "files": [
     {
@@ -216,7 +216,7 @@
       "file_id": "181eWjqou2rNJlbAhBLFwjv2cvmyBlaIJ",
       "title": "初中语文基础知识手册 (博尔主编；李白芝，李金凤本册主编；刘春香，赵锐，陈金江等编委, 博尔主编 , 李百芝 etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 90.2,
-      "status": "in_progress",
+      "status": "completed",
       "completed_batches": [
         "p1_汉语拼音方案与正词法·声调轻声变调儿化隔音·汉字七体与六书造字（part01 原书P003-P016、P023-P025）",
         "p2_附录一A-Z常见易读错字音全表精练（part01 原书P016-P022）",
@@ -241,9 +241,11 @@
         "p21_综合探究全章：综合性学习六特点与中考八大常考题型答题模板（part11 原书P337-P359）",
         "p22_实践探究上：四季古诗词名句40选·戏曲百科常识·四大名旦脸谱与八大剧种（part11 原书P360-P375）",
         "p23_实践探究中：戏曲三大特色与五期演进·戏曲vs戏剧·对联六相格律与名联典故（part12 原书P376-P393）",
-        "p24_实践探究下：中国传统节日与年俗全览·端午中秋寒食重阳起源传说·少数民族特色节日（part12 原书P394-P410）"
+        "p24_实践探究下：中国传统节日与年俗全览·端午中秋寒食重阳起源传说·少数民族特色节日（part12 原书P394-P410）",
+        "p25_实践探究收官上：古诗词中的十二大传统节日与中考民俗探究真题模板（part13 原书P411-P416）",
+        "p26_实践探究收官下：“与马共舞”专题——汉字演变、驿传马帮、成语诗文与名马典故（part13 原书P416-P428）"
       ],
-      "entries": 178
+      "entries": 190
     },
     {
       "order": 14,
