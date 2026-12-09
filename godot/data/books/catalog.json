@@ -418,5 +418,17 @@
     "name": "博尔初中语文·第2辑（附录一 A–Z 常见易读错字音全表精练）",
     "count": 8,
     "source_tag": "cn_boer_cz_yuwen_p2"
+  },
+  {
+    "id": "cn_boer_cz_yuwen_p3",
+    "name": "博尔初中语文·第3辑（假借与六书细辨·笔画笔顺·偏旁部首结构·四大检字法·同音多音形似字与书法）",
+    "count": 9,
+    "source_tag": "cn_boer_cz_yuwen_p3"
+  },
+  {
+    "id": "cn_boer_cz_yuwen_p4",
+    "name": "博尔初中语文·第4辑（语素分类辨析·单纯词与合成词构词法·六大实词语法特征）",
+    "count": 8,
+    "source_tag": "cn_boer_cz_yuwen_p4"
   }
 ]
