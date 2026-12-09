@@ -1,0 +1,192 @@
+[
+  {
+    "id": "cn_denghuachang_shiyong_p01_001",
+    "word": "挨打 / 挨揍 / 挨整（前边不能加“被”）",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "误：落后就要被挨打。正：落后就要挨打。",
+    "translation": "避免被动成分叠床架屋。",
+    "meaning": "“挨”本身已是表被动的动词（挨打=被打），前边不能再加介词“被”。同理，表被动的“挨、受、遭”前均不可加“被”（不说“被挨打”“被受苦”“被遭难”，但可说“被难”）。",
+    "frequency": 1,
+    "phonetic": "ái dǎ（P1）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_002",
+    "word": "嗳气 / 狭隘（易误读字音）",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "心胸狭隘（ài）；胃部嗳（ǎi）气。",
+    "translation": "“嗳”表打嗝读ǎi，“隘”统读ài。",
+    "meaning": "①嗳气（ǎi qì）：打嗝儿（嗳酸同音），不读ài，勿误写作“暧昧（ài mèi）”的“暧”。②狭隘（xiá ài）：“隘”在任何词语中均读ài（隘口、要隘、关隘），不读yì或ǎi。",
+    "frequency": 2,
+    "phonetic": "ǎi qì / xiá ài（P1）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_003",
+    "word": "举案齐眉 / 案头 vs 案首",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "夫妻俩举案齐眉，白头偕老；案头放着几本书。",
+    "translation": "区分“举案齐眉”的木托盘与“拍案叫绝”的桌子。",
+    "meaning": "①举案齐眉：“案”指古代盛食物的有脚木托盘（东汉梁鸿妻孟光举托盘齐眉进食），不是书桌，形容夫妻互敬互爱。②案头：书桌或办公桌上；案首：清代科举童试（县、府、院试）第一名。",
+    "frequency": 3,
+    "phonetic": "jǔ àn qí méi（P1）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_004",
+    "word": "黯然（不作暗然） / 黯黑 vs 暗黑",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "相比之下他显得黯然失色；四壁熏得黯黑，窖内一片暗黑。",
+    "translation": "“黯”重色黑与心绪低落，“暗”重无光。",
+    "meaning": "①黯然：阴暗或情绪低落（黯然失色、黯然销魂），辞书无“暗然”一词。②黯黑指颜色乌黑（脸色黯黑）；暗黑指光线昏暗无光（暗黑的地窖子）。",
+    "frequency": 4,
+    "phonetic": "àn rán / àn hēi（P1-P2）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_005",
+    "word": "卬（不同于印） / 凹（已取消wā音） / 鏖战（不作熬）",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "两军鏖战疆场；凹（āo）凸不平。",
+    "translation": "注意2013年规范字音“凹”统读āo。",
+    "meaning": "①卬（áng）：古汉语“我”（《诗经》“人涉卬否”），异于“印（yìn）”。②凹：已取消wā音，一律读āo。③鏖（áo）战：艰苦激烈地战斗（左上半包围结构），不写作“熬战”；较“激战”更侧重相持苦战。",
+    "frequency": 5,
+    "phonetic": "áng / āo / áo zhàn（P2）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_006",
+    "word": "拗口（多音字） / 桀骜不驯（不作聱）",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "这句话读起来很拗（ào）口；他性格执拗（niù），桀骜（ào）不驯（xùn）。",
+    "translation": "“拗”按义定音，“驯”统读xùn。",
+    "meaning": "①拗三读：ào（违背、不顺：拗口、拗口令、违拗）；ǎo（折断：拗断筷子）；niù（固执：执拗、拗不过、脾气很拗）。②桀骜不驯（jié ào bù xùn）：“骜”指烈马不驯服，勿误写作“佶屈聱牙”的“聱（áo）”；“驯”已统读xùn，不再读xún。",
+    "frequency": 6,
+    "phonetic": "ào kǒu / jié ào bù xùn（P2）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_007",
+    "word": "巴不得 vs 恨不得 / 扒拉（二读） / 罢了（二读）",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "我巴不得不去；他不过开个玩笑罢了（bàle），难道就此罢了（bàliǎo）不成？",
+    "translation": "“巴不得”可接否定，“恨不得”不可接否定。",
+    "meaning": "①巴不得：盼望有可能做到的事，后可接否定式（巴不得不去）；恨不得：多指实际上做不到的事（恨不得插翅飞去），后不能接否定式。②扒拉：bāla（拨动、去掉）；pāla（北京话：用筷子拨饭入口）。③罢了：bàle（助词，仅此而已，常配不过/无非）；bàliǎo（动词，容忍、不再计较）。",
+    "frequency": 7,
+    "phonetic": "bā bu de / bā la / bà le（P3）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_008",
+    "word": "岜 vs 岊 / 掰划（易误读） / 白细胞（不称白血球）",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "好好的闹钟被他掰划（bāihua）坏了。",
+    "translation": "遵循最新科技与地名规范读音。",
+    "meaning": "①岜（bā，地名如山东岜山、广西岜谋）别于岊（jié，山转弯处，如陕西白岊）。②掰划（bāihua，方言）：处理安排或摆弄，不读bāihuá/bāihuà。③白细胞：规范科技用语，不再称“白血球”。",
+    "frequency": 8,
+    "phonetic": "bā / bāi hua / bái xì bāo（P3）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_009",
+    "word": "白寿 vs 白事 / 遭人白眼（动词）",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "喜迎白寿（99岁）；莫以白眼看人。",
+    "translation": "记住拆字寿称：米寿88、白寿99、茶寿108。",
+    "meaning": "①白寿：九十九岁（“百”少一横为“白”）；附雅称：六十花甲/耳顺、七十古稀/悬车、八十八米寿、一百零八茶寿。白事则指丧事（红白事）。②遭人白眼/白眼看人：“白眼”为动词，表轻视厌恶（与“青眼”相对）；“翻白眼”中的“白眼”为名词（白眼珠）。",
+    "frequency": 9,
+    "phonetic": "bái shòu / bái yǎn（P3-P4）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_010",
+    "word": "甘拜下风（不作败） / 拜手 vs 手拜",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "下象棋我甘拜下风；向你拜手，向你稽首。",
+    "translation": "“拜”表拜服敬意，“手拜”为古代女子礼。",
+    "meaning": "①甘拜下风：真心佩服、拜服于劣势地位，不是“失败”，不能写作“甘败下风”。②拜手：古代男子跪拜礼（跪后拱手、俯头至手与心平，轻于头至地的“稽首”）；手拜：古代女子跪拜礼（既跪两手先至地再拱手低头）。",
+    "frequency": 10,
+    "phonetic": "gān bài xià fēng / bài shǒu（P4）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_011",
+    "word": "班荆道故（不作攀） / 班师 vs 搬兵 / 移师",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "老友途中班荆道故；全军班师回朝；剧组移师北上。",
+    "translation": "区分“班（铺开/撤回）”“搬（请援）”“移（转移）”。",
+    "meaning": "①班荆道故：“班”为铺开（铺黄荆坐地叙旧），指老友途中相遇叙旧，勿误写作“攀”。②班师：撤回军队或得胜归来（班师回朝）；搬兵：搬取救兵、请求增援；移师：转移军队或剧组/赛事到新地点。",
+    "frequency": 11,
+    "phonetic": "bān jīng dào gù / bān shī（P4）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_012",
+    "word": "斑马 vs 班马 / 瘢痕 vs 斑痕",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "挥手自兹去，萧萧班马鸣；烧伤留下清晰瘢痕。",
+    "translation": "伤疤用“瘢（疒旁）”，色点用“斑”。",
+    "meaning": "①斑马：条纹哺乳动物（斑马线）；班马：离群之马（李白“萧萧班马鸣”），另“班马文章”指汉代史学家班固、司马迁，勿写作“斑马”。②瘢痕：疮口或伤口愈合后留下的疤痕（疮瘢、刀瘢）；斑痕：物体表面别种颜色的斑点污渍（油渍斑痕）。",
+    "frequency": 12,
+    "phonetic": "bān mǎ / bān hén（P4-P5）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_013",
+    "word": "坂上走丸（不作板） / 板荡 vs 坦荡 / 版筑（不作板筑）",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "大军攻城略地，犹如坂上走丸；板荡识诚臣。",
+    "translation": "斜坡用“坂（土旁）”，夹板筑墙用“版”。",
+    "meaning": "①坂上走丸：“坂”指斜坡，喻形势发展迅猛或进行顺利，不能写作“板”。②板荡：出自《诗经·大雅》二篇，形容政局混乱动荡（“疾风知劲草，板荡识诚臣”），与“坦荡”（平坦宽广/心地纯洁）迥异。③版筑：夹板夯土筑墙，规范写法不作“板筑”。",
+    "frequency": 13,
+    "phonetic": "bǎn shàng zǒu wán / bǎn dàng（P5）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_014",
+    "word": "绑架 vs 劫持 / 包袱 vs 包裹 / 包含 vs 包涵",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "招待不周请多多包涵；放下思想包袱；邮寄包裹。",
+    "translation": "求原谅用“包涵”，表含有用“包含”。",
+    "meaning": "①绑架对象只能是人；劫持对象可为人或交通工具（劫持飞机）。②包袱：名词，布包、思想负担或曲艺笑料（抖包袱）；包裹：可作动词（包裹伤口），邮寄用“包裹”，无思想负担比喻义。③包含：里面含有（含）；包涵（bāohan）：客套话，请原谅包容（涵）。",
+    "frequency": 14,
+    "phonetic": "bǎng jià / bāo fu / bāo hán（P5-P6）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_015",
+    "word": "炮羊肉（多音字） / 保重 vs 宝重 / 永葆青春（不作保）",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "旺火炮（bāo）羊肉；其书法深为藏家宝重；永葆青春。",
+    "translation": "烹饪快炒的“炮”读bāo，不读pào/páo。",
+    "meaning": "①炮三读：bāo（旺火快炒或烘烤：炮羊肉、把湿衣炮干）；páo（炮制、炮烙）；pào（大炮）。②保重：只用于人（保重身体）；宝重：像宝贝一样珍爱看重，用于物/作品（深为世人宝重）。③永葆青春：“葆”表保持，规范不写作“永保”。",
+    "frequency": 15,
+    "phonetic": "bāo yáng ròu / bǎo zhòng（P6）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_016",
+    "word": "报道（不作报导） / 豹房（与豹无关） / 鲍鱼之肆（非海味鲍鱼）",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "动物园养豹之处应称“豹舍”而非“豹房”；如入鲍鱼之肆。",
+    "translation": "辨清古今词义转移：古“鲍鱼”即咸鱼。",
+    "meaning": "①报道：规范推荐词形，不再写作“报导”。②豹房：特指明武宗朱厚照在宫禁中建的淫乐密室，与动物园养豹的“豹舍”无关。③鲍鱼之肆：“鲍鱼”古指盐腌咸鱼，喻污浊环境或恶人聚集处（“如入鲍鱼之肆，久而不闻其臭”），非餐馆海产鲍鱼。",
+    "frequency": 16,
+    "phonetic": "bào dào / bào fáng / bào yú（P6-P7）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_017",
+    "word": "暴发 vs 爆发",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "山洪暴发；火山爆发；爆发革命。",
+    "translation": "洪水瘟疫突然来用“暴发”，火山战争猛烈发用“爆发”。",
+    "meaning": "①暴发：侧重突发性，多用于具体自然现象/传染病（山洪暴发、暴发瘟疫）或突然发财得势（暴发户，多含贬义）。②爆发：侧重猛烈性，用于火山喷发或革命、战争、重大事件（爆发战争、爆发五卅运动）。",
+    "frequency": 17,
+    "phonetic": "bào fā（P7）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_018",
+    "word": "曝光（不读pùguāng） / 爆裂 vs 暴烈",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "违规行为被媒体曝（bào）光；自来水管爆裂；性情暴烈。",
+    "translation": "“曝”在曝光/曝丑中读bào，在一曝十寒/曝晒中读pù。",
+    "meaning": "①曝光（bàoguāng）：摄影感光，引申为公之于众（可含贬义如曝丑，也可中性如名单曝光），“曝”不写作“暴/爆”，也不读曝晒/一曝十寒的pù。②爆裂：动词，突然迸裂（水管/轮胎爆裂）；暴烈：形容词，凶暴猛烈或暴躁刚烈（性情暴烈、火势暴烈）。",
+    "frequency": 18,
+    "phonetic": "bào guāng / bào liè（P7）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p01_019",
+    "word": "悲恸 vs 悲痛",
+    "pack": "cn_denghuachang_shiyong_p01",
+    "example": "噩耗传来，家人悲恸欲绝；化悲痛为力量。",
+    "translation": "程度极深配“悲恸”，一般伤心用“悲痛”。",
+    "meaning": "读音相同，程度有别：“悲恸”指极度悲伤（恸：极其悲哀），程度重于“悲痛”（伤心难过）。因“欲绝”极言程度之深，规范写作“悲恸欲绝”而不作“悲痛欲绝”。",
+    "frequency": 19,
+    "phonetic": "bēi tòng（P7）"
+  }
+]

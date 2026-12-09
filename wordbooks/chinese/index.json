@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T22:45:00Z",
-  "total_books": 89,
-  "total_entries": 1428,
+  "updated_at": "2026-12-09T23:25:00Z",
+  "total_books": 91,
+  "total_entries": 1463,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -892,6 +892,26 @@
       "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p26.csv",
       "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p26.json",
       "csv_bytes": 5998
+    },
+    {
+      "id": "cn_denghuachang_shiyong_p01",
+      "name": "实用语文知识手册·第1辑（音序A至B上：易读错写错用错字词精辨，原书P1-P7）",
+      "source_pdf": "实用语文知识手册 (邓华昌编著)_part02_p26-50.pdf（原书 P1-P7）",
+      "drive_file_id": "14zsgbc_FTpmpFtEnYzuCbGOG_3uA3vXx",
+      "count": 19,
+      "csv_path": "wordbooks/chinese/cn_denghuachang_shiyong_p01.csv",
+      "godot_json_path": "godot/data/books/cn_denghuachang_shiyong_p01.json",
+      "csv_bytes": 6665
+    },
+    {
+      "id": "cn_denghuachang_shiyong_p02",
+      "name": "实用语文知识手册·第2辑（音序B下：易读错写错用错字词精辨，原书P8-P14）",
+      "source_pdf": "实用语文知识手册 (邓华昌编著)_part02_p26-50.pdf（原书 P8-P14）",
+      "drive_file_id": "14zsgbc_FTpmpFtEnYzuCbGOG_3uA3vXx",
+      "count": 16,
+      "csv_path": "wordbooks/chinese/cn_denghuachang_shiyong_p02.csv",
+      "godot_json_path": "godot/data/books/cn_denghuachang_shiyong_p02.json",
+      "csv_bytes": 6443
     }
   ]
 }

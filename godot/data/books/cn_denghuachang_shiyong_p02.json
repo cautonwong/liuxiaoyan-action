@@ -1,0 +1,162 @@
+[
+  {
+    "id": "cn_denghuachang_shiyong_p02_001",
+    "word": "败北（非方位） / 备受 vs 倍受",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "该队复赛败北；他的才华备受瞩目，女儿倍受父母宠爱。",
+    "translation": "“备”重范围完全，“倍”重程度加倍。",
+    "meaning": "①败北：“北”为古“背”字（败逃时背对敌人），不论逃向何方皆称败北（三战三北、追奔逐北），不表方位。②备受：“备”意为完全，强调范围广（备受主流作曲家青睐、备受煎熬）；倍受：“倍”意为加倍，强调程度更甚（妹妹倍受宠爱）。",
+    "frequency": 1,
+    "phonetic": "bài běi / bèi shòu（P8）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_002",
+    "word": "被难（非被非难） / 泽被后世（非表被动）",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "同胞被难（nàn），不可袖手旁观；都江堰泽被后世。",
+    "translation": "“被”古有“遭受、覆盖延及”实义，勿一概当被动解。",
+    "meaning": "①被难（bèi nàn）：“被”意为遭受，“难”指灾祸变故，意为遇难死亡或遭受灾难，并非“被指责非难”。②泽被后世：“被”意为及、延及（恩惠延及后代），不是被动介词。",
+    "frequency": 2,
+    "phonetic": "bèi nàn / zé bèi hòu shì（P8）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_003",
+    "word": "本案设计（非此案） / 本色（二读） / 夯汉（不读hāng）",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "英雄本色（sè）；本色（shǎi）儿家具；《西游记》称猪八戒“夯（bèn）货”。",
+    "translation": "“夯”在古白话“夯汉/夯货”中读bèn，今砸土读hāng。",
+    "meaning": "①本案设计：地产/装潢语境指“这一套房/这一间房”，不同于司法“此案”。②本色：běnsè（本来面貌素质：英雄本色）；běnshǎi（本色儿，物品本来颜色）。③夯汉：近代白话“夯”同“笨”，读bèn（蠢夯、夯货、心拙口夯）；作砸地基工具/动作时读hāng（夯实）。",
+    "frequency": 3,
+    "phonetic": "běn àn / běn sè / bèn hàn（P8-P9）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_004",
+    "word": "钢镚子（不作蹦子） / 荸荠（不读bójì）",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "兜里只剩几个钢镚子；清脆甘甜的荸荠（bíqi）。",
+    "translation": "“荸荠”轻声读bíqi，勿与“荠（jì）菜”混读。",
+    "meaning": "①钢镚子（钢镚儿）：指小型硬币，因属金属材质故从“钅”旁，不能误写作“蹦子”。②荸荠（bíqi）：水生球茎植物（俗称地梨/马蹄），不读bójì（“荠”在荠菜中读jì）。",
+    "frequency": 4,
+    "phonetic": "gāng bèng zi / bí qi（P9）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_005",
+    "word": "匕鬯不惊（非匕首） / 比丘尼 vs 比丘 vs 比基尼 / 比比皆是",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "军队所到之处，百姓安堵，匕鬯不惊；此类现象比比皆是。",
+    "translation": "“匕”在匕鬯不惊中是饭勺，在图穷匕见中是匕首。",
+    "meaning": "①匕鬯（bǐ chàng）不惊：“匕”指古代饭勺，“鬯”为祭祀香酒，喻军纪严明、百姓不受惊扰，非“图穷匕见”之匕首。②比丘尼（尼姑）别于比丘（和尚）与比基尼（三点式泳装）。③比比皆是：“比比”意为到处、处处（非“屡屡”），勿误写作“彼彼”。",
+    "frequency": 5,
+    "phonetic": "bǐ chàng bù jīng / bǐ bǐ（P9）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_006",
+    "word": "必须 vs 必需",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "你必须搞清楚这件事；空气和水是人类所必需的。",
+    "translation": "修饰动作选“必须（副）”，不可缺少选“必需（动）”。",
+    "meaning": "①必须：副词，表事实上或情理上一定要，只能作状语修饰动词，否定式为“无须/不须/不必”。②必需：动词，表一定得有、不可缺少，可带宾语或作定语（人体必需的营养元素）。",
+    "frequency": 6,
+    "phonetic": "bì xū（P10）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_007",
+    "word": "毕恭毕敬（不作必） / 毕肖 vs 逼肖",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "他毕恭毕敬地鞠躬；所绘花鸟无不逼肖。",
+    "translation": "牢记推荐词形“毕恭毕敬”。",
+    "meaning": "①毕恭毕敬：“毕”意为尽、完全，《第一批异形词整理表》定为推荐词形，不再写作“必恭必敬”。②毕肖：完全相像，程度更深且多用于自然形态比较（神态毕肖）；逼肖：接近原型、十分相像，多用于模仿者与原型比较（绢花与真花逼肖）。",
+    "frequency": 7,
+    "phonetic": "bì gōng bì jìng / bì xiào（P10）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_008",
+    "word": "闭口 vs 闭嘴 / 毙命 vs 毕命 / 刚愎自用（不作腹）",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "歹徒中弹毙命；横穿公路不幸毕命；他刚愎（bì）自用听不进劝告。",
+    "translation": "贬义丧命用“毙命”，中性意外用“毕命”。",
+    "meaning": "①闭口：不讲话、不发表意见（闭口不谈）；闭嘴：住口，多用于阻止别人继续说。②毙命：丧命，含贬义（歹徒毙命）；毕命：中性词，多指死于意外灾祸（车祸毕命）。③刚愎（bì）自用：“愎”从“忄”，指固执任性（贬义），勿误写作“腹”。",
+    "frequency": 8,
+    "phonetic": "bì kǒu / bì mìng / gāng bì（P10）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_009",
+    "word": "避讳（二读） / 皕宋楼（不读bài/bó） / 篦子（不作蓖子）",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "林黛玉避母名“敏”改读“密”；竹制篦（bì）子；皕（bì）宋楼。",
+    "translation": "竹制用“篦”，草本用“蓖”；二百为“皕（bì）”。",
+    "meaning": "①避讳：bìhuì（封建时代避君主尊长名讳，如唐避李世民改世为代）；bìhui（忌讳令人不快的字眼，如行船避翻/沉）。②皕（bì）：意为二百（清陆心源藏书楼“皕宋楼”），不读bài/bó；附合体规范字：甡/屾（shēn）、喆（同哲，用于人名），而“竝/槑”不规范。③篦子：竹制密齿梳具（竹字头），勿误写作植物“蓖麻”的“蓖”。",
+    "frequency": 9,
+    "phonetic": "bì huì / bì sòng lóu / bì zi（P10-P11）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_010",
+    "word": "避邪 vs 辟邪 / 完璧归赵（不作壁）",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "玉器完璧归赵、中西合璧；汉代石雕辟邪。",
+    "translation": "凡与玉器、完美相关皆从“玉”作“璧”。",
+    "meaning": "①避邪/辟邪：作动词均表驱避邪祟，今多写作“避邪”；但“辟邪”可作名词指古代降妖神兽，此时不能写作“避邪”。②完璧归赵：“璧”下为“玉”（圆形有孔玉器），璧谢、白璧无瑕、中西合璧、珠联璧合、怀璧其罪均从“玉”，勿写作墙壁的“壁”。",
+    "frequency": 10,
+    "phonetic": "bì xié / wán bì guī zhào（P11）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_011",
+    "word": "边缘 vs 边沿 / 针砭时弊（不作贬）",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "精神处于崩溃的边缘；痛下针砭（biān），针砭时弊。",
+    "translation": "抽象界限必用“边缘”；石针治病用“砭（biān）”。",
+    "meaning": "①边缘：既可用于具体事物（边缘地区），也可用于抽象事物（崩溃的边缘、边缘科学、边缘人）；边沿：一般只用于具体事物（桌子边沿、广场边沿）。②针砭（biān）：古代石针治病（左从“石”），喻尖锐批评（针砭时弊、寒风砭骨），勿写作褒贬的“贬（biǎn）”或“眨（zhǎ）”。",
+    "frequency": 11,
+    "phonetic": "biān yuán / zhēn biān（P11）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_012",
+    "word": "变型 vs 变形 / 辨难 vs 辩难 / 辨证施治（不作辩证）",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "中医讲究辨证施治；辩论会上双方互相辩难（nàn）。",
+    "translation": "区分“辨（分辨）”与“辩（争辩）”，“型（模式）”与“形（形状）”。",
+    "meaning": "①变型：改变类型或模式（转轨变型）；变形：改变形状外貌（木板变形、变形金刚）。②辨难（biànnán）：辨析疑难；辩难（biànnàn）：辩驳质问对方。③辨证施治：中医术语，辨别症候对症治疗，不能误写作哲学“辩证”。",
+    "frequency": 12,
+    "phonetic": "biàn xíng / biàn nán / biàn zhèng（P12）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_013",
+    "word": "标致 vs 美丽 / 标志（不作标识） / 表率 vs 榜样",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "国旗是国家的标志；领导干部应当成为群众的表率。",
+    "translation": "规范用“标志”不用“标识”；“表率”不与“树立”搭配。",
+    "meaning": "①标致：只形容人相貌姿态美（多用于女子），不可形容物；美丽人、物皆可。②标志（biāozhì）：规范写法不再写作“标识”（免误读biāoshí）。③表率：纯褒义，指好榜样（做群众的表率，不说“树立表率”）；榜样：中性，多指好也可指坏（树立榜样）。",
+    "frequency": 13,
+    "phonetic": "biāo zhi / biāo zhì / biǎo shuài（P12-P13）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_014",
+    "word": "瘪三（不读biěsān） / 文质彬彬（不作斌斌） / 濒临（不读pínlín） / 鬓角（不作鬓脚）",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "他文质彬彬；企业濒（bīn）临倒闭；两鬓（bìn）角已白。",
+    "translation": "“濒”统读bīn，“瘪三”读biēsān。",
+    "meaning": "①瘪三（biēsān）：上海话指游民，不读干瘪的biě。②文质彬彬（及彬彬有礼）：推荐词形，不宜写作“斌斌”（“斌”多用于人名）。③濒临（bīnlín）：紧靠临近（濒危、濒死同音），不读pín，不作“频”。④鬓角：规范写法，不再写作“鬓脚”。",
+    "frequency": 14,
+    "phonetic": "biē sān / bīn bīn / bīn lín / bìn jiǎo（P13）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_015",
+    "word": "付丙丁（非表次序） / 病征 vs 病症 / 摒挡（不读bǐngdǎng）",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "此信阅后付丙丁；从病征看疑患肺炎；摒挡（bìngdàng）行装。",
+    "translation": "“摒挡”读bìngdàng，意为料理收拾。",
+    "meaning": "①付丙丁（付丙）：天干配五行丙丁属火，代指“火”，意为阅后烧掉，非次序符号。②病征：疾病显示的征象（迹象）；病症：疾病本身（疑难病症）。③摒挡（bìngdàng）：料理、收拾（摒挡公务/行装），“挡”读dàng，不读dǎng。",
+    "frequency": 15,
+    "phonetic": "fù bǐng dīng / bìng zhēng / bìng dàng（P13-P14）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p02_016",
+    "word": "趵趵（不读bàobào） / 般若（不读bānruò） / 门钹（不作鈸/拨） / 舶来品（不作泊） / 晡 vs 哺",
+    "pack": "cn_denghuachang_shiyong_p02",
+    "example": "蹄声趵趵（bōbō）；佛经般若（bōrě）；进口舶来品；晡（bū）时城破。",
+    "translation": "记牢古梵语音译：般若（bōrě）、兰若（lánrě）。",
+    "meaning": "①趵趵（bōbō）：脚踏地声（蹄声趵趵），异于济南“趵（bào）突泉”。②般若（bōrě）：梵语指智慧（般若汤指酒）；另“兰若（rě）”指寺庙，“般（pán）乐”指游乐。③门钹（bó）：右边为“犮”，异于农具“鏺（pō）”。④舶来品：“舶”指航海大船，不可写作“泊来品”。⑤晡（bū）：申时（下午3–5点，晡食），异于哺育的“哺（bǔ）”。",
+    "frequency": 16,
+    "phonetic": "bō bō / bō rě / bó / bū（P14）"
+  }
+]

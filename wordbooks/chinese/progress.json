@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-09T22:45:00Z",
+  "updated_at": "2026-12-09T23:25:00Z",
   "completed_count": 5,
   "total_files": 16,
   "files": [
@@ -253,7 +253,12 @@
       "file_id": "1wN90TIw1uEFkcFv3axoL3TYokj3GokkU",
       "title": "实用语文知识手册 (邓华昌编著) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 117.7,
-      "status": "pending"
+      "status": "in_progress",
+      "completed_batches": [
+        "p01_音序A至B上：挨打至悲恸（part02 原书P1-P7）",
+        "p02_音序B下：败北至晡（part02 原书P8-P14）"
+      ],
+      "entries": 35
     },
     {
       "order": 15,
