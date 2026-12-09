@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-09T01:19:14Z",
+  "updated_at": "2026-12-09T01:25:53Z",
   "completed_count": 3,
   "total_files": 16,
   "files": [
@@ -117,9 +117,10 @@
       "status": "in_progress",
       "completed_batches": [
         "第一部分·一 语音（易错姓氏、历史人名与全国古音地名辑录）",
-        "第一部分·二 汉字（《第一批异形词整理表》规范词形与23组易混字精辨）"
+        "第一部分·二 汉字（《第一批异形词整理表》规范词形与23组易混字精辨）",
+        "第一部分·一 语音（2001-2005高考真题字音/106句多音字一语串记/常用词与成语易误读字）及二·数字规范（P1-P64）"
       ],
-      "entries": 27
+      "entries": 45
     },
     {
       "order": 8,

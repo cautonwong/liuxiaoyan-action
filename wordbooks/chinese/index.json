@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T01:19:14Z",
-  "total_books": 32,
-  "total_entries": 908,
+  "updated_at": "2026-12-09T01:25:53Z",
+  "total_books": 33,
+  "total_entries": 926,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -322,6 +322,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p24.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p24.json",
       "csv_bytes": 6282
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p2",
+      "name": "高中语文记忆手册·高考字音多音字与易误读成语",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强/郭良东主编) 第一部分·一及二（P1-P64）",
+      "drive_file_id": "1WJ4jFksWmSvnL0IgykZv-HAOAY6qfjWR",
+      "count": 18,
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p2.csv",
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p2.json",
+      "csv_bytes": 16811
     }
   ]
 }

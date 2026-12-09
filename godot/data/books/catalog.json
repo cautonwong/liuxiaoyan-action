@@ -220,5 +220,11 @@
     "name": "语文知识手册·常用文体与文学体裁写作",
     "count": 12,
     "source_tag": "cn_bianxiezu_yuwen_p24"
+  },
+  {
+    "id": "cn_wuzhiqiang_gz_yuwen_p2",
+    "name": "高中语文记忆手册·高考字音多音字与易误读成语",
+    "count": 18,
+    "source_tag": "cn_wuzhiqiang_gz_yuwen_p2"
   }
 ]
