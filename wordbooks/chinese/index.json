@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T20:20:00Z",
-  "total_books": 85,
-  "total_entries": 1403,
+  "updated_at": "2026-12-09T21:48:00Z",
+  "total_books": 87,
+  "total_entries": 1416,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -852,6 +852,26 @@
       "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p22.csv",
       "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p22.json",
       "csv_bytes": 7038
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p23",
+      "name": "博尔初中语文·第23辑（实践探究中：戏曲三大特色与五期演进·戏曲vs戏剧·对联六相格律与名联典故）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part12_p386-420.pdf（原书 P376-P393）",
+      "drive_file_id": "1rI9Q08R8UzzSWq8DnlYbV7DZaR2SgS76",
+      "count": 7,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p23.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p23.json",
+      "csv_bytes": 5821
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p24",
+      "name": "博尔初中语文·第24辑（实践探究下：中国传统节日与年俗全览·端午中秋寒食重阳起源传说·少数民族特色节日）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part12_p386-420.pdf（原书 P394-P410）",
+      "drive_file_id": "1rI9Q08R8UzzSWq8DnlYbV7DZaR2SgS76",
+      "count": 6,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p24.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p24.json",
+      "csv_bytes": 5165
     }
   ]
 }
