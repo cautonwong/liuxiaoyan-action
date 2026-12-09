@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T09:35:00Z",
-  "total_books": 63,
-  "total_entries": 1238,
+  "updated_at": "2026-12-09T10:42:00Z",
+  "total_books": 65,
+  "total_entries": 1256,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -632,6 +632,26 @@
       "csv_path": "wordbooks/chinese/cn_xuejinxing_gz_yuwen_p11.csv",
       "godot_json_path": "godot/data/books/cn_xuejinxing_gz_yuwen_p11.json",
       "csv_bytes": 7291
+    },
+    {
+      "id": "cn_boer_cz_yuwen",
+      "name": "博尔初中语文·第1辑（汉语拼音方案与正词法·声调轻声变调儿化隔音·汉字七体与六书造字）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part01_p1-35.pdf（原书 P003-P016、P023-P025）",
+      "drive_file_id": "1KPxvLoIy1y6NwHwvvUQ5mchskJPgUnIb",
+      "count": 10,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen.json",
+      "csv_bytes": 7898
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p2",
+      "name": "博尔初中语文·第2辑（附录一 A–Z 常见易读错字音全表精练）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part01_p1-35.pdf（原书 P016-P022）",
+      "drive_file_id": "1KPxvLoIy1y6NwHwvvUQ5mchskJPgUnIb",
+      "count": 8,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p2.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p2.json",
+      "csv_bytes": 6136
     }
   ]
 }

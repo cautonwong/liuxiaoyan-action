@@ -406,5 +406,17 @@
     "name": "薛金星高中语文·第11辑（小说与剧本阅读·现代诗鉴赏·新闻访谈传记与论述类文本解题全法）",
     "count": 8,
     "source_tag": "cn_xuejinxing_gz_yuwen_p11"
+  },
+  {
+    "id": "cn_boer_cz_yuwen",
+    "name": "博尔初中语文·第1辑（汉语拼音方案与正词法·声调轻声变调儿化隔音·汉字七体与六书造字）",
+    "count": 10,
+    "source_tag": "cn_boer_cz_yuwen"
+  },
+  {
+    "id": "cn_boer_cz_yuwen_p2",
+    "name": "博尔初中语文·第2辑（附录一 A–Z 常见易读错字音全表精练）",
+    "count": 8,
+    "source_tag": "cn_boer_cz_yuwen_p2"
   }
 ]
