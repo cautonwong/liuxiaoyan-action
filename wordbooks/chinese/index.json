@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T01:12:19Z",
-  "total_books": 23,
-  "total_entries": 772,
+  "updated_at": "2026-12-09T01:13:09Z",
+  "total_books": 24,
+  "total_entries": 788,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -232,6 +232,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p15.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p15.json",
       "csv_bytes": 6203
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p16",
+      "name": "语文知识手册·现代作家作品精要（中）",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第13章·现代作家作品（中）（丁玲/吴伯箫/吴晗/老舍/巴金/臧克家/赵树理/周立波/曹禺/何其芳/艾青/唐弢/周而复/姚雪垠/徐迟/刘白羽 P426-P442）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 16,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p16.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p16.json",
+      "csv_bytes": 7211
     }
   ]
 }
