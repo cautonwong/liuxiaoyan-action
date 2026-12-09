@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T01:17:46Z",
-  "total_books": 30,
-  "total_entries": 881,
+  "updated_at": "2026-12-09T01:18:30Z",
+  "total_books": 31,
+  "total_entries": 896,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -302,6 +302,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p22.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p22.json",
       "csv_bytes": 6842
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p23",
+      "name": "语文知识手册·写作基础知识精要",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第6章·第一节 写作基础知识（题目与审题/主题提炼/选材/结构/五大表达方式 P99-P122）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 15,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p23.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p23.json",
+      "csv_bytes": 6973
     }
   ]
 }
