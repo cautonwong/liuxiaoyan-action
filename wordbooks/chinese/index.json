@@ -1,7 +1,7 @@
 {
   "updated_at": "2026-12-09T01:16:11Z",
-  "total_books": 27,
-  "total_entries": 837,
+  "total_books": 28,
+  "total_entries": 852,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -272,6 +272,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p19.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p19.json",
       "csv_bytes": 6002
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p20",
+      "name": "语文知识手册·文言句法省略与词类活用",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第8章·一至三节（文言句法/判断句/倒装/被动/省略/实词活用 P206-P217）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 15,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p20.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p20.json",
+      "csv_bytes": 6787
     }
   ]
 }
