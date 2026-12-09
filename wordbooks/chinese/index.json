@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T13:08:00Z",
-  "total_books": 71,
-  "total_entries": 1303,
+  "updated_at": "2026-12-09T14:09:00Z",
+  "total_books": 73,
+  "total_entries": 1318,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -712,6 +712,26 @@
       "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p8.csv",
       "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p8.json",
       "csv_bytes": 8051
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p9",
+      "name": "博尔初中语文·第9辑（修辞第2–16种：比拟比喻辨析·夸张借代对偶排比设问反问·对比反复引用双关反语顶真互文回环）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part05_p141-175.pdf（原书 P131-P148）",
+      "drive_file_id": "1utLvzOeca40r1oHPBSStpJwGNOpwiT21",
+      "count": 8,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p9.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p9.json",
+      "csv_bytes": 7476
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p10",
+      "name": "博尔初中语文·第10辑（修辞第17–24种：通感移就移情拈连映衬仿词呼告用典及古诗文20借代集锦）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part05_p141-175.pdf（原书 P148-P165）",
+      "drive_file_id": "1utLvzOeca40r1oHPBSStpJwGNOpwiT21",
+      "count": 7,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p10.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p10.json",
+      "csv_bytes": 6270
     }
   ]
 }
