@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T16:30:00Z",
-  "total_books": 77,
-  "total_entries": 1350,
+  "updated_at": "2026-12-09T17:52:00Z",
+  "total_books": 79,
+  "total_entries": 1366,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -772,6 +772,26 @@
       "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p14.csv",
       "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p14.json",
       "csv_bytes": 7344
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p15",
+      "name": "博尔初中语文·第15辑（说明文十大方法·新闻通讯传记·古诗分类与22种表现手法）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part08_p246-280.pdf（原书 P237-P254）",
+      "drive_file_id": "176M9N0dzKoNvPfF6Qce5GnuTGUKdz1GV",
+      "count": 8,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p15.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p15.json",
+      "csv_bytes": 8742
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p16",
+      "name": "博尔初中语文·第16辑（古文阅读全攻略：古代20文体·词类活用·通假异读古今异义·四大句式·实词八法与翻译六字诀）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part08_p246-280.pdf（原书 P255-P266）",
+      "drive_file_id": "176M9N0dzKoNvPfF6Qce5GnuTGUKdz1GV",
+      "count": 8,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p16.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p16.json",
+      "csv_bytes": 8288
     }
   ]
 }
