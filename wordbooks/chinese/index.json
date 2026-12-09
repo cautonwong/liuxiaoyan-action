@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T14:09:00Z",
-  "total_books": 73,
-  "total_entries": 1318,
+  "updated_at": "2026-12-09T15:58:00Z",
+  "total_books": 75,
+  "total_entries": 1334,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -732,6 +732,26 @@
       "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p10.csv",
       "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p10.json",
       "csv_bytes": 6270
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p11",
+      "name": "博尔初中语文·第11辑（第7章文学常识上：附录四修辞范例精选·先秦至现当代重要作家全表·文学四期界定）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part06_p176-210.pdf（原书 P166-P189）",
+      "drive_file_id": "1NduEm1uykmNvCWMakIUer3iIYhZYOJrn",
+      "count": 8,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p11.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p11.json",
+      "csv_bytes": 8527
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p12",
+      "name": "博尔初中语文·第12辑（第7章文学常识下：经史子集15典籍·12中外名著·七大史书体例·文学流派并称与数字文化）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part06_p176-210.pdf（原书 P190-P200）",
+      "drive_file_id": "1NduEm1uykmNvCWMakIUer3iIYhZYOJrn",
+      "count": 8,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p12.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p12.json",
+      "csv_bytes": 7949
     }
   ]
 }
