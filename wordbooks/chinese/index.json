@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T17:52:00Z",
-  "total_books": 79,
-  "total_entries": 1366,
+  "updated_at": "2026-12-09T18:51:00Z",
+  "total_books": 81,
+  "total_entries": 1379,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -792,6 +792,26 @@
       "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p16.csv",
       "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p16.json",
       "csv_bytes": 8288
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p17",
+      "name": "博尔初中语文·第17辑（口语交际全章：倾听五心·表达四要求·讨论设计·交谈四策略与中考四大题型）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part09_p281-315.pdf（原书 P269-P289）",
+      "drive_file_id": "1JljWzjcwKeFOSRxg66zHdwqyycfXvGx3",
+      "count": 7,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p17.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p17.json",
+      "csv_bytes": 6147
+    },
+    {
+      "id": "cn_boer_cz_yuwen_p18",
+      "name": "博尔初中语文·第18辑（写作上：中考作文四维评分标准·素材积累与选材三原则·构思五法与立意四维）",
+      "source_pdf": "初中语文基础知识手册 (博尔主编)_part09_p281-315.pdf（原书 P290-P305）",
+      "drive_file_id": "1JljWzjcwKeFOSRxg66zHdwqyycfXvGx3",
+      "count": 6,
+      "csv_path": "wordbooks/chinese/cn_boer_cz_yuwen_p18.csv",
+      "godot_json_path": "godot/data/books/cn_boer_cz_yuwen_p18.json",
+      "csv_bytes": 4968
     }
   ]
 }
