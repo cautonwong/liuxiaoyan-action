@@ -262,5 +262,65 @@
     "name": "中学语文基础知识·第3辑（文言断句与翻译口诀·易错字音与读破古音·三大检字法·命题与各体写作全要领）",
     "count": 20,
     "source_tag": "cn_lixilan_zx_yuwen_p3"
+  },
+  {
+    "id": "cn_caoweinian_gz_yuwen_p3",
+    "name": "高中语文基础知识·第3辑（18个文言虚词·四大特殊句式·45个固定结构·断句与翻译全法）",
+    "count": 13,
+    "source_tag": "cn_caoweinian_gz_yuwen_p3"
+  },
+  {
+    "id": "cn_caoweinian_gz_yuwen_p4",
+    "name": "高中语文基础知识·第4辑（古今中外文学常识·文学史第一·并称合称·古代文化常识全编）",
+    "count": 13,
+    "source_tag": "cn_caoweinian_gz_yuwen_p4"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p3",
+    "name": "初中语文基础知识·第3辑（文言六虚词·特殊句式·53个固定结构·文学与天文历法节日常识）",
+    "count": 10,
+    "source_tag": "cn_caoweinian_cz_yuwen_p3"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p4",
+    "name": "初中语文基础知识·第4辑（诗歌散文小说戏剧体裁·古代文体与史书体例·现代文阅读要点）",
+    "count": 8,
+    "source_tag": "cn_caoweinian_cz_yuwen_p4"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p5",
+    "name": "初中语文基础知识·第5辑（42条励志名言警句·175句课内外古诗词名句分类全辑）",
+    "count": 7,
+    "source_tag": "cn_caoweinian_cz_yuwen_p5"
+  },
+  {
+    "id": "cn_zhangrenxian_cz_yuwen_p3",
+    "name": "新课标初中语文·第3辑（中国现当代名著导读·世界经典名著导读全编）",
+    "count": 8,
+    "source_tag": "cn_zhangrenxian_cz_yuwen_p3"
+  },
+  {
+    "id": "cn_zhangrenxian_cz_yuwen_p4",
+    "name": "新课标初中语文·第4辑（阅读鉴赏四步答题法·五大体裁鉴赏·记叙文写作核心技法）",
+    "count": 7,
+    "source_tag": "cn_zhangrenxian_cz_yuwen_p4"
+  },
+  {
+    "id": "cn_zhangrenxian_cz_yuwen_p5",
+    "name": "新课标初中语文·第5辑（86条歇后语·考场作文五步法·口语交际与朗诵·标点符号史·数字常识与文学奖节气）",
+    "count": 9,
+    "source_tag": "cn_zhangrenxian_cz_yuwen_p5"
+  },
+  {
+    "id": "cn_wuzhiqiang_gz_yuwen_p3",
+    "name": "高中语文记忆手册·第3辑（50+高频近义实词精辨·成语误用八陷阱·110组近义成语对比）",
+    "count": 10,
+    "source_tag": "cn_wuzhiqiang_gz_yuwen_p3"
+  },
+  {
+    "id": "cn_wuzhiqiang_gz_yuwen_p4",
+    "name": "高中语文记忆手册·第4辑（虚词误用十陷阱·73组虚词辨析·六大病句类型与修辞扩展压缩）",
+    "count": 9,
+    "source_tag": "cn_wuzhiqiang_gz_yuwen_p4"
   }
 ]

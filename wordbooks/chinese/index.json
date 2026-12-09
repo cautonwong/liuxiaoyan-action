@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T07:25:00Z",
-  "total_books": 39,
-  "total_entries": 1033,
+  "updated_at": "2026-12-09T07:35:00Z",
+  "total_books": 49,
+  "total_entries": 1127,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -392,6 +392,106 @@
       "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p3.csv",
       "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p3.json",
       "csv_bytes": 13255
+    },
+    {
+      "id": "cn_caoweinian_gz_yuwen_p3",
+      "name": "高中语文基础知识·第3辑（18个文言虚词·四大特殊句式·45个固定结构·断句与翻译全法）",
+      "source_pdf": "高中语文基础知识手册 (曹慰年主编)_part02_p151-300.pdf（原书 P141-P178）",
+      "drive_file_id": "1po3eeW_j90dKA9s3SFnj5IjbuDknUlcE",
+      "count": 13,
+      "csv_path": "wordbooks/chinese/cn_caoweinian_gz_yuwen_p3.csv",
+      "godot_json_path": "godot/data/books/cn_caoweinian_gz_yuwen_p3.json",
+      "csv_bytes": 7221
+    },
+    {
+      "id": "cn_caoweinian_gz_yuwen_p4",
+      "name": "高中语文基础知识·第4辑（古今中外文学常识·文学史第一·并称合称·古代文化常识全编）",
+      "source_pdf": "高中语文基础知识手册 (曹慰年主编)_part02_p151-300.pdf（原书 P181-P220）",
+      "drive_file_id": "1po3eeW_j90dKA9s3SFnj5IjbuDknUlcE",
+      "count": 13,
+      "csv_path": "wordbooks/chinese/cn_caoweinian_gz_yuwen_p4.csv",
+      "godot_json_path": "godot/data/books/cn_caoweinian_gz_yuwen_p4.json",
+      "csv_bytes": 10197
+    },
+    {
+      "id": "cn_caoweinian_cz_yuwen_p3",
+      "name": "初中语文基础知识·第3辑（文言六虚词·特殊句式·53个固定结构·文学与天文历法节日常识）",
+      "source_pdf": "初中语文基础知识手册 (曹慰年主编)_part02_p121-226.pdf（原书 P111-P148）",
+      "drive_file_id": "1SIeVPmPrf0k9ulXFjarG3YrDa0vN2G3_",
+      "count": 10,
+      "csv_path": "wordbooks/chinese/cn_caoweinian_cz_yuwen_p3.csv",
+      "godot_json_path": "godot/data/books/cn_caoweinian_cz_yuwen_p3.json",
+      "csv_bytes": 6303
+    },
+    {
+      "id": "cn_caoweinian_cz_yuwen_p4",
+      "name": "初中语文基础知识·第4辑（诗歌散文小说戏剧体裁·古代文体与史书体例·现代文阅读要点）",
+      "source_pdf": "初中语文基础知识手册 (曹慰年主编)_part02_p121-226.pdf（原书 P151-P187）",
+      "drive_file_id": "1SIeVPmPrf0k9ulXFjarG3YrDa0vN2G3_",
+      "count": 8,
+      "csv_path": "wordbooks/chinese/cn_caoweinian_cz_yuwen_p4.csv",
+      "godot_json_path": "godot/data/books/cn_caoweinian_cz_yuwen_p4.json",
+      "csv_bytes": 5222
+    },
+    {
+      "id": "cn_caoweinian_cz_yuwen_p5",
+      "name": "初中语文基础知识·第5辑（42条励志名言警句·175句课内外古诗词名句分类全辑）",
+      "source_pdf": "初中语文基础知识手册 (曹慰年主编)_part03_p227-241.pdf（原书 P217-P230）",
+      "drive_file_id": "1OGmE7C91hqA3b0YAskdE-W6GQgN05uca",
+      "count": 7,
+      "csv_path": "wordbooks/chinese/cn_caoweinian_cz_yuwen_p5.csv",
+      "godot_json_path": "godot/data/books/cn_caoweinian_cz_yuwen_p5.json",
+      "csv_bytes": 4213
+    },
+    {
+      "id": "cn_zhangrenxian_cz_yuwen_p3",
+      "name": "新课标初中语文·第3辑（中国现当代名著导读·世界经典名著导读全编）",
+      "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编)_part02_p182-362.pdf（原书 P163-P210）",
+      "drive_file_id": "1mOeUSeMX9mOwcZBJr-hMUE9Rz06tK4Bx",
+      "count": 8,
+      "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p3.csv",
+      "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p3.json",
+      "csv_bytes": 5289
+    },
+    {
+      "id": "cn_zhangrenxian_cz_yuwen_p4",
+      "name": "新课标初中语文·第4辑（阅读鉴赏四步答题法·五大体裁鉴赏·记叙文写作核心技法）",
+      "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编)_part02_p182-362.pdf（原书 P211-P241）",
+      "drive_file_id": "1mOeUSeMX9mOwcZBJr-hMUE9Rz06tK4Bx",
+      "count": 7,
+      "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p4.csv",
+      "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p4.json",
+      "csv_bytes": 3640
+    },
+    {
+      "id": "cn_zhangrenxian_cz_yuwen_p5",
+      "name": "新课标初中语文·第5辑（86条歇后语·考场作文五步法·口语交际与朗诵·标点符号史·数字常识与文学奖节气）",
+      "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编)_part03_p363-449.pdf（原书 P343-P422）",
+      "drive_file_id": "11PSg7MfiZDiBT3YdwYs7pvkCiBpkSwAd",
+      "count": 9,
+      "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p5.csv",
+      "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p5.json",
+      "csv_bytes": 5113
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p3",
+      "name": "高中语文记忆手册·第3辑（50+高频近义实词精辨·成语误用八陷阱·110组近义成语对比）",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强/郭良东主编)_part02_p159-316.pdf（原书 P146-P187）",
+      "drive_file_id": "1SbExJtiGIcEqDBgZ4wZcok_KyHZ3eyHY",
+      "count": 10,
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p3.csv",
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p3.json",
+      "csv_bytes": 7776
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p4",
+      "name": "高中语文记忆手册·第4辑（虚词误用十陷阱·73组虚词辨析·六大病句类型与修辞扩展压缩）",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强/郭良东主编)_part02_p159-316.pdf（原书 P187-P225）",
+      "drive_file_id": "1SbExJtiGIcEqDBgZ4wZcok_KyHZ3eyHY",
+      "count": 9,
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p4.csv",
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p4.json",
+      "csv_bytes": 5810
     }
   ]
 }
