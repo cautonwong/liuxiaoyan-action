@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T01:16:55Z",
-  "total_books": 29,
-  "total_entries": 865,
+  "updated_at": "2026-12-09T01:17:46Z",
+  "total_books": 30,
+  "total_entries": 881,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -292,6 +292,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p21.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p21.json",
       "csv_bytes": 6777
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p22",
+      "name": "语文知识手册·文言虚词（下）与古文今译",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第8章·四节（下）至五节（即/然/虽/夫/况/也/矣/焉/耳/乎/欤/耶/哉与古文今译原则方法 P233-P257）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 16,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p22.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p22.json",
+      "csv_bytes": 6842
     }
   ]
 }
