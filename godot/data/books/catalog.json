@@ -382,5 +382,17 @@
     "name": "高中语文薛金星·第7辑（出版物数字规范·九类关联词配对·逻辑推理与扩展压缩仿写）",
     "count": 7,
     "source_tag": "cn_xuejinxing_gz_yuwen_p7"
+  },
+  {
+    "id": "cn_xuejinxing_gz_yuwen_p8",
+    "name": "薛金星高中语文·第8辑（现当代与外国文学常识·中外作品作家并称·文学流派与思潮）",
+    "count": 12,
+    "source_tag": "cn_xuejinxing_gz_yuwen_p8"
+  },
+  {
+    "id": "cn_xuejinxing_gz_yuwen_p9",
+    "name": "薛金星高中语文·第9辑（文学体裁与史书体例·律诗平仄排序·先秦至唐五代诗文名句）",
+    "count": 10,
+    "source_tag": "cn_xuejinxing_gz_yuwen_p9"
   }
 ]

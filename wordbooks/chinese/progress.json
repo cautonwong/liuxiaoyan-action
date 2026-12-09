@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-09T08:30:00Z",
+  "updated_at": "2026-12-09T08:40:00Z",
   "completed_count": 3,
   "total_files": 16,
   "files": [
@@ -167,9 +167,11 @@
         "p4_最新流行词语与新词新语A-Z集释（part02 原书P145-P156）",
         "p5_14类词性与兼类辨析·短语层次·7类特殊单句与复句句群画线分析（part02 原书P157-P171）",
         "p6_辨析病句六法·七大语法与两大语义语病·18个高考命题陷阱与修改三原则（part02 原书P171-P190）",
-        "p7_出版物数字规范·九类关联词配对·逻辑推理与扩展压缩仿写（part02 原书P190-P205）"
+        "p7_出版物数字规范·九类关联词配对·逻辑推理与扩展压缩仿写（part02 原书P190-P205）",
+        "p8_现当代与外国文学常识·中外作品作家并称·文学流派与思潮（part03 原书P263-P313）",
+        "p9_文学体裁与史书体例·律诗平仄排序·先秦至唐五代诗文名句（part03 原书P314-P342）"
       ],
-      "entries": 115
+      "entries": 137
     },
     {
       "order": 10,
