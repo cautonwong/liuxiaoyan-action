@@ -232,5 +232,35 @@
     "name": "初中语文基础知识手册·第2辑（拼音正词与音变·审音表·错别字·45组同音词辨析·句子成分与复句）",
     "count": 19,
     "source_tag": "cn_caoweinian_cz_yuwen_p2"
+  },
+  {
+    "id": "cn_zhangrenxian_cz_yuwen_p2",
+    "name": "新课标初中语文必备知识手册·第2辑（声韵拼读与叠音词·100易错字·短语熟语·病句与句式变换·标点修辞与中考语用·文言句型口诀）",
+    "count": 18,
+    "source_tag": "cn_zhangrenxian_cz_yuwen_p2"
+  },
+  {
+    "id": "cn_xuejinxing_gz_yuwen_p2",
+    "name": "高中语文薛金星·第2辑（朗读停顿重音句调·多音字全表·审音表53统读·检字法·百组易混字与次序标点）",
+    "count": 18,
+    "source_tag": "cn_xuejinxing_gz_yuwen_p2"
+  },
+  {
+    "id": "cn_lixilan_zx_yuwen_p2",
+    "name": "中学语文基础知识·第2辑（体裁特征·同义词细辨·缩略与褒贬成语·援引古句·七大复句·点号与炼句修辞精讲）",
+    "count": 16,
+    "source_tag": "cn_lixilan_zx_yuwen_p2"
+  },
+  {
+    "id": "cn_caoweinian_gz_yuwen_p2",
+    "name": "高中语文基础知识·第2辑（拼音正词与音变·易错字音声调多音字补遗·84错别字与29组对照·数字细则与句法符号）",
+    "count": 16,
+    "source_tag": "cn_caoweinian_gz_yuwen_p2"
+  },
+  {
+    "id": "cn_lixilan_zx_yuwen_p3",
+    "name": "中学语文基础知识·第3辑（文言断句与翻译口诀·易错字音与读破古音·三大检字法·命题与各体写作全要领）",
+    "count": 20,
+    "source_tag": "cn_lixilan_zx_yuwen_p3"
   }
 ]

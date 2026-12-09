@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T02:28:12Z",
-  "total_books": 34,
-  "total_entries": 945,
+  "updated_at": "2026-12-09T07:25:00Z",
+  "total_books": 39,
+  "total_entries": 1033,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -342,6 +342,56 @@
       "csv_path": "wordbooks/chinese/cn_caoweinian_cz_yuwen_p2.csv",
       "godot_json_path": "godot/data/books/cn_caoweinian_cz_yuwen_p2.json",
       "csv_bytes": 19203
+    },
+    {
+      "id": "cn_zhangrenxian_cz_yuwen_p2",
+      "name": "新课标初中语文必备知识手册·第2辑（声韵拼读与叠音词·100易错字·短语熟语·病句与句式变换·标点修辞与中考语用·文言句型口诀）",
+      "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编, 张仁贤主编, 张仁贤) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "drive_file_id": "1djcUBokOMh3ziGZxT1PvD35DfDAookWf",
+      "count": 18,
+      "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p2.csv",
+      "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p2.json",
+      "csv_bytes": 14935
+    },
+    {
+      "id": "cn_xuejinxing_gz_yuwen_p2",
+      "name": "高中语文薛金星·第2辑（朗读停顿重音句调·多音字全表·审音表53统读·检字法·百组易混字与次序标点）",
+      "source_pdf": "高中语文基础知识手册：第十七次修订 (薛金星) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "drive_file_id": "1VCXU-J1XfmF86i3o4ilviXz4LRTHG9Mr",
+      "count": 18,
+      "csv_path": "wordbooks/chinese/cn_xuejinxing_gz_yuwen_p2.csv",
+      "godot_json_path": "godot/data/books/cn_xuejinxing_gz_yuwen_p2.json",
+      "csv_bytes": 14722
+    },
+    {
+      "id": "cn_lixilan_zx_yuwen_p2",
+      "name": "中学语文基础知识·第2辑（体裁特征·同义词细辨·缩略与褒贬成语·援引古句·七大复句·点号与炼句修辞精讲）",
+      "source_pdf": "中学基础知识手册 语文 (李锡澜编写) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "drive_file_id": "18y93TAby3miWOibQYJRcVcoAWR6nYov4",
+      "count": 16,
+      "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p2.csv",
+      "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p2.json",
+      "csv_bytes": 7171
+    },
+    {
+      "id": "cn_caoweinian_gz_yuwen_p2",
+      "name": "高中语文基础知识·第2辑（拼音正词与音变·易错字音声调多音字补遗·84错别字与29组对照·数字细则与句法符号）",
+      "source_pdf": "高中语文基础知识手册 (Pdg2Pic, 曹慰年主编) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "drive_file_id": "1RT8ZBlKJiuTWJi0c7nRRM9mxL3UnsvZL",
+      "count": 16,
+      "csv_path": "wordbooks/chinese/cn_caoweinian_gz_yuwen_p2.csv",
+      "godot_json_path": "godot/data/books/cn_caoweinian_gz_yuwen_p2.json",
+      "csv_bytes": 11204
+    },
+    {
+      "id": "cn_lixilan_zx_yuwen_p3",
+      "name": "中学语文基础知识·第3辑（文言断句与翻译口诀·易错字音与读破古音·三大检字法·命题与各体写作全要领）",
+      "source_pdf": "中学基础知识手册 语文 (李锡澜编写) _part02_p229-405.pdf（原书 P217-P296）",
+      "drive_file_id": "1yFDEDU0h1EjEBbYdwvBH55E_bPXnN9E-",
+      "count": 20,
+      "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p3.csv",
+      "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p3.json",
+      "csv_bytes": 13255
     }
   ]
 }
