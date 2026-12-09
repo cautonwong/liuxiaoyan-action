@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T07:35:00Z",
-  "total_books": 49,
-  "total_entries": 1127,
+  "updated_at": "2026-12-09T08:30:00Z",
+  "total_books": 59,
+  "total_entries": 1196,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -492,6 +492,106 @@
       "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p4.csv",
       "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p4.json",
       "csv_bytes": 5810
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p5",
+      "name": "高中语文记忆手册·第5辑（课内外名言警句84则·古今异义七大演变与98个高频实例）",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强/郭良东主编)_part03_p317-407.pdf（原书 P304-P317）",
+      "drive_file_id": "1Ifc25TZafhxFczNc6hLQ628DO1icvx6f",
+      "count": 8,
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p5.csv",
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p5.json",
+      "csv_bytes": 5498
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p6",
+      "name": "高中语文记忆手册·第6辑（30个偏义复词与4个兼词·105个通假古今异体字·词类活用八类与成语活用）",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强/郭良东主编)_part03_p317-407.pdf（原书 P317-P329）",
+      "drive_file_id": "1Ifc25TZafhxFczNc6hLQ628DO1icvx6f",
+      "count": 8,
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p6.csv",
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p6.json",
+      "csv_bytes": 5000
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p7",
+      "name": "高中语文记忆手册·第7辑（18个文言虚词全解·文言七大特殊句式与25个固定句式）",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强/郭良东主编)_part03_p317-407.pdf（原书 P329-P345）",
+      "drive_file_id": "1Ifc25TZafhxFczNc6hLQ628DO1icvx6f",
+      "count": 7,
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p7.csv",
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p7.json",
+      "csv_bytes": 4791
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p8",
+      "name": "高中语文记忆手册·第8辑（古诗体裁与五大题材·历代诗风·十大修辞七大手法·35组经典意象典故）",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强/郭良东主编)_part03_p317-407.pdf（原书 P345-P373）",
+      "drive_file_id": "1Ifc25TZafhxFczNc6hLQ628DO1icvx6f",
+      "count": 9,
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p8.csv",
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p8.json",
+      "csv_bytes": 4880
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p9",
+      "name": "高中语文记忆手册·第9辑（现代文科技文与社科文阅读考点·四步解题法与信息筛选策略）",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强/郭良东主编)_part03_p317-407.pdf（原书 P374-P383）",
+      "drive_file_id": "1Ifc25TZafhxFczNc6hLQ628DO1icvx6f",
+      "count": 4,
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p9.csv",
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p9.json",
+      "csv_bytes": 2115
+    },
+    {
+      "id": "cn_xuejinxing_gz_yuwen_p3",
+      "name": "高中语文薛金星·第3辑（K–Z近义成语30组精辨·常见熟语谚语歇后语A–Z集释）",
+      "source_pdf": "高中语文基础知识手册：第十七次修订 (薛金星)_part02_p138-274.pdf（原书 P126-P145）",
+      "drive_file_id": "1v8hHfu0h2nu31GnYN98wDkKid9lDrfSC",
+      "count": 7,
+      "csv_path": "wordbooks/chinese/cn_xuejinxing_gz_yuwen_p3.csv",
+      "godot_json_path": "godot/data/books/cn_xuejinxing_gz_yuwen_p3.json",
+      "csv_bytes": 5737
+    },
+    {
+      "id": "cn_xuejinxing_gz_yuwen_p4",
+      "name": "高中语文薛金星·第4辑（最新流行词语与新词新语A–Z集释）",
+      "source_pdf": "高中语文基础知识手册：第十七次修订 (薛金星)_part02_p138-274.pdf（原书 P145-P156）",
+      "drive_file_id": "1v8hHfu0h2nu31GnYN98wDkKid9lDrfSC",
+      "count": 5,
+      "csv_path": "wordbooks/chinese/cn_xuejinxing_gz_yuwen_p4.csv",
+      "godot_json_path": "godot/data/books/cn_xuejinxing_gz_yuwen_p4.json",
+      "csv_bytes": 3218
+    },
+    {
+      "id": "cn_xuejinxing_gz_yuwen_p5",
+      "name": "高中语文薛金星·第5辑（14类词性与兼类辨析·短语层次·7类特殊单句与复句句群画线分析）",
+      "source_pdf": "高中语文基础知识手册：第十七次修订 (薛金星)_part02_p138-274.pdf（原书 P157-P171）",
+      "drive_file_id": "1v8hHfu0h2nu31GnYN98wDkKid9lDrfSC",
+      "count": 7,
+      "csv_path": "wordbooks/chinese/cn_xuejinxing_gz_yuwen_p5.csv",
+      "godot_json_path": "godot/data/books/cn_xuejinxing_gz_yuwen_p5.json",
+      "csv_bytes": 4390
+    },
+    {
+      "id": "cn_xuejinxing_gz_yuwen_p6",
+      "name": "高中语文薛金星·第6辑（辨析病句六法·七大语法与两大语义语病·18个高考命题陷阱与修改三原则）",
+      "source_pdf": "高中语文基础知识手册：第十七次修订 (薛金星)_part02_p138-274.pdf（原书 P171-P190）",
+      "drive_file_id": "1v8hHfu0h2nu31GnYN98wDkKid9lDrfSC",
+      "count": 7,
+      "csv_path": "wordbooks/chinese/cn_xuejinxing_gz_yuwen_p6.csv",
+      "godot_json_path": "godot/data/books/cn_xuejinxing_gz_yuwen_p6.json",
+      "csv_bytes": 4581
+    },
+    {
+      "id": "cn_xuejinxing_gz_yuwen_p7",
+      "name": "高中语文薛金星·第7辑（出版物数字规范·九类关联词配对·逻辑推理与扩展压缩仿写）",
+      "source_pdf": "高中语文基础知识手册：第十七次修订 (薛金星)_part02_p138-274.pdf（原书 P190-P205）",
+      "drive_file_id": "1v8hHfu0h2nu31GnYN98wDkKid9lDrfSC",
+      "count": 7,
+      "csv_path": "wordbooks/chinese/cn_xuejinxing_gz_yuwen_p7.csv",
+      "godot_json_path": "godot/data/books/cn_xuejinxing_gz_yuwen_p7.json",
+      "csv_bytes": 3911
     }
   ]
 }
