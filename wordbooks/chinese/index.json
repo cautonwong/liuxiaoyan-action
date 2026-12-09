@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T01:16:11Z",
-  "total_books": 28,
-  "total_entries": 852,
+  "updated_at": "2026-12-09T01:16:55Z",
+  "total_books": 29,
+  "total_entries": 865,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -282,6 +282,16 @@
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p20.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p20.json",
       "csv_bytes": 6787
+    },
+    {
+      "id": "cn_bianxiezu_yuwen_p21",
+      "name": "语文知识手册·文言常用虚词精讲（上）",
+      "source_pdf": "语文知识手册 (《语文知识手册》编写组编) 第8章·四节（上）文言常用虚词（之/其/者/所/或/莫无/且/乃/于/与/以/而/则 P217-P232）",
+      "drive_file_id": "1wM6qLA7K1B32HJMTjSkn82oaC-5-J3-R",
+      "count": 13,
+      "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p21.csv",
+      "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p21.json",
+      "csv_bytes": 6777
     }
   ]
 }
