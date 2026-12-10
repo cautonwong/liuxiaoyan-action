@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-10T09:05:00Z",
+  "updated_at": "2026-12-10T11:00:00Z",
   "completed_count": 5,
   "total_files": 16,
   "files": [
@@ -276,9 +276,11 @@
         "p19_音序Q完及R全：穷家富路至爇（part11 原书P215-P225）",
         "p20_音序S上：仨至什一（part11 原书P226-P239）",
         "p21_音序S完：时过境迁至损坏（part12 原书P240-P253）",
-        "p22_音序T上：他们至湍急（part12 原书P254-P264）"
+        "p22_音序T上：他们至湍急（part12 原书P254-P264）",
+        "p23_音序T完及W全：忒甜至寤生（part13 原书P265-P281）",
+        "p24_音序X上：白皙至枭首（part13 原书P282-P289）"
       ],
-      "entries": 365
+      "entries": 388
     },
     {
       "order": 15,
