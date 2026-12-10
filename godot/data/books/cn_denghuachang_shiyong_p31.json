@@ -1,0 +1,122 @@
+[
+  {
+    "id": "cn_denghuachang_shiyong_p31_001",
+    "word": "易错地名（一）：甪直·厦门·耒阳·株洲·满洲·黟县·繁峙·石嘴山·尖沙咀·茌平·海参崴",
+    "pack": "cn_denghuachang_shiyong_p31",
+    "example": "江苏甪（Lù）直、福建厦（Xià）门、山西繁峙（shì）、香港尖沙咀（zuǐ）、海参崴（wǎi）。",
+    "translation": "厦门读Xià、繁峙读shì、海参崴读wǎi、耒阳读Lěi、株洲用洲不用州。",
+    "meaning": "①甪直（Lùzhí，江苏，叶圣陶家乡）。②厦门（Xiàmén，噶厦同读xià，不读shà）。③耒阳（Lěiyáng，湖南，三横耒不作莱）。④株洲（湖南，泥沙淤积陆地用洲）、满洲/满洲里（用洲；台湾屏东“满州”用州）。⑤黟县（Yīxiàn，安徽）。⑥繁峙（Fánshì，山西，不读zhì）。⑦石嘴山/陆家嘴用“嘴”不作咀；香港“尖沙咀”咀读zuǐ属特例。⑧茌平（Chípíng，山东，不作茬）。⑨海参崴（Hǎishēnwǎi，不读wēi不作威）。",
+    "frequency": 1,
+    "phonetic": "Lùzhí / Xiàmén / Lěiyáng / Zhūzhōu / Yīxiàn / Fánshì / Chípíng / Hǎishēnwǎi（P360-P361）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p31_002",
+    "word": "易错地名（二）：莆田·乐清·儋州·犍为·单县·灵璧·郴州·尉犁·蔚县·沌口·浚县·菏泽",
+    "pack": "cn_denghuachang_shiyong_p31",
+    "example": "浙江乐（Yuè）清、四川犍（Qián）为、湖南郴（Chēn）州、河北蔚（Yù）县、湖北沌（Zhuàn）口、河南浚（Xùn）县。",
+    "translation": "乐清Yuè、犍为Qián、单县Shàn、郴州Chēn、蔚县Yù、沌口Zhuàn、浚县Xùn、菏泽从河。",
+    "meaning": "①莆田（Pútián，福建，去氵不作蒲）。②乐清（Yuèqīng，浙江；山东乐陵读Lè）。③儋州（Dānzhōu，海南）。④犍为（Qiánwéi，四川，不读jiān）。⑤单县（Shànxiàn，山东）。⑥灵璧/璧山（下玉，不作壁）。⑦郴州（Chēnzhōu，湖南，左林不作彬）。⑧尉犁（Yùlí，新疆）、蔚县（Yùxiàn，河北）。⑨沌口（Zhuànkǒu，湖北，不读dùn）。⑩浚县（Xùnxiàn，河南，不读jùn）。⑪菏泽（Hézé，山东，下河不作荷）。",
+    "frequency": 2,
+    "phonetic": "Pútián / Yuèqīng / Dānzhōu / Qiánwéi / Shànxiàn / Chēnzhōu / Yùlí / Yùxiàn / Zhuànkǒu / Xùnxiàn / Hézé（P361-P362）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p31_003",
+    "word": "易错地名（三）：高要·漯河·黄埔vs大埔·大城·荥阳vs荥经·鄄城·铅山·兖州·牟平·歙县·莘县",
+    "pack": "cn_denghuachang_shiyong_p31",
+    "example": "广州黄埔（pǔ）、河北大（Dài）城、江西铅（Yán）山、河南中牟（Mù）、安徽歙（Shè）县、上海莘（Xīn）庄。",
+    "translation": "铅山Yán、中牟Mù、歙县Shè、大城Dài、荥阳Xíng、广州黄埔pǔ、广东大埔bù。",
+    "meaning": "①高要（Gāoyāo，广东）。②漯河（河南市读Luòhé；山东古水读Tàhé）。③黄埔（Huángpǔ，广州黄埔军校，别于上海黄浦江；广东大埔读Dàbù）。④大城（Dàichéng，河北）。⑤荥阳（Xíngyáng，河南）、荥经（Yíngjīng，四川），下水不作荣。⑥鄄城（Juànchéng，山东）。⑦铅山（Yánshān，江西，不读qiān）。⑧兖州（Yǎnzhōu，山东）。⑨牟平（山东）/中牟（河南）读Mù，不读móu。⑩歙县（Shèxiàn，安徽）。⑪莘县（Shēnxiàn，山东；上海莘庄读Xīn）。",
+    "frequency": 3,
+    "phonetic": "Gāoyāo / Luòhé / Huángpǔ / Dàbù / Dàichéng / Xíngyáng / Juànchéng / Yánshān / Mùpíng / Shèxiàn / Shēnxiàn（P362-P363）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p31_004",
+    "word": "易错地名（四）：瓦窑堡·蚌埠·新潟·番禺·亳州·睢县·台州·浒墅关·洪洞·通什·六安·东莞·阆中·闽侯·东阿",
+    "pack": "cn_denghuachang_shiyong_p31",
+    "example": "安徽蚌埠（Bèngbù）与亳（Bó）州、浙江台（Tāi）州、山西洪洞（tóng）、安徽六（Lù）安、山东东阿（ē）。",
+    "translation": "蚌埠Bèngbù、亳州Bó、台州Tāi、洪洞tóng、六安Lù、东莞guǎn、东阿ē、浒墅关Xǔshù。",
+    "meaning": "①瓦窑堡/吴堡/柴沟堡读bǔ；十里堡/五里堡读pù。②蚌埠（Bèngbù，安徽）。③新潟（Xīnxì，日本，不读xiè不作泻）。④番禺（Pānyú，广州）。⑤亳州（Bózhòu，安徽，不作毫）。⑥睢县/睢宁（Suī，左目）。⑦台州/天台（Tāi，浙江）。⑧浒墅关（Xǔshùguān，苏州；河南浒湾读Hǔ）。⑨洪洞（Hóngtóng，山西，不读dòng不作桐）。⑩通什（Tōngzhá，海南）。⑪六安/六合（Lù）。⑫东莞（Dōngguǎn）。⑬阆中（Làngzhōng，四川）。⑭闽侯（Mǐnhòu，无竖不作候）。⑮东阿（Dōng'ē，阿胶同读ē）。",
+    "frequency": 4,
+    "phonetic": "Wǎyáobǔ / Bèngbù / Xīnxì / Pānyú / Bózhōu / Tāizhōu / Xǔshùguān / Hóngtóng / Lù'ān / Dōngguǎn / Làngzhōng / Dōng'ē（P363-P364）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p31_005",
+    "word": "易错地名（五）：任丘·涪陵·万家凹·丰都·泌阳·并·燕京·邕·溧水·趵突泉·冠豸山·筠连·黄陂·落垡·呵叻·戛纳",
+    "pack": "cn_denghuachang_shiyong_p31",
+    "example": "重庆涪（Fú）陵、河南泌（Bì）阳、济南趵（Bào）突泉、四川筠（Jūn）连、湖北黄陂（pí）、法国戛（Gā）纳。",
+    "translation": "涪陵Fú、泌阳Bì、太原简称并Bīng、黄陂pí、筠连Jūn、法国戛纳Gānà。",
+    "meaning": "①任县/任丘（Rén，河北）。②涪陵（Fúlíng，重庆，别于北碚Bèi）。③万家凹（地名同洼读wā，余读āo）。④丰都（重庆规范名；传说阴间仍作“酆都城”）。⑤泌阳（Bìyáng，河南，别于沁阳Qìn）。⑥并（Bīng，太原别称）。⑦燕京（Yānjīng）。⑧邕（Yōng，南宁别称）。⑨溧水（Lìshuǐ，氵旁）。⑩趵突泉（Bàotūquán，足旁不作豹）。⑪冠豸山（Guànzhàishān，福建）。⑫筠连（Jūnlián，四川）。⑬黄陂（Huángpí，湖北）。⑭落垡（Làofá，河北）。⑮泰国呵叻（Kēlè）、法国戛纳（Gānà，译音不读jiá）。",
+    "frequency": 5,
+    "phonetic": "Rénqiū / Fúlíng / wā / Bìyáng / Bīng / Yānjīng / Yōng / Lìshuǐ / Guànzhài / Jūnlián / Huángpí / Làofá / Kēlè / Gānà（P364-P368）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p31_006",
+    "word": "易错山水古迹名：华山·峨眉山·天姥山·岣嵝·解池·颍河·济水·瀑河·涡河·梁山泊·芝罘·繁塔·卢沟桥·阿房宫",
+    "pack": "cn_denghuachang_shiyong_p31",
+    "example": "陕西华（Huà）山、天姥（mǔ）山、济（Jǐ）南、涡（Guō）河、罗布泊（pō）、卢沟桥、阿（Ē）房（fáng）宫。",
+    "translation": "华山Huà、天姥山mǔ、济南Jǐ、涡河Guō、梁山泊pō、卢沟桥用卢、阿房宫Ēfáng。",
+    "meaning": "①华山（Huàshān，陕西；九华山/华蓥山读huá）。②峨眉山（山旁，不作蛾眉）。③天姥山（Tiānmǔshān，浙江，不读lǎo）。④岣嵝（Gǒulǒu，衡山主峰，不作佝偻）。⑤解池/解州（Xiè，山西）。⑥颍河（从水；古今地名从不用禾旁“颖”）。⑦济水/济南/济宁/济源（Jǐ，不读jì）。⑧瀑河（Bàohé，河北）。⑨涡河（Guōhé，淮河支流）。⑩梁山泊/罗布泊（湖泊/血泊读pō）。⑪芝罘（Zhīfú，山东半岛）。⑫繁塔（Pótǎ，开封）。⑬卢沟桥（不作芦）。⑭阿房宫（Ēfánggōng，阿不读ā、房今读fáng）。",
+    "frequency": 6,
+    "phonetic": "Huàshān / Tiānmǔ / Gǒulǒu / Xièchí / Yǐnghé / Jǐshuǐ / Bàohé / Guōhé / pō / Zhīfú / Pótǎ / Ēfánggōng（P366-P367）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p31_007",
+    "word": "易错古今人名（一）：米芾·哪吒·老舍·易大厂·吕叔湘·南宫适·妺喜·孔伋·江竹筠·荆轲",
+    "pack": "cn_denghuachang_shiyong_p31",
+    "example": "米芾（fú）书法、哪吒（Nézhā）、老舍（shě）、南宫适（kuò）、妺（Mò）喜、江竹筠（yún）、荆轲（kē）。",
+    "translation": "米芾读fú、老舍读shě、南宫适读kuò、妺喜右末读Mò、江竹筠读yún。",
+    "meaning": "①米芾（Mǐfú，宋书画家，下从巿4画；巴金字芾甘读fèi）。②哪吒（Nézhā，金吒/木吒同读zhā）。③老舍（Lǎoshě，原名舒庆春字舍予，舍弃义读shě不读shè）。④易大厂（Yìdà'ān，人名“厂”同庵读ān）。⑤吕叔湘（排行老三用“叔”，不作淑）。⑥南宫适/洪适（读kuò，不读shì；高适/胡适读shì）。⑦妺喜（Mòxǐ，右末，夏桀妃，不作姐妹之妹）。⑧孔伋（Kǒngjí，右及）。⑨江竹筠/温庭筠（人名读yún，地名筠连读jūn）。⑩荆轲（Jīngkē，车旁，不作柯/诃）。",
+    "frequency": 7,
+    "phonetic": "Mǐfú / Nézhā / Lǎoshě / Yìdà'ān / Lǚshūxiāng / kuò / Mòxǐ / Kǒngjí / yún / Jīngkē（P368-P369）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p31_008",
+    "word": "易错古今人名（二）：神荼郁垒·伍员·耶稣·樊於期·曹大家·嫪毐·秦桧·刘䶮·皋陶",
+    "pack": "cn_denghuachang_shiyong_p31",
+    "example": "门神神荼（Shēnshū）郁垒（Yùlǜ）、伍员（yún）、曹大家（dàgū）、秦桧（huì）、皋陶（Gāoyáo）。",
+    "translation": "神荼郁垒Shēnshū Yùlǜ、曹大家dàgū、樊於期wūjī、秦桧huì、皋陶Gāoyáo。",
+    "meaning": "①神荼郁垒（Shēnshū Yùlǜ，传说门神，神读shēn、荼读shū不作茶、垒读lǜ）。②伍员（Wǔyún，即伍子胥，不读yuán）。③耶稣（Yēsū，鱼旁不作酥；耶读yē不读yé）。④樊於期（Fánwūjī，战国秦将，不读yúqī）。⑤曹大家（Cáodàgū，东汉女史学家班昭，不读dàjiā）。⑥嫪毐（Lào'ǎi，上士下毋，不作毒）。⑦秦桧（Qínhuì，不读guì/kuài）。⑧刘䶮（Liúyǎn，南汉主造字，不读lóng；武则天造“曌”同照）。⑨皋陶（Gāoyáo，舜臣，不读táo）。",
+    "frequency": 8,
+    "phonetic": "Shēnshū Yùlǜ / Wǔyún / Yēsū / Fánwūjī / Cáodàgū / Lào'ǎi / Qínhuì / Liúyǎn / Gāoyáo（P369-P370）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p31_009",
+    "word": "易错古今人名（三）：夏无且·貂蝉·郦食其·刘禅·黄省三·王朝闻·端木蕻良·陆润庠·翁同龢·夏丏尊·禽滑厘",
+    "pack": "cn_denghuachang_shiyong_p31",
+    "example": "郦食其（Lìyìjī）、刘禅（shàn）、黄省（xǐng）三、王朝（zhāo）闻、端木蕻（hóng）良、夏丏（miǎn）尊。",
+    "translation": "郦食其Lìyìjī、刘禅shàn、黄省三xǐng、王朝闻zhāo、端木蕻良hóng、夏丏尊miǎn。",
+    "meaning": "①夏无且/范且/唐且（古代人名“且”读jū，不读qiě）。②貂蝉（虫旁，不作禅）。③郦食其/审食其（yìjī，不读shíqí）。④刘禅（Liúshàn，阿斗，不读chán）。⑤人名多音按典故读：黄省（xǐng）三（出三省吾身）、王朝（zhāo）闻（出朝闻道）、杜重（zhòng）远（出任重道远）。⑥端木蕻（hóng）良（取东北红高粱之义）。⑦陆润庠（xiáng，广旁不作痒）。⑧翁同龢（hé，规范人名用字不改和）。⑨夏丏（miǎn）尊（不作丐）。⑩禽滑（gǔ）厘（墨子学生）。",
+    "frequency": 9,
+    "phonetic": "Xiàwújū / Diāochán / Lìyìjī / Liúshàn / Huángxǐngsān / zhāo / hóng / xiáng / hé / miǎn / Qíngǔlí（P370-P371）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p31_010",
+    "word": "易错古族与称号（一）：荤粥·氐·可汗·呼韩邪·单于·冒顿",
+    "pack": "cn_denghuachang_shiyong_p31",
+    "example": "荤粥（Xūnyù）、氐（Dī）族、成吉思汗（hán）、呼韩邪（yé）单于（Chányú）、冒顿（Mòdú）单于。",
+    "translation": "荤粥Xūnyù、可汗Kèhán、呼韩邪yé、单于Chányú、冒顿Mòdú。",
+    "meaning": "①荤粥（Xūnyù，古同獯鬻，匈奴先民古称，绝不读hūnzhōu）。②氐（Dī，下有一点，古民族，别于根本之氐dǐ、姓氏之氏shì）。③可汗（Kèhán，古代北方民族最高统治者称号，成吉思汗之汗亦读hán，不读kěhàn）。④呼韩邪（Hūhányé，西汉匈奴单于，不读xié）。⑤单于（Chányú，不读dān/shàn）。⑥冒顿（Mòdú，汉初匈奴单于，绝不读màodùn）。",
+    "frequency": 10,
+    "phonetic": "Xūnyù / Dī / Kèhán / Hūhányé / Chányú / Mòdú（P371）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p31_011",
+    "word": "易错民族名（二）：畲族·吐蕃·鞑靼·侗族·傣族·吐谷浑·掸族",
+    "pack": "cn_denghuachang_shiyong_p31",
+    "example": "畲（Shē）族、唐代吐蕃（Tǔbō）、鞑靼（Dádá）、侗（Dòng）族、吐谷（Tǔyù）浑、缅甸掸（Shàn）邦。",
+    "translation": "吐蕃Tǔbō、吐谷浑Tǔyùhún、鞑靼Dádá、侗族Dòng、傣族Dǎi、掸邦Shàn。",
+    "meaning": "①畲（Shē，上余下田）族：不作刀耕火种之“畬（shē/yú，上余下田加一横/异字）”。②吐蕃（Tǔbō，古青藏高原民族，不读fān/fán，别于吐鲁番）。③鞑靼（Dádá，不读dàn）。④侗（Dòng）族：侗剧/侗语读dòng（别于倥侗tóng）。⑤傣（Dǎi）族：不读tài。⑥吐谷浑（Tǔyùhún，甘青古民族，不读tùgǔ）。⑦掸（Shàn）族/缅甸掸邦：民族地名读shàn（常义掸尘读dǎn）。",
+    "frequency": 11,
+    "phonetic": "Shēzú / Tǔbō / Dádá / Dòngzú / Dǎizú / Tǔyùhún / Shàn（P371-P372）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p31_012",
+    "word": "易错古国与外国名：高句丽·大宛·秘鲁·月氏（阏氏）·龟兹·东瀛·横滨",
+    "pack": "cn_denghuachang_shiyong_p31",
+    "example": "高句丽（Gāogōulí）、大宛（yuān）汗血马、秘（Bì）鲁、月氏（Yuèzhī）、龟兹（Qiūcí）乐舞。",
+    "translation": "高句丽Gāogōulí、大宛yuān、秘鲁Bì、月氏Yuèzhī、龟兹Qiūcí。",
+    "meaning": "①高句丽（Gāogōulí，句读gōu、丽读lí；高丽、浙江丽水之丽皆读lí）。②大宛（Dàyuān，西域古国，不读wǎn）。③秘鲁（Bìlǔ，南美国家，与秘姓同读Bì，余读mì）。④月氏（Yuèzhī，汉代西域古国；匈奴君主正妻“阏氏”读yānzhī，氏皆读zhī不读shì）。⑤龟兹（Qiūcí，西域古国在今新疆库车，龟不读guī/jūn，兹不读zī）。⑥东瀛（Dōngyíng，代称日本，右下中女非贝）。⑦横滨（Héngbīn，不照日文作浜）。",
+    "frequency": 12,
+    "phonetic": "Gāogōulí / Dàyuān / Bìlǔ / Yuèzhī / Qiūcí / Dōngyíng / Héngbīn（P362， P372）"
+  }
+]

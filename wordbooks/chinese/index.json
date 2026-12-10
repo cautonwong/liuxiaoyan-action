@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T12:12:00Z",
-  "total_books": 117,
-  "total_entries": 1866,
+  "updated_at": "2026-12-10T13:38:00Z",
+  "total_books": 120,
+  "total_entries": 1899,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1172,6 +1172,36 @@
       "godot_json_path": "godot/data/books/cn_denghuachang_shiyong_p28.json",
       "csv_path": "wordbooks/chinese/cn_denghuachang_shiyong_p28.csv",
       "csv_bytes": 7129
+    },
+    {
+      "id": "cn_denghuachang_shiyong_p29",
+      "name": "实用语文知识手册·第29辑（音序Z完：易读错写错用错字词精辨，原书P340-P351）",
+      "source_pdf": "实用语文知识手册 (邓华昌编著)_part16_p376-400.pdf（原书 P340-P351）",
+      "drive_file_id": "1AD8zWfudY4RPbQm6waVzTMl3jTDtG8As",
+      "count": 11,
+      "godot_json_path": "godot/data/books/cn_denghuachang_shiyong_p29.json",
+      "csv_path": "wordbooks/chinese/cn_denghuachang_shiyong_p29.csv",
+      "csv_bytes": 7972
+    },
+    {
+      "id": "cn_denghuachang_shiyong_p30",
+      "name": "实用语文知识手册·第30辑（附录：易读错写错的姓氏精辨，原书P352-P359）",
+      "source_pdf": "实用语文知识手册 (邓华昌编著)_part16_p376-400.pdf（原书 P352-P359）",
+      "drive_file_id": "1AD8zWfudY4RPbQm6waVzTMl3jTDtG8As",
+      "count": 10,
+      "godot_json_path": "godot/data/books/cn_denghuachang_shiyong_p30.json",
+      "csv_path": "wordbooks/chinese/cn_denghuachang_shiyong_p30.csv",
+      "csv_bytes": 6182
+    },
+    {
+      "id": "cn_denghuachang_shiyong_p31",
+      "name": "实用语文知识手册·第31辑（附录：易读错写错的人名地名族名国名，原书P360-P372）",
+      "source_pdf": "实用语文知识手册 (邓华昌编著)_part16_p376-400.pdf & part17_p401-409.pdf（原书 P360-P372）",
+      "drive_file_id": "1kg18E4fG5aLGuBSlWTyqZ-fzDyVQKRzQ",
+      "count": 12,
+      "godot_json_path": "godot/data/books/cn_denghuachang_shiyong_p31.json",
+      "csv_path": "wordbooks/chinese/cn_denghuachang_shiyong_p31.csv",
+      "csv_bytes": 8518
     }
   ]
 }

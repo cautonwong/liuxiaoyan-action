@@ -1,0 +1,102 @@
+[
+  {
+    "id": "cn_denghuachang_shiyong_p30_001",
+    "word": "易读错姓氏（一）：厍·仇·佘·召·区·祭·难·乜·番·查·朴·华·纪·任·葛",
+    "pack": "cn_denghuachang_shiyong_p30",
+    "example": "厍（Shè）、仇（Qiú）、区（Ōu）、祭（Zhài）、查（Zhā）、朴（Piáo）、华（Huà）、纪（Jǐ）、任（Rén）、葛（Gě）。",
+    "translation": "记牢姓氏特读：厍Shè、区Ōu、祭Zhài、乜Niè、查Zhā、朴Piáo、华Huà、纪Jǐ。",
+    "meaning": "高频异读单姓：①厍（Shè，厂+车，别于库）。②仇（Qiú，不读chóu）。③佘（Shé，下示，别于余Yú）。④召（Shào，傣族姓读Zhào）。⑤区（Ōu，不读qū）。⑥祭（Zhài，不读jì）。⑦难（Nàn，不读nán）。⑧乜（Niè，不读miē）。⑨番（Pān，不读fān）。⑩查（Zhā，不读chá）。⑪朴（Piáo，不读pǔ/pò）。⑫华（Huà，不读huá）。⑬纪（Jǐ，不读jì）。⑭任（Rén，不读rèn）。⑮葛（Gě，诸葛亦读Gě，不读gé）。",
+    "frequency": 1,
+    "phonetic": "Shè / Qiú / Shé / Shào / Ōu / Zhài / Nàn / Niè / Pān / Zhā / Piáo / Huà / Jǐ / Rén / Gě（P352-P353）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p30_002",
+    "word": "易读错姓氏（二）：解·莘·角·谌·阚·逄·乐·翟·覃·宁·燕·都·繁·单·能",
+    "pack": "cn_denghuachang_shiyong_p30",
+    "example": "解（Xiè）、繁（Pó）、能（Nài）、都（Dū）、燕（Yān）、翟（Zhái）、阚（Kàn）、单（Shàn/Dān）。",
+    "translation": "特读姓氏：解Xiè、繁Pó、能Nài、燕Yān、都Dū、阚Kàn、翟Zhái。",
+    "meaning": "①解（Xiè，不读jiě/jiè）。②莘（Shēn，不读xīn）。③角（Jué，不读jiǎo）。④谌（Chén/又读Shèn，不读kān）。⑤阚（Kàn，不读gǎn）。⑥逄（Páng；古人逢姓及复姓逢门/逢孙亦读Páng）。⑦乐（Lè/Yuè两姓，复姓乐正读Yuè）。⑧翟（Zhái，墨翟读Dí）。⑨覃（Qín/Tán两读）。⑩宁（Níng/Nìng，Nìng姓可作规范字“甯”）。⑪燕（Yān，不读yàn）。⑫都（Dū，不读dōu）。⑬繁（Pó，不读fán）。⑭单（Shàn/Dān两姓，单于读Chányú）。⑮能（Nài，不读néng）。",
+    "frequency": 2,
+    "phonetic": "Xiè / Shēn / Jué / Chén / Kàn / Páng / Lè·Yuè / Zhái / Qín·Tán / Níng·Nìng / Yān / Dū / Pó / Shàn·Dān / Nài（P353-P354）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p30_003",
+    "word": "易读错姓氏（三）：舍·要·会·不·撒·阿·曲·仉·臧·阙·冼·缪·钭·佴·弭",
+    "pack": "cn_denghuachang_shiyong_p30",
+    "example": "会（Kuài）、不（Fǒu）、撒（Sǎ）、缪（Miào）、冼（Xiǎn）星海、钭（Tǒu）、佴（Nài）。",
+    "translation": "姓氏特读：会Kuài、不Fǒu、撒Sǎ、阿Ē、缪Miào、冼Xiǎn、钭Tǒu。",
+    "meaning": "①舍（Shè，不读shě）。②要（Yāo，不读yào）。③会（Kuài，不读huì）。④不（Fǒu，晋代不準、复姓不第，不读bù）。⑤撒（Sǎ，不读sā/sà）。⑥阿（Ē，不读ā）。⑦曲（Qū，不读qù）。⑧仉（Zhǎng）。⑨臧（Zāng，不读zàng/cáng；藏姓读Cáng）。⑩阙（Quē，不读què）。⑪洗/冼（Xiǎn，冼星海用两点水“冼”不作洗）。⑫缪（Miào，不读móu/miù）。⑬钭（Tǒu，钅旁，别于斜）。⑭佴（Nài，别于èr）。⑮弭（Mǐ，不读ěr）。",
+    "frequency": 3,
+    "phonetic": "Shè / Yāo / Kuài / Fǒu / Sǎ / Ē / Qū / Zhǎng / Zāng / Quē / Xiǎn / Miào / Tǒu / Nài / Mǐ（P354-P356）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p30_004",
+    "word": "易读错姓氏（四）：折·炅·粘·晁·晟·员·还·那·蔚·泌·秘·於·郗·啜·禅",
+    "pack": "cn_denghuachang_shiyong_p30",
+    "example": "折（Shé）、炅（Guì）、粘（Nián）、晟（Chéng）、员（Yùn）、蔚（Yù）、泌（Bì）、於（Yū）梨华。",
+    "translation": "特读姓氏：折Shé、炅Guì、粘Nián、晟Chéng、员Yùn、蔚Yù、泌/秘Bì、於Yū。",
+    "meaning": "①折（Shé，不读zhē/zhé）。②炅（Guì，常义明亮读jiǒng）。③粘（Nián，常义读zhān）。④晁（Cháo，不读zhào）。⑤晟（Chéng，常义兴盛读shèng）。⑥员（Yùn，伍员读Yún，不读yuán）。⑦还（Huán，不读hái）。⑧那（Nā/今亦读Nà）。⑨蔚（Yù，不读wèi）。⑩泌/秘（均读Bì，不读mì）。⑪於（Yū，美籍华裔女作家於梨华，别于于Yú）。⑫郗（Xī，东晋郗鉴读Chī，别于郄Qiè）。⑬啜（Chuài，不读chuò）。⑭禅（Chán，不读shàn）。",
+    "frequency": 4,
+    "phonetic": "Shé / Guì / Nián / Cháo / Chéng / Yùn / Huán / Nā·Nà / Yù / Bì / Yū / Xī·Chī / Chuài / Chán（P356-P357）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p30_005",
+    "word": "易读错姓氏（五）：綮·句·兒·蒯·佛·绿·观·盖（Gě/Gài）",
+    "pack": "cn_denghuachang_shiyong_p30",
+    "example": "兒（Ní）、蒯（Kuǎi）祥、佛（Bì）、绿（Lù）、观（Guàn）、盖（Gě）姓与盖（Gài）叫天。",
+    "translation": "姓“兒”不简作儿读Ní，明代工匠“蒯（Kuǎi）祥”，京剧名家“盖（Gài）叫天”。",
+    "meaning": "①綮（Qǐ，不读肯綮之qìng）。②句（Gōu，句践、高句丽亦读Gōu，不读jù）。③兒（Ní，作姓氏不能简作“儿”，也不读ér）。④蒯（Kuǎi，左下朋，天安门设计者明代工匠蒯祥，别于荆）。⑤佛（Bì，不读fó/fú）。⑥绿（Lù，不读lǜ）。⑦观（Guàn，不读guān）。⑧盖（常读Gě，也有读Gài；京剧名家盖叫天取“盖过小叫天”之意读Gài）。",
+    "frequency": 5,
+    "phonetic": "Qǐ / Gōu / Ní / Kuǎi / Bì / Lù / Guàn / Gě·Gài（P357-P359）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p30_006",
+    "word": "易写错异体保留姓氏：䜣·湧·仝·甯·翦·邱·氾·麽·穀·谿",
+    "pack": "cn_denghuachang_shiyong_p30",
+    "example": "翦（Jiǎn）伯赞、邱（Qiū）姓、仝（Tóng）姓、甯（Nìng）姓、氾（Fán）姓、穀（Gǔ）姓。",
+    "translation": "名从主人：仝、甯、翦、邱、氾、穀、谿、䜣作姓氏时保留原字不简化改写。",
+    "meaning": "《简化字总表》/《通用规范汉字表》特许保留用于姓氏的字：①䜣（Xīn，别于欣/诉）。②湧（Yǒng，别于勇）。③仝（Tóng，别于同）。④甯（Nìng，别于宁）。⑤翦（Jiǎn，他义作剪）。⑥邱（Qiū，他义作丘，与丘为两姓）。⑦氾（Fán，右巳，他义作泛，别于汜Sì）。⑧麽（Mó，姓氏及幺麽不简作么）。⑨穀（Gǔ，左下禾，与山谷之谷为两姓）。⑩谿（Xī，姓氏及勃谿保留，他义作溪）。",
+    "frequency": 6,
+    "phonetic": "Xīn / Yǒng / Tóng / Nìng / Jiǎn / Qiū / Fán / Mó / Gǔ / Xī（P352-P358）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p30_007",
+    "word": "形近易混姓氏（一）：冮vs江 / 荥vs荣 / 丏vs丐 / 姬vs姫 / 昝vs咎 / 肓vs盲 / 睢vs雎 / 菅vs管 / 苻vs符 / 溥vs傅",
+    "pack": "cn_denghuachang_shiyong_p30",
+    "example": "前秦苻（Fú）坚（不作符）；末代皇帝溥（Pǔ）仪（不作傅）；黄帝姬（Jī）姓；睢（Suī）与雎（Jū）。",
+    "translation": "“苻坚”从艹、“溥仪”读Pǔ不作傅，“付”与“傅”是两个不同的姓。",
+    "meaning": "①冮（Gāng，两点水）别于江。②荥（Xíng，下水）别于荣。③丏（Miǎn）别于丐（gài）。④姬（Jī，右𦣝）别于姫（chén）。⑤昝（Zǎn）别于晷（guǐ）/咎（jiù）。⑥肓（Huāng，下月）别于盲。⑦睢（Suī，左目）别于雎（Jū，左且）。⑧菅（Jiān，艹头）别于管。⑨苻（Fú，前秦苻坚）别于符。⑩溥（Pǔ，末代皇帝溥仪）别于傅（Fù）；付、傅也是两姓不可混写。",
+    "frequency": 7,
+    "phonetic": "Gāng / Xíng / Miǎn / Jī / Zǎn / Huāng / Suī / Jiān / Fú / Pǔ（P352-P355）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p30_008",
+    "word": "形近易混姓氏（二）：嬴vs赢 / 筱vs莜 / 兖vs充 / 阎vs闫 / 萧vs肖 / 颍vs颖 / 栗vs粟 / 杲vs杳 / 晏vs宴 / 沛（右巿）",
+    "pack": "cn_denghuachang_shiyong_p30",
+    "example": "秦王嬴（Yíng）政；阎与闫为两姓；萧姓不随意写肖；颍（Yǐng）姓从水；晏（Yàn）殊不作宴。",
+    "translation": "“嬴”下从女，“闫”非“阎”简化字，“肖”非“萧”简化字，“晏”作姓而“宴”不作姓。",
+    "meaning": "①嬴（Yíng，母系姓下中女，秦始皇嬴政），别于输赢（贝）、瀛（氵）、羸（羊）。②筱（Xiǎo，竹头）别于莜（yóu，艹头）。③兖（Yǎn）别于充/衮。④阎与闫是两姓，“闫”非“阎”的简化字。⑤“肖”非“萧”的简化字，姓萧不宜随意写作肖。⑥颍（Yǐng，水旁）别于颖（禾旁）。⑦栗（Lì，下木）别于粟（Sù，下米）。⑧杲（Gǎo，上日下木）别于杳（yǎo）。⑨晏（Yàn，上日）作姓，宴不作姓。⑩沛（Pèi，右巿fú4画，非市5画）。",
+    "frequency": 8,
+    "phonetic": "Yíng / Xiǎo / Yǎn / Yán / Xiāo / Yǐng / Lì / Gǎo / Yàn / Pèi（P355-P358）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p30_009",
+    "word": "易读错写错复姓（一）：长孙·澹台·万俟·令狐·夏侯",
+    "pack": "cn_denghuachang_shiyong_p30",
+    "example": "长孙（Zhǎngsūn）无忌、澹台（Tántái）灭明、万俟（Mòqí）卨、令狐（Línghú）冲、夏侯（Xiàhóu）惇。",
+    "translation": "高频复姓正音：长孙Zhǎngsūn、澹台Tántái、万俟Mòqí、令狐Línghú、夏侯无竖。",
+    "meaning": "①长孙（Zhǎngsūn）：长读zhǎng，不读cháng。②澹台（Tántái）：澹读tán时为规范字，不作“淡台”也不读dàntái（单姓淡读Dàn）。③万俟（Mòqí）：如南宋奸臣万俟卨（xiè），绝不读wànsì（单姓万、俟才读wàn、sì）。④令狐（Línghú）：令读líng，不读lìng/lǐng。⑤夏侯（Xiàhóu）：侯中间无竖，不作气候之“候（hòu）”。",
+    "frequency": 9,
+    "phonetic": "Zhǎngsūn / Tántái / Mòqí / Línghú / Xiàhóu（P359）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p30_010",
+    "word": "易读错写错复姓（二）：宰父·单于·相里·尉迟·甪里",
+    "pack": "cn_denghuachang_shiyong_p30",
+    "example": "宰父（Zǎifǔ）、单于（Chányú）、相里（Xiànglǐ）、尉迟（Yùchí）恭、甪里（Lùlǐ）。",
+    "translation": "高频复姓正音：宰父Zǎifǔ、单于Chányú、相里Xiànglǐ、尉迟Yùchí、甪里Lùlǐ。",
+    "meaning": "①宰父（Zǎifǔ）：父读fǔ（单姓父亦读Fǔ），不读fù。②单于（Chányú）：单读chán，不读dān/shàn。③相里（Xiànglǐ）：相读xiàng，不读xiāng。④尉迟（Yùchí）：唐初名将尉迟恭，尉读yù不读wèi（单姓尉读Wèi；另单姓蔚亦读Yù）。⑤甪里（Lùlǐ）：既为复姓又为江苏古地名，甪不作“角”或“用”。",
+    "frequency": 10,
+    "phonetic": "Zǎifǔ / Chányú / Xiànglǐ / Yùchí / Lùlǐ（P359）"
+  }
+]

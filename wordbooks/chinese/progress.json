@@ -1,8 +1,8 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-10T12:12:00Z",
-  "completed_count": 5,
+  "updated_at": "2026-12-10T13:38:00Z",
+  "completed_count": 6,
   "total_files": 16,
   "files": [
     {
@@ -253,7 +253,7 @@
       "file_id": "1wN90TIw1uEFkcFv3axoL3TYokj3GokkU",
       "title": "实用语文知识手册 (邓华昌编著) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 117.7,
-      "status": "in_progress",
+      "status": "completed",
       "completed_batches": [
         "p01_音序A至B上：挨打至悲恸（part02 原书P1-P7）",
         "p02_音序B下：败北至晡（part02 原书P8-P14）",
@@ -282,9 +282,12 @@
         "p25_音序X完：元宵至徇情（part14 原书P290-P303）",
         "p26_音序Y上：压题至不为已甚（part14 原书P304-P314）",
         "p27_音序Y完：以来至判若云泥（part15 原书P315-P329）",
-        "p28_音序Z上：再见至志哀（part15 原书P330-P339）"
+        "p28_音序Z上：再见至志哀（part15 原书P330-P339）",
+        "p29_音序Z完：致哀至做功（part16 原书P340-P351）",
+        "p30_附录：易读错写错的姓氏（part16 原书P352-P359）",
+        "p31_附录：易读错写错的人名地名族名国名（part16-17 原书P360-P372）"
       ],
-      "entries": 438
+      "entries": 471
     },
     {
       "order": 15,

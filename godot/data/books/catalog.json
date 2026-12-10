@@ -730,5 +730,23 @@
     "name": "实用语文知识手册·第28辑（音序Z上：易读错写错用错字词精辨，原书P330-P339）",
     "count": 11,
     "source_tag": "cn_denghuachang_shiyong_p28"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p29",
+    "name": "实用语文知识手册·第29辑（音序Z完：易读错写错用错字词精辨，原书P340-P351）",
+    "count": 11,
+    "source_tag": "cn_denghuachang_shiyong_p29"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p30",
+    "name": "实用语文知识手册·第30辑（附录：易读错写错的姓氏精辨，原书P352-P359）",
+    "count": 10,
+    "source_tag": "cn_denghuachang_shiyong_p30"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p31",
+    "name": "实用语文知识手册·第31辑（附录：易读错写错的人名地名族名国名，原书P360-P372）",
+    "count": 12,
+    "source_tag": "cn_denghuachang_shiyong_p31"
   }
 ]
