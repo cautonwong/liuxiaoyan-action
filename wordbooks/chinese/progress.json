@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-10T16:40:00Z",
+  "updated_at": "2026-12-10T17:24:00Z",
   "completed_count": 6,
   "total_files": 16,
   "files": [
@@ -310,9 +310,11 @@
         "p03_第二章汉字收官与第三章词语上（part03 原书P41-P63）",
         "p04_第三章词语下熟语近义成语与第四章句子上（part03-04 原书P64-P90）",
         "p05_第四章句子下复句句式病句与第五章标点符号（part05-06 原书P91-P117）",
-        "p06_第六章修辞全解与第七章口语交际上（part06 原书P118-P140）"
+        "p06_第六章修辞全解与第七章口语交际上（part06 原书P118-P140）",
+        "p07_第七章口语交际与综合性学习及第八章三大文体小说散文（part07 原书P141-P166）",
+        "p08_第八章诗歌戏剧文化常识与第九章名著欣赏上（part08 原书P166-P190）"
       ],
-      "entries": 59
+      "entries": 79
     }
   ],
   "split_folder_id": "1xmH_qqztq_HtPjWL628VDUCYZ2Zk4whX"

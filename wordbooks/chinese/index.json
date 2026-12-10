@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T16:40:00Z",
-  "total_books": 126,
-  "total_entries": 1958,
+  "updated_at": "2026-12-10T17:24:00Z",
+  "total_books": 128,
+  "total_entries": 1978,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1262,6 +1262,26 @@
       "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p06.json",
       "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p06.csv",
       "csv_bytes": 9102
+    },
+    {
+      "id": "cn_dingyue_cz_yuwen_p07",
+      "name": "新课标初中语文基础知识手册·第7辑（第七章口语交际与综合性学习及第八章三大文体与小说散文，原书P141-P166）",
+      "source_pdf": "初中语文基础知识手册 新课标 (丁越编著)_part07_p151-175.pdf（原书 P141-P166）",
+      "drive_file_id": "1ps3oH5-ZYH7xzTqxpNvoij1lp1XR24k3",
+      "count": 10,
+      "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p07.json",
+      "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p07.csv",
+      "csv_bytes": 8805
+    },
+    {
+      "id": "cn_dingyue_cz_yuwen_p08",
+      "name": "新课标初中语文基础知识手册·第8辑（第八章诗歌戏剧文化常识与第九章名著欣赏上，原书P166-P190）",
+      "source_pdf": "初中语文基础知识手册 新课标 (丁越编著)_part08_p176-200.pdf（原书 P166-P190）",
+      "drive_file_id": "1JPm6Rhmr9fO0F1_Xd9ABhdqRfYddSSf5",
+      "count": 10,
+      "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p08.json",
+      "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p08.csv",
+      "csv_bytes": 12223
     }
   ]
 }
