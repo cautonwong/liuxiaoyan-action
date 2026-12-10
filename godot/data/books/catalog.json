@@ -682,5 +682,17 @@
     "name": "实用语文知识手册·第20辑（音序S上：易读错写错用错字词精辨，原书P226-P239）",
     "count": 15,
     "source_tag": "cn_denghuachang_shiyong_p20"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p21",
+    "name": "实用语文知识手册·第21辑（音序S完：易读错写错用错字词精辨，原书P240-P253）",
+    "count": 15,
+    "source_tag": "cn_denghuachang_shiyong_p21"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p22",
+    "name": "实用语文知识手册·第22辑（音序T上：易读错写错用错字词精辨，原书P254-P264）",
+    "count": 11,
+    "source_tag": "cn_denghuachang_shiyong_p22"
   }
 ]
