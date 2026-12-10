@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T06:00:00Z",
-  "total_books": 103,
-  "total_entries": 1682,
+  "updated_at": "2026-12-10T06:45:00Z",
+  "total_books": 105,
+  "total_entries": 1709,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1032,6 +1032,26 @@
       "godot_json_path": "godot/data/books/cn_denghuachang_shiyong_p14.json",
       "csv_path": "wordbooks/chinese/cn_denghuachang_shiyong_p14.csv",
       "csv_bytes": 9929
+    },
+    {
+      "id": "cn_denghuachang_shiyong_p15",
+      "name": "实用语文知识手册·第15辑（音序L完及M上：易读错写错用错字词精辨，原书P165-P177）",
+      "source_pdf": "实用语文知识手册 (邓华昌编著)_part09_p201-225.pdf（原书 P165-P177）",
+      "drive_file_id": "1nTJV-wz0HnC7V3IsWNxfzAOdHdUkXCFH",
+      "count": 15,
+      "godot_json_path": "godot/data/books/cn_denghuachang_shiyong_p15.json",
+      "csv_path": "wordbooks/chinese/cn_denghuachang_shiyong_p15.csv",
+      "csv_bytes": 8300
+    },
+    {
+      "id": "cn_denghuachang_shiyong_p16",
+      "name": "实用语文知识手册·第16辑（音序M完及N全：易读错写错用错字词精辨，原书P177-P189）",
+      "source_pdf": "实用语文知识手册 (邓华昌编著)_part09_p201-225.pdf（原书 P177-P189）",
+      "drive_file_id": "1nTJV-wz0HnC7V3IsWNxfzAOdHdUkXCFH",
+      "count": 12,
+      "godot_json_path": "godot/data/books/cn_denghuachang_shiyong_p16.json",
+      "csv_path": "wordbooks/chinese/cn_denghuachang_shiyong_p16.csv",
+      "csv_bytes": 7543
     }
   ]
 }
