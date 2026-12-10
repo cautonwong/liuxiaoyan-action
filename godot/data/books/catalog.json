@@ -706,5 +706,17 @@
     "name": "实用语文知识手册·第24辑（音序X上：易读错写错用错字词精辨，原书P282-P289）",
     "count": 8,
     "source_tag": "cn_denghuachang_shiyong_p24"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p25",
+    "name": "实用语文知识手册·第25辑（音序X完：易读错写错用错字词精辨，原书P290-P303）",
+    "count": 13,
+    "source_tag": "cn_denghuachang_shiyong_p25"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p26",
+    "name": "实用语文知识手册·第26辑（音序Y上：易读错写错用错字词精辨，原书P304-P314）",
+    "count": 12,
+    "source_tag": "cn_denghuachang_shiyong_p26"
   }
 ]
