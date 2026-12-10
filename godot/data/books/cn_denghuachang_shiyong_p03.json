@@ -1,0 +1,172 @@
+[
+  {
+    "id": "cn_denghuachang_shiyong_p03_001",
+    "word": "不很 vs 很不 / 不意 vs 无意 / 不人道 vs 不能人道",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "今天本想出门，不意竟下起雨来；他无意下海经商。",
+    "translation": "区分“不意（未料到）”与“无意（非故意/无意愿）”。",
+    "meaning": "①不很：程度减弱（不很好=有点不好但还可以）；很不：程度增高（很不好=很坏）。②不意：没有料想到（出其不意）；无意：没有意愿或不是故意（无意参赛/无意走漏风声）。③不人道：违背爱护尊重生命之道；不能人道：指无性行为能力（多用于否定式）。",
+    "frequency": 1,
+    "phonetic": "bù hěn / bù yì / bù rén dào（P15）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_002",
+    "word": "不得了 vs 了不得",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "他干了件了不得的事；这有什么了不得；掉进河里可不得了。",
+    "translation": "表“杰出/不寻常”或作宾语定语时只能用“了不得”。",
+    "meaning": "作“得”后补语时可通用（高兴得不得了/了不得）。区别：①“不得了”表情况严重（煤气漏了不得了）或程度很深；②“了不得”可表不寻常/很突出（武功了不得）、可作“有/没有”的宾语（有什么了不得）和定语（了不得的事），“不得了”均不可。",
+    "frequency": 2,
+    "phonetic": "bù dé liǎo / liǎo bu de（P15）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_003",
+    "word": "不以为然 vs 不以为意",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "对防火安全他总不以为意（不重视），结果酿成火灾；你说他撒谎，我却不以为然（不同意）。",
+    "translation": "不同意用“不以为然”，不在乎用“不以为意”。",
+    "meaning": "①不以为然：不认为是对的，表示不同意（然：对、正确）。②不以为意：不放在心上，表示不重视、轻视（意：心意）。",
+    "frequency": 3,
+    "phonetic": "bù yǐ wéi rán / bù yǐ wéi yì（P15）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_004",
+    "word": "不惑 vs 荧惑 / 不尽如人意（不说不尽人意）",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "年届不惑；成绩虽有进步，但仍不尽如人意。",
+    "translation": "“不尽如人意”绝不能漏掉动词“如”。",
+    "meaning": "①不惑：四十岁（《论语》十五志学、三十而立、四十不惑、五十知命、六十耳顺、七十从心）；荧惑（yínghuò）：指迷惑（荧惑人心）或古代天文学称火星。②不尽如人意：“尽”为完全，“如”为符合，是“尽如人意”的否定式，不可省略“如”说成“不尽人意”。",
+    "frequency": 4,
+    "phonetic": "bù huò / bù jìn rú rén yì（P15-P16）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_005",
+    "word": "不愧 vs 无愧 / 不啻 vs 不仅",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "差别之大不啻天壤；他不仅学会了技术，而且精通业务。",
+    "translation": "“不愧为……”表称得上，“不仅……而且……”不能换“不啻”。",
+    "meaning": "①不愧：承当得起、称得上，常连“为/是”（不愧为压卷之作）；无愧：没有什么可惭愧（问心无愧、当之无愧）。②不啻（bùchì）：不止/不只，或如同、无异于（不啻天壤）；作关联词与“而且”呼应时只能用“不仅”，不能用“不啻”。",
+    "frequency": 5,
+    "phonetic": "bù kuì / bù chì（P16）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_006",
+    "word": "不老少（不读shào） / 不名誉（不作不名义） / 不贰过（不作不二过）",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "他养了不老少（shǎo）的羊；颜回不迁怒，不贰过。",
+    "translation": "不重犯错写“不贰过”，独一无二写“不二法门”。",
+    "meaning": "①不老少（bùlǎoshǎo）：口语指不少，“少”读shǎo不读shào。②不名誉：有损名誉、不光彩（副词+活用名词），不作“不名义”。③不贰过：不重犯同样错误（“贰”表再/重复，颜回“不迁怒，不贰过”），不作“不二过”（异于不二价、不二法门）。",
+    "frequency": 6,
+    "phonetic": "bù lǎo shǎo / bù míng yù / bù èr guò（P16-P17）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_007",
+    "word": "不才 vs 不成材 / 不容置喙 vs 不容置疑",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "科技不断发展是不容置疑的；我想解释，他却不容置喙。",
+    "translation": "不让插嘴用“不容置喙”，不可怀疑用“不容置疑”。",
+    "meaning": "①不才：没有才能，谦称“我”（小子不才）；不成材：不能成为有用之材，喻没出息。②不容置喙（huì）：不允许插嘴（喙：鸟兽之嘴，勿误写作“缘”）；不容置疑：不允许怀疑，形容真实可信。",
+    "frequency": 7,
+    "phonetic": "bù cái / bù róng zhì huì（P17）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_008",
+    "word": "不胜感激（非不能承受） / 不赞一词（非不赞赏）",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "不胜（shèng）感激；孔子修《春秋》，子夏之徒不能赞一词。",
+    "translation": "“不胜”统读shèng；“不赞一词”之“赞”是添话而非称赞。",
+    "meaning": "①不胜感激/遗憾：“不胜”意为非常、特别（异于“不胜酒力”之不能承受与“防不胜防”之做不完）；勿误写作“不甚（了了）”；“胜”现统读shèng，不再读shēng。②不赞一词：“赞”意为说/添话，原指文章极好别人不能再添一言，今也指一言不发，非“不赞扬”。",
+    "frequency": 8,
+    "phonetic": "bù shèng / bù zàn yī cí（P17）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_009",
+    "word": "不齿 vs 不耻 / 冷不防（不作不妨） / 不耻下问（莫用反）",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "此等秽行为人所不齿；老师傅不耻下问；冷不防窜出一条狗。",
+    "translation": "鄙视用“不齿”，不以为耻用“不耻”；下问必是高问低。",
+    "meaning": "①不齿：不与同列、极端鄙视（为人所不齿）；不耻：不以为羞耻，多褒义（不耻下问、不耻最后）。②冷不防：动词，未料到、突然，不能写作副词“不妨（可以/无妨）”。③不耻下问：只用于上级/长辈/学问高者向地位或学问低于己者请教，不可用于学生问老师。",
+    "frequency": 9,
+    "phonetic": "bù chǐ / lěng bu fáng（P17-P18）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_010",
+    "word": "不温不火 vs 不瘟不火",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "这几位老演员演得不瘟不火，恰到好处；市场行情一直不温不火。",
+    "translation": "戏曲表演恰如其分用“不瘟不火”，行情平淡适中用“不温不火”。",
+    "meaning": "①不温不火：不冷清也不火爆，形容平淡适中或态度不冷不热（收视率不温不火）。②不瘟不火：原为戏曲评语，“瘟”指沉闷呆板乏味，意为表演不沉闷也不过火、恰如其分（唱得不瘟不火）。",
+    "frequency": 10,
+    "phonetic": "bù wēn bù huǒ（P18）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_011",
+    "word": "不孚众望 vs 深孚众望 vs 不负众望",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "他缺乏群众基础，不孚众望；诗人果然不负众望；他在工人中深孚众望。",
+    "translation": "“不孚”是不能服众，“不负”是不辜负期望，意思完全相反！",
+    "meaning": "“孚（fú）”意为使人信服。①不孚众望：不能使群众信服、未达众人指望（贬义）；②深孚众望：在群众中很有威望、深得信服（褒义，勿作“深负众望”）；③不负众望：不辜负众人期望（褒义）。",
+    "frequency": 11,
+    "phonetic": "bù fú zhòng wàng（P18）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_012",
+    "word": "不肖子孙 vs 不孝子孙",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "先祖捐钱建庙，后人反去拆毁，实乃不肖子孙。",
+    "translation": "品行败坏不像先辈用“不肖”，不孝顺父母用“不孝”。",
+    "meaning": "①不肖子孙：“肖”意为相似，指品行不端、不能继承先辈事业或违背遗志的后代（侧重自身品性恶劣）。②不孝子孙：仅从伦理道德指对父母长辈不孝顺；另旧时父母丧事自称“不孝”及“不孝有三，无后为大”绝不可写作“不肖”。",
+    "frequency": 12,
+    "phonetic": "bù xiào zǐ sūn（P18-P19）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_013",
+    "word": "不足为奇 vs 不以为奇 / 不详 vs 不祥 / 不肯不 vs 肯不肯",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "这种现象不足为奇；言之不详；不祥之兆。",
+    "translation": "客观平常选“不足为奇”，主观不觉奇选“不以为奇”。",
+    "meaning": "①不足为奇：客观事实不值得奇怪（百岁老人增多不足为奇）；不以为奇：主观上不感到奇怪（见多识广，对眼前情景不以为奇）。②不详：不详细、不清楚（地址不详）；不祥：不吉利（不祥之兆，左从“礻”）。③不肯不：表态度坚决一定要（不肯不去=一定要去）；肯不肯：表疑问。",
+    "frequency": 13,
+    "phonetic": "bù zú wéi qí / bù xiáng（P19）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_014",
+    "word": "不足挂齿 vs 不足齿数 / 敬谢不敏（非拒礼物）",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "这点小事不足挂齿；我对书法毫无研究，只好敬谢不敏。",
+    "translation": "“敬谢不敏”只用于自谦推辞做事，不用于拒礼。",
+    "meaning": "①不足挂齿：不值得一提，多作自谦客套，也可表蔑视；不足齿数（shǔ）：数不上，表极端轻视（含贬义）。②敬谢不敏：自谦才能不够而婉言推辞某项工作/活动，不能用于推辞礼物或拒绝应聘者（宜改“婉拒”）。",
+    "frequency": 14,
+    "phonetic": "bù zú guà chǐ / jìng xiè bù mǐn（P19-P20）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_015",
+    "word": "麻木不仁（非不仁慈） / 不穀（不作不谷） / 不及 vs 不如",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "岂不穀是为；百闻不如一见；论技术他不及小张。",
+    "translation": "“穀”作“善/好”讲时不简化为“谷”。",
+    "meaning": "①麻木不仁：“仁”指感觉灵敏，“不仁”即失去知觉（喻思想迟钝漠不关心），非“不仁慈”。②不穀（bùgǔ）：古代诸侯自称谦词（“穀”意为善、良好，与穀日/穀旦同，不能简化为“谷”，也异于构树“楮/榖”）。③不及与不如：表“比不上”时，不及前须为名词；不如前后可为名词、动词或主谓结构（百闻不如一见）。",
+    "frequency": 15,
+    "phonetic": "má mù bù rén / bù gǔ / bù jí（P20）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_016",
+    "word": "不克胜任（非不能战胜） / 不绝如缕（非接连不断）",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "当前战局不绝如缕；悠扬琴声不绝如缕；游人络绎不绝。",
+    "translation": "“不绝如缕”只形容局势危急或声音细微悠长。",
+    "meaning": "①不克：“克”用引申义“能”（同克勤克俭、鲜克有终），意为不能（不克胜任、不克前往），非“不能战胜”。②不绝如缕：像一根细线连着几乎要断，喻形势危急或声音细微悠长（琴声不绝如缕），绝不能误用作“接连不断”（游人多用络绎不绝，言论多用不绝于耳）。",
+    "frequency": 16,
+    "phonetic": "bù kè / bù jué rú lǚ（P21）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03_017",
+    "word": "不可思议 vs 不可理喻 / 不假思索 vs 不加思索 / 按部就班（不作步）",
+    "pack": "cn_denghuachang_shiyong_p03",
+    "example": "他蛮横得不可理喻；他对生字词不假思索；按部就班开展工作。",
+    "translation": "反应敏捷用“不假思索”，草率轻率用“不加思索”。",
+    "meaning": "①不可思议：不可想象、难以理解（勿作“思义”）；不可理喻：不能用道理使之明白，形容人愚昧固执蛮横。②不假思索：用不着多想、反应敏捷（假：凭借）；不加思索：言行随便、草率不经思考。③按部就班：“部”指门类、“班”指次序，按规矩程序办事，不能写作“按步”或“安部”。",
+    "frequency": 17,
+    "phonetic": "bù kě sī yì / bù jiǎ sī suǒ / àn bù jiù bān（P21）"
+  }
+]

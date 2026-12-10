@@ -574,5 +574,17 @@
     "name": "实用语文知识手册·第2辑（音序B下：易读错写错用错字词精辨，原书P8-P14）",
     "count": 16,
     "source_tag": "cn_denghuachang_shiyong_p02"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p03",
+    "name": "实用语文知识手册·第3辑（音序B收尾：“不”字高频易错成语与词语精辨，原书P15-P21）",
+    "count": 17,
+    "source_tag": "cn_denghuachang_shiyong_p03"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04",
+    "name": "实用语文知识手册·第4辑（音序C全编：易读错写错用错字词精辨，原书P22-P39）",
+    "count": 25,
+    "source_tag": "cn_denghuachang_shiyong_p04"
   }
 ]

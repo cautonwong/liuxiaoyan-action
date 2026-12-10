@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-09T23:25:00Z",
+  "updated_at": "2026-12-10T00:55:00Z",
   "completed_count": 5,
   "total_files": 16,
   "files": [
@@ -256,9 +256,11 @@
       "status": "in_progress",
       "completed_batches": [
         "p01_音序A至B上：挨打至悲恸（part02 原书P1-P7）",
-        "p02_音序B下：败北至晡（part02 原书P8-P14）"
+        "p02_音序B下：败北至晡（part02 原书P8-P14）",
+        "p03_音序B收尾：不很至按部就班（part03 原书P15-P21）",
+        "p04_音序C全编：大材小用至璀璨（part03 原书P22-P39）"
       ],
-      "entries": 35
+      "entries": 77
     },
     {
       "order": 15,

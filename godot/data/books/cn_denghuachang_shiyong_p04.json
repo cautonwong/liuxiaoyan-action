@@ -1,0 +1,252 @@
+[
+  {
+    "id": "cn_denghuachang_shiyong_p04_001",
+    "word": "大材小用（不作才） / 参半（不作掺） / 参透 vs 渗透",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "毁誉参（cān）半；参透其中奥秘；奖牌渗透着教练心血。",
+    "translation": "各占一半用“参（cān）半”，混合用“掺（chān）”。",
+    "meaning": "①大材小用：“材”指木材/材料，勿写作“才”（但“人才”规范写作人才，不作人材）。②参半（cānbàn）：并、各占一半（喜忧参半、毁誉参半），不写作掺杂的“掺（chān）”。③参透：透彻领会道理机关（参透人生）；渗透（shèntòu）：液体或思想力量逐渐透入。",
+    "frequency": 1,
+    "phonetic": "dà cái xiǎo yòng / cān bàn / cān tòu（P22）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_002",
+    "word": "蚕室 vs 蚕房 / 粲然 vs 灿然 / 粗糙（不读zào）",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "大家不禁粲然一笑；阳光灿然；话糙（cāo）理不糙。",
+    "translation": "“糙”统读cāo；笑露齿用“粲然”。",
+    "meaning": "①蚕室：养蚕房，又特指古代受宫刑后的牢房（司马迁“下蚕室”）；蚕房仅指养蚕房。②粲然：笑露牙齿（粲然一笑）或形容星月明亮（星月粲然）；灿然：形容阳光等明亮耀目（阳光灿然、灿然一新），与笑无关。③粗糙（cūcāo）：“糙”在任何词中均读cāo（糙米、毛糙），不读zào。",
+    "frequency": 2,
+    "phonetic": "cán shì / càn rán / cū cāo（P22-P23）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_003",
+    "word": "厕身 vs 侧身 / 侧目 vs 刮目",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "老百姓无不侧目而视；中国铁路成就令世人刮目相看。",
+    "translation": "“侧目”含畏惧愤恨贬义，绝不当“注目”或“转头看”用。",
+    "meaning": "①厕身：谦词，参与、置身其中（厕身教育界），规范不作“侧身”；“侧身”只表歪斜身子（侧身而过）。②侧目：斜眼看，形容畏惧愤恨、敢怒不敢言（贬义，世人为之侧目）；刮目：褒义，彻底改变老眼光（刮目相看）；表引人注目宜用“瞩目”。",
+    "frequency": 3,
+    "phonetic": "cè shēn / cè mù（P23）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_004",
+    "word": "参差（多音字辨析）",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "楼房参差（cēncī）错落；这双皮鞋太差（chà）事；派了一桩差（chāi）事。",
+    "translation": "一次掌握“参”三音与“差”四音。",
+    "meaning": "参差（cēncī）：长短高低大小不齐，不读cānchā。①“参”三读：cān（参加）、shēn（人参/海参/参商）、cēn（参差/参错）。②“差”四读：chā（差别/误差/差强人意）、chà（差劲/差不多/差事=不合格）、chāi（差遣/出差/差事=职务）、cī（参差）。",
+    "frequency": 4,
+    "phonetic": "cēn cī（P23）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_005",
+    "word": "曾几何时（非很久以前） / 曾经沧海（短语）",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "几年前还是荒山，曾几何时高楼林立。",
+    "translation": "“曾几何时”强调“没过多久就剧变”，不是“回想当年”。",
+    "meaning": "①曾几何时：才过多少时候，表时间没过多久事物就急剧转向相反状态，不能用于“很久以前”或无变化语境（误用于西楚霸王或多年楷模）。②曾经沧海：“曾”为曾经、“经”为经历过，是短语，不同于副词“曾经（曾）”。",
+    "frequency": 5,
+    "phonetic": "céng jǐ hé shí / céng jīng（P24）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_006",
+    "word": "差强人意（非很差劲） / 猹（不读zhā） / 刹那 vs 霎时",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "只有这盆君子兰还差（chā）强人意；一刹（chà）那；霎（shà）时间。",
+    "translation": "“差强人意”是褒/中性（尚可满意），不是贬义。",
+    "meaning": "①差（chā）强人意：原指很能振奋意志，今指大体上还能使人满意，绝不能理解为“很差劲让人不满意”，也不读chà。②猹（chá）：鲁迅《故乡》造字，统读chá不读zhā。③刹（chà）那：梵语外来词（一秒的1/75），不读shā（刹车）；霎（shà）时：汉语固有词，不可错位写“刹时/霎那”。",
+    "frequency": 6,
+    "phonetic": "chā qiáng rén yì / chá / chà nà（P24-P25）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_007",
+    "word": "差不多的 vs 差不多 / 拆烂污（不再读cā） / 禅衣 vs 襌衣",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "工作要认真，不能拆（chāi）烂污；马王堆出土素纱襌（dān）衣。",
+    "translation": "“素纱襌衣”读dānyī，与佛教“禅衣”无关。",
+    "meaning": "①差不多的：名词，指普通人（差不多的搬不动）；差不多：形容词或副词。②拆烂污：吴方言喻不负责把事搞糟，《现规》《现汉第6版》均规范读chāi，不再按方音读cā。③禅衣（chányī，礻旁）：僧衣；襌衣（dānyī，衤旁）：无里单层罩衣（马王堆“素纱襌衣”勿作禅衣）。",
+    "frequency": 7,
+    "phonetic": "chà bu duō de / chāi làn wū / chán yī（P25-P26）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_008",
+    "word": "蒇 vs 藏 / 忏悔（不读qiān） / 一刬（不作一划）",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "顺利蒇（chǎn）事；深刻忏（chàn）悔；家具一刬（chàn）都是新的。",
+    "translation": "“忏”只有chàn一音。",
+    "meaning": "①蒇（chǎn）：完成（蒇事），异于藏（cáng/zàng）。②忏（chàn）悔：统读chàn，不读qiān，勿混于纤维的“纤（xiān）”。③一刬（yīchàn）：北方官话指一概、全部（家具一刬都是新的），读chàn时为规范字，不写作“一划”；汉字一笔规范写作“一画”。",
+    "frequency": 8,
+    "phonetic": "chǎn / chàn huǐ / yī chàn（P26）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_009",
+    "word": "长谈 vs 常谈 / 别无长物（不读zhǎng） / 长跪（非久跪）",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "家徒四壁，别无长（cháng）物；老生常谈；《史记》“因长跪履之”。",
+    "translation": "“别无长物”读chángwù；“长跪”是古代挺身坐姿。",
+    "meaning": "①长谈：动词，长时间交谈（彻夜长谈）；常谈：名词，平常言论（老生常谈，不作长谈）。②别无长（cháng）物：“长”指多余，意为没有多余财物，不读zhǎng。③长跪（跽jì）：古代席地而坐时两膝着地、臀离足跟、挺直上身的坐姿（遇惊恐或恭敬时用），与久跪谢罪无关。",
+    "frequency": 9,
+    "phonetic": "cháng tán / cháng wù / cháng guì（P26）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_010",
+    "word": "长年 vs 常年 / 常川（不作长川）",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "今年产量高于常年；战士们长年守卫边防；常川往来。",
+    "translation": "“平常年份”用常年，“长年累月/长工”用长年。",
+    "meaning": "①长年：时间更久且无间断（长年积雪、长年累月），又指长寿或长工；常年：侧重经常性、长时间不变（常年不回家），又指平常年份（产量高于常年）。②常川：经常地、连续不断（常川往来），规范不作“长川”（长川指长河）。",
+    "frequency": 10,
+    "phonetic": "cháng nián / cháng chuān（P26-P27）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_011",
+    "word": "辅车相依（非交通工具） / 扯淡（不作扯蛋） / 风驰电掣（不读zhì） / 清澈（不作彻）",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "辅车相依，唇亡齿寒；火车风驰电掣（chè）般驶过；河水清澈见底。",
+    "translation": "“掣”统读chè，记牢“风驰电掣、掣肘”。",
+    "meaning": "①辅车相依：“辅”指颊骨，“车”指牙床（非车辆），喻关系密切互相依存。②扯淡：说无关正题的闲话或胡扯（淡：无聊），不作“扯蛋”。③风驰电掣（chè）：像风刮电闪般极快（掣肘、掣签同），不读zhì。④清澈：清净透明，不作沏茶的“沏（qī）”或彻底的“彻”。",
+    "frequency": 11,
+    "phonetic": "fǔ chē / chě dàn / chè / qīng chè（P27-P28）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_012",
+    "word": "瞋目而视（不作嗔） / 良辰美景 vs 晨光 / 沉浸 vs 沉溺",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "他瞋（chēn）目而视；沉浸在节日欢乐中；切莫沉溺于享乐。",
+    "translation": "瞪眼用目旁“瞋”，埋怨用口旁“嗔”；好境用沉浸，坏境用沉溺。",
+    "meaning": "①瞋（chēn，目旁）：发怒睁大眼（《通用规范汉字表》确认为规范字，瞋目而视，勿混于瞠chēng目结舌）；嗔（口旁）：生气责怪（嗔怒、半嗔半笑）。②良辰（时光/日子）别于晨光（清晨阳光，寥若晨星）。③沉浸：中性/褒义（沉浸在欢乐中）；沉溺：贬义，深陷不良境地不能自拔（沉溺网游/享乐）。",
+    "frequency": 12,
+    "phonetic": "chēn / liáng chén / chén jìn（P28）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_013",
+    "word": "陈规 vs 成规 / 称钱 vs 趁钱 / 寒碜（轻声不作伧） / 称一称（不作秤） / 饼铛（不读dāng）",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "打破陈规陋习；不可墨守成规；把米称（chēng）一称；电饼铛（chēng）。",
+    "translation": "动词测重用“称”，锅具“饼铛”读chēng。",
+    "meaning": "①陈规：过时不适用之规（贬义，陈规陋习）；成规：现成沿袭的规矩（中性，墨守成规，不作陈规/默守）。②称钱：北京话有钱（趁钱还可指赚钱）。③寒碜（hánchen）：丑陋或丢脸，规范不作“寒伧”。④称（chēng）一称：动词测重，不作名词“秤（chèng）”。⑤饼铛（chēng）：烙饼平底浅锅，不读锒铛（dāng）。",
+    "frequency": 13,
+    "phonetic": "chén guī / chèn qián / hán chen / chēng（P28-P29）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_014",
+    "word": "遇难成祥（不作呈） / 成才 vs 成材 / 承当 vs 承担",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "逢凶化吉，遇难（nàn）成祥；自学成才；承担一切费用。",
+    "translation": "“遇难成祥”是变成吉祥，“龙凤呈祥”是呈现吉祥。",
+    "meaning": "①遇难（nàn）成祥：转化为吉祥，勿写作龙凤呈祥的“呈”。②成才：只用于人（自学成才）；成材：本指树木成可用之材，亦喻人（成材林、锻炼成材）。③承当：偏重敢担当负责（亦方言答应）；承担：偏重承受不推辞（承担义务/费用不可换承当）。",
+    "frequency": 14,
+    "phonetic": "yù nàn chéng xiáng / chéng cái / chéng dāng（P29-P30）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_015",
+    "word": "城府 vs 府城 / 计日程功（不作成） / 程门立雪（不作城） / 牚 vs 掌",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "工程准备充分，可望计日程功；青年颇有程门立雪之精神。",
+    "translation": "“程门立雪”的程是程颐，非城门。",
+    "meaning": "①城府：比喻待人处世心机（胸无城府）；府城：旧时府治所在城市。②计日程功：“程”意为估量计算，喻进展极快短期可成，不作“记日成功”。③程门立雪：“程”指宋代理学家程颐（杨时、游酢雪中立候），喻尊师重道，不作“城”。④牚（chèng）：桌椅横木或斜支柱，异于“撑（chēng）”与“掌（zhǎng）”。",
+    "frequency": 15,
+    "phonetic": "chéng fǔ / jì rì chéng gōng / chèng（P30）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_016",
+    "word": "吃瓦片儿 / 鞭笞（不作苔） / 持之有故 vs 持之以恒",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "丑恶行为应受舆论鞭笞（chī）；立论须持之有故，言之成理。",
+    "translation": "“鞭笞”读chī从竹头，“持之有故”重有根据。",
+    "meaning": "①吃瓦片儿：北京话指靠出租房子生活（同吃利息/吃老本）。②鞭笞（biānchī）：鞭打、严厉谴责，上为“竹”，勿混于苔藓的“苔（tái）”。③持之有故：见解主张有根据（持之有故，言之成理）；持之以恒：有恒心长久坚持。",
+    "frequency": 16,
+    "phonetic": "chī / biān chī / chí zhī yǒu gù（P31）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_017",
+    "word": "齿冷 vs 心寒 vs 齿寒 / 哆口（不读duō） / 豆豉（不作鼓） / 斥资 vs 集资",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "卑鄙至此令人齿冷；惨案令人心寒；政府斥资建桥，社会集资办学。",
+    "translation": "讥笑用“齿冷”，痛心害怕用“心寒”。",
+    "meaning": "①齿冷：笑久牙冷，借指讥笑耻笑（令人齿冷）；心寒：因失望痛心或害怕；齿寒：唇亡齿寒，喻外忧。②哆（chǐ）口：张大嘴，不读哆嗦的duō。③豆豉（dòuchǐ）：发酵豆类调味品（左从豆），不作“鼓”，不读gǔ/shì。④斥资：个人或政府出钱；集资：从民间/企业共同筹集资金。",
+    "frequency": 17,
+    "phonetic": "chǐ lěng / chǐ kǒu / dòu chǐ / chì zī（P31-P32）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_018",
+    "word": "忧心忡忡（不作重重） / 河涌（不读yǒng） / 瘳 vs 廖 / 雠 vs 仇",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "终日忧心忡忡（chōng）；广州东濠涌（chōng）；古籍校（jiào）雠（chóu）。",
+    "translation": "“校雠”固定用“雠”，“忧心忡忡”读chōng。",
+    "meaning": "①忧心忡忡（chōngchōng）：忧愁不安，不读zhōng，不作“重重”。②河涌（chōng）：广州方言指分支小河（东濠涌、沙河涌），不读yǒng。③瘳（chōu，疒旁）：病愈或损害（病瘳、于己何瘳），异于姓廖（liào）。④雠（chóu）：规范用于校（jiào）雠、雠定、仇雠；一般仇敌仇恨用“仇”。",
+    "frequency": 18,
+    "phonetic": "chōng chōng / hé chōng / chōu / chóu（P32）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_019",
+    "word": "出神入化 vs 出神 / 出售 vs 出卖 / 出言不逊 vs 逊言 / 出乎意料之外（无语病）",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "演员演技出神入化，观众看得出了神。",
+    "translation": "“逊言”是谦逊之语，不可误作“不逊之言”。",
+    "meaning": "①出神入化：形容技艺达绝妙化境，不形容人；出神：因精神集中而发呆。②出售：仅用于具体物品；出卖：可用于抽象事物（出卖灵魂/劳动力）或贬义背叛（出卖同志）。③出言不逊：说话傲慢无理；逊言：恭顺谦虚之言（义正相反）。④出乎意料之外：虽似语义重复，但已约定俗成，语法上无语病。",
+    "frequency": 19,
+    "phonetic": "chū shén rù huà / chū yán bù xùn（P32-P33）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_020",
+    "word": "出身 vs 出生 / 出色 vs 出众 / 除官与庭除 / 锄奸（不作除）",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "李密《陈情表》“除臣洗马”；《朱子家训》“洒扫庭除”；为民锄奸。",
+    "translation": "文言“除官”是授官，“庭除”是台阶。",
+    "meaning": "①出身：早期经历或家庭身份（科班出身、行伍出身）；出生：胎儿生出（出生地、出生率）。②出色：可修饰名词和动词（出色完成任务）；出众：只修饰名词（出众的人品）。③除官：授予新官职（除臣洗马），非免官；庭除：庭院台阶（洒扫庭除），非清除。④锄奸（及锄强扶弱）：规范用“锄”，不作“除”。",
+    "frequency": 20,
+    "phonetic": "chū shēn / chú guān / chú jiān（P33-P34）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_021",
+    "word": "处子（非处男） / 处以 vs 处于 / 处事 vs 处世",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "他处事果断，为人处世却十分谦和；被处以罚款。",
+    "translation": "办事用“处事”，立身交际用“处世”。",
+    "meaning": "①处（chǔ）子：处女（静如处子），不可指男子（近年引申出“处子秀”表首次）。②处以：用某手段惩罚（处以极刑/罚款）；处于：处在某地位状态（处于领先地位）。③处事：处理具体事务工作（处事果断）；处世：在社会上与人交往（为人处世、处世圆滑）。",
+    "frequency": 21,
+    "phonetic": "chǔ zǐ / chǔ yǐ / chǔ shì（P34-P35）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_022",
+    "word": "欻（二读） / 川流不息（不作穿） / 传颂 vs 传诵 / 床前明月光（井栏） / 沧 vs 凔",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "英勇事迹广为传颂；李杜名诗千古传诵；街道上车马川流不息。",
+    "translation": "颂扬事迹用“传颂”，诵读诗文用“传诵”。",
+    "meaning": "①欻：chuā（短促响声或脚步声：欻啦）；xū（忽然：风雨欻至）。②川流不息：“川”为河流，不作“穿”。③传颂：传布颂扬英雄人物事迹；传诵：传布诵读诗文故事名句。④床前明月光：“床”指井上围栏（同“绕床弄青梅”），非睡床（唐代睡具称榻）。⑤凔（chuàng，两点水）：冷；沧（cāng，三点水）：水深绿（沧海桑田）。",
+    "frequency": 22,
+    "phonetic": "chuā / chuān liú / chuán sòng / chuáng（P35-P36）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_023",
+    "word": "垂范 vs 垂青 / 垂暮 / 垂询（敬词非谦词） / 边陲（不作垂） / 椎心泣血（不读zhuī） / 一锤定音（不作槌）",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "欢迎来电垂询；驻防边陲要镇；她闻讯椎（chuí）心泣血；老师傅一锤定音。",
+    "translation": "“垂询”是敬词，自己问人用询问/请教；“椎心泣血”读chuí。",
+    "meaning": "①垂范：给后人下级做榜样；垂青：敬词，表上级/长辈重视喜爱。②垂暮/垂危/功败垂成：“垂”表将近、快要。③垂询（垂问/垂爱/垂念）：敬词，仅用于别人（多为上级长辈）问自己，自己问别人不可用。④边陲（边疆）不作“边垂”。⑤椎（chuí）心泣血：捶打胸膛极度悲痛（同椎牛飨士），不读脊椎的zhuī。⑥一锤定音（及一锤子买卖）：规范用“锤”，不作“槌”。",
+    "frequency": 23,
+    "phonetic": "chuí fàn / chuí xún / biān chuí / chuí xīn（P36-P37）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_024",
+    "word": "春蚓秋蛇 / 纯贞 vs 纯真 / 信口雌黄（不作雄黄） / 刺刺不休（不作剌剌） / 从善如流 vs 从谏如流",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "切莫信口雌黄；他刺刺（cìcì）不休；领导从谏如流。",
+    "translation": "“刺刺不休”读cìcì；“从谏如流”专指上纳下谏。",
+    "meaning": "①春蚓秋蛇：多喻书法拙劣，也可形容草书笔法神奇多变。②纯贞：侧重爱情忠贞坚定；纯真：侧重纯洁真挚（纯真友情）。③信口雌黄（及妄下雌黄）：古用矿物雌黄涂改黄纸错字，喻随口乱说，不作“雄黄”。④刺刺（cìcì，左为朿）不休：唠叨不停，勿误写作象声词“剌剌（làlà，左为束）”。⑤从善如流：接受各方好意见；从谏（jiàn）如流：专指接受下级直言规劝。",
+    "frequency": 24,
+    "phonetic": "chūn yǐn qiū shé / cí huáng / cì cì（P37-P38）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p04_025",
+    "word": "卒中（不读zúzhōng） / 汆汤 vs 氽 / 蹿房越脊（不作窜） / 窜改 vs 篡改 / 等衰（不读shuāi） / 璀璨（不作璀灿）",
+    "pack": "cn_denghuachang_shiyong_p04",
+    "example": "预防脑卒中（cùzhòng）；她一夜蹿（cuān）红；篡改历史，窜改原文；群星璀璨。",
+    "translation": "“卒中”读cùzhòng；改文字用“窜改”，曲解历史理论用“篡改”。",
+    "meaning": "①卒中（cùzhòng）：即脑中风（脑卒中），不读zúzhōng。②汆（cuān，上为人）汤：沸水微煮（汆丸子）；氽（tǔn，上为入）：方言漂浮或油炸（油氽花生米）。③蹿（cuān，足旁）：向上/向前跳或喷射（蹿房越脊、上蹿下跳、蹿红），不作地面乱逃的“窜（cuàn）”。④窜改：改动具体书面文字/文件/成语；篡改：别有用心作伪曲解经典/历史/理论（程度更重）。⑤等衰（cuī）：等次（《回乡偶书》“鬓毛衰”今教材读shuāi即可）。⑥璀璨（均从斜玉旁）：光彩鲜明，不作“璀灿”。",
+    "frequency": 25,
+    "phonetic": "cù zhòng / cuān / cuàn gǎi / cuī / cuǐ càn（P38-P39）"
+  }
+]
