@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-10T13:38:00Z",
+  "updated_at": "2026-12-10T14:58:00Z",
   "completed_count": 6,
   "total_files": 16,
   "files": [
@@ -303,7 +303,12 @@
       "file_id": "1NsWbmj3w8utlaQ0vss14x1vygMccwKM_",
       "title": "初中语文基础知识手册 新课标 (丁越编著) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 138.1,
-      "status": "pending"
+      "status": "in_progress",
+      "completed_batches": [
+        "p01_第一章语音全解与易错字多音字（part01-02 原书P1-P29）",
+        "p02_第二章汉字演变构造六书与检字法（part02 原书P30-P40）"
+      ],
+      "entries": 18
     }
   ],
   "split_folder_id": "1xmH_qqztq_HtPjWL628VDUCYZ2Zk4whX"

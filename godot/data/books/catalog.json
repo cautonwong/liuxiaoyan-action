@@ -748,5 +748,17 @@
     "name": "实用语文知识手册·第31辑（附录：易读错写错的人名地名族名国名，原书P360-P372）",
     "count": 12,
     "source_tag": "cn_denghuachang_shiyong_p31"
+  },
+  {
+    "id": "cn_dingyue_cz_yuwen_p01",
+    "name": "新课标初中语文基础知识手册·第1辑（第一章 语音全解与易错字多音字，原书P1-P29）",
+    "count": 11,
+    "source_tag": "cn_dingyue_cz_yuwen_p01"
+  },
+  {
+    "id": "cn_dingyue_cz_yuwen_p02",
+    "name": "新课标初中语文基础知识手册·第2辑（第二章 汉字演变构造六书与检字法，原书P30-P40）",
+    "count": 7,
+    "source_tag": "cn_dingyue_cz_yuwen_p02"
   }
 ]
