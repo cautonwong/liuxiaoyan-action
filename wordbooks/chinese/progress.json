@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-10T04:40:00Z",
+  "updated_at": "2026-12-10T06:00:00Z",
   "completed_count": 5,
   "total_files": 16,
   "files": [
@@ -266,9 +266,11 @@
         "p09_音序G完及H上：硅肺至横财（part06 原书P90-P102）",
         "p10_音序H下及J上：轰动至极尽能事（part06 原书P102-P114）",
         "p11_音序J中：病革至截至截止（part07 原书P115-P126）",
-        "p12_音序J完：解难至竣工（part07 原书P127-P139）"
+        "p12_音序J完：解难至竣工（part07 原书P127-P139）",
+        "p13_音序K全：咯血至壸（part08 原书P140-P149）",
+        "p14_音序L上：丢三落四至令尊（part08 原书P150-P164）"
       ],
-      "entries": 223
+      "entries": 254
     },
     {
       "order": 15,
