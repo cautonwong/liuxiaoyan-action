@@ -622,5 +622,17 @@
     "name": "实用语文知识手册·第10辑（音序H下及J上：易读错写错用错字词精辨，原书P102-P114）",
     "count": 21,
     "source_tag": "cn_denghuachang_shiyong_p10"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p11",
+    "name": "实用语文知识手册·第11辑（音序J中：易读错写错用错字词精辨，原书P115-P126）",
+    "count": 16,
+    "source_tag": "cn_denghuachang_shiyong_p11"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p12",
+    "name": "实用语文知识手册·第12辑（音序J完：易读错写错用错字词精辨，原书P127-P139）",
+    "count": 16,
+    "source_tag": "cn_denghuachang_shiyong_p12"
   }
 ]
