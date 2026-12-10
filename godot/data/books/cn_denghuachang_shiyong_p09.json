@@ -1,0 +1,202 @@
+[
+  {
+    "id": "cn_denghuachang_shiyong_p09_001",
+    "word": "归来兮 / 硅肺（不作矽肺） / 氿（jiǔ/guǐ，非酒简化字）",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "防治硅肺病；酒泉卫星发射中心（不可作氿）。",
+    "translation": "“矽肺”已规范为“硅肺”，“氿”不是“酒”的简化字。",
+    "meaning": "①归来兮：表达“回来吧”应去掉“去”字（归来兮！巧手工），此时“来”与“去”相对。②硅肺/硅钢：规范科技术语，淘汰旧称“矽（xī）肺”“矽钢”。③氿：二读——jiǔ（江苏东氿、西氿湖名）与guǐ（从山侧流出的泉水，氿泉），绝非“酒”的简化字（酒泉不可作氿泉）。",
+    "frequency": 1,
+    "phonetic": "guī lái xī / guī fèi / jiǔ / guǐ（P90）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_002",
+    "word": "奸宄（guǐ，不作究） / 阴谋诡计（不作鬼计） / 鬼怪 vs 诡怪",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "剪除奸宄（guǐ）；识破阴谋诡计；此人行事诡怪。",
+    "translation": "“奸宄”读guǐ不作究，“诡怪”是形容词表奇异。",
+    "meaning": "①奸宄（guǐ）：奸诈不法的坏人（内奸外宄），上为“宀”不作研究之“究（jiū）”，不读jiǔ。②阴谋诡计：狡诈的计谋（诡计多端、诡计不售同），不作“鬼计”。③鬼怪：名词，魔鬼妖怪/邪恶势力；诡怪：形容词，奇异怪诞（行事诡怪）。",
+    "frequency": 2,
+    "phonetic": "jiān guǐ / guǐ jì / guǐ guài（P90）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_003",
+    "word": "刽子手（guì） / 米珠薪桂（不作贵） / 桂冠 vs 折桂 vs 挂冠",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "摘取奥运桂冠；高考一举折桂；挂冠归隐。",
+    "translation": "夺冠称“桂冠”，考中称“折桂”，辞官称“挂冠”。",
+    "meaning": "①刽子手（guì）：旧指斩刑执行者，不读kuài。②米珠薪桂：米贵如珠、柴贵如桂木（食玉炊桂同），喻物价昂贵，不可作“贵”。③桂冠（guān）：月桂叶帽，喻光荣称号或竞赛冠军；折桂：科举中选或考试获佳绩；挂冠：挂起官帽，喻辞官（挂冠而去）。",
+    "frequency": 3,
+    "phonetic": "guì zi shǒu / xīn guì / guì guān（P90-P91）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_004",
+    "word": "衮衮诸公（不作滚滚） / 磙地（不作滚） / 国是 vs 国事",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "代表们共商国是；进行国事访问；用石磙磙路面。",
+    "translation": "商讨国家大计用“共商国是”，外事访问用“国事访问”。",
+    "meaning": "①衮衮诸公：众多身居高位而无所作为的官僚，不作“滚滚”。②磙（gǔn）：用石磙碾轧（石磙、磙地、磙路面），左为“石”不作“滚”。③国是 vs 国事：国是（书面庄重）指国家大计与重大方针政策（共商国是，结构紧密不可扩展）；国事既指重大国家事务也指一般事务（关心国事、国事访问，可扩展为国家大事）。",
+    "frequency": 4,
+    "phonetic": "gǔn gǔn / gǔn dì / guó shì（P91）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_005",
+    "word": "国土 vs 国有土地 / 食不果腹（不作裹） / 果树林（套装）",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "收回两百亩国有土地使用权；旧社会百姓食不果腹；一片果树林。",
+    "translation": "“果腹”的“果”是吃饱，不可写作“裹”。",
+    "meaning": "①国土：政治地理概念，含领陆、领海、领空；国有土地：经济学概念，仅指国家所有的陆地生产资料（不可互换）。②食不果腹：“果”意为饱（脉望果腹同），不可作包裹之“裹”。③果树林：同一语素在前成分末与后成分首重合时只留其一（语法称“套装”），不说“果树树林”“杨树树林”。",
+    "frequency": 5,
+    "phonetic": "guó tǔ / guǒ fù / guǒ shù lín（P91-P92）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_006",
+    "word": "果断 vs 武断 / 过度 vs 过渡 / 过虑 vs 过滤",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "采取果断措施；承上启下的过渡段；不必过虑；香烟过滤嘴。",
+    "translation": "超限用“过度”，衔接转换用“过渡”。",
+    "meaning": "①果断（褒义）：当机立断不犹豫；武断（贬义）：主观片面盲目下结论。②过度（形容词）：超过限度（过度紧张）；过渡（动词）：乘船过河或由一阶段转入另一阶段（过渡时期、过渡段）。③过虑：过分忧虑（不必过虑）；过滤：多孔材料分离杂质（过滤嘴，不可作虑）。",
+    "frequency": 6,
+    "phonetic": "guǒ duàn / guò dù / guò lǜ（P92）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_007",
+    "word": "过犹不及 vs 有过之而无不及 / 过节 vs 过节儿 vs 过从",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "裙子太短便过犹不及；他比前任心狠手辣有过之而无不及；双方过从甚密。",
+    "translation": "“过从”只指人与人来往，不能说“与某城市过从甚密”。",
+    "meaning": "①过犹不及：事情做过头跟做得不够一样不好；有过之而无不及：相比只有超过没有比不上（多用于坏的方面）。②过节：度过或过了节日；过节儿（北京话）：待人礼节、细节小事或嫌隙（早有过节儿）。③过从：交往来往（过从甚密），仅用于人与人之间，不可用于人与某地。",
+    "frequency": 7,
+    "phonetic": "guò yóu bù jí / guò jié / guò cóng（P92-P93）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_008",
+    "word": "哈士蟆（hà） / 咳（hāi，叹词） / 孩提（不作堤/啼）",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "咳（hāi），又没投中；孩提时代无忧无虑。",
+    "translation": "叹词“咳”与“咳声叹气”均读hāi。",
+    "meaning": "①哈士蟆（hàshimá）：中国林蛙，“哈”读hà，不读哈哈大笑（hā）或哈达/哈巴狗（hǎ）。②咳（hāi）：句首叹词（表招呼、惋惜、后悔、惊异）及“咳声叹气”读hāi，不读咳嗽的ké。③孩提：两三岁刚会笑、需大人牵带照看的幼儿（提：牵带），不作“孩堤”“孩啼”。",
+    "frequency": 8,
+    "phonetic": "hà shi má / hāi / hái tí（P94）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_009",
+    "word": "骇人听闻 vs 耸人听闻 / 鼾睡 vs 酣睡 / 邯郸学步（地名）",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "编造耸人听闻的假新闻；骇人听闻的暴行；切忌邯郸学步。",
+    "translation": "真事惨案用“骇人听闻”，夸大编造用“耸人听闻”。",
+    "meaning": "①骇人听闻：多指真实发生、令人震惊的坏事（惨案/暴行）；耸人听闻：故意夸大或编造离奇消息使人吃惊（编造假新闻应用耸人听闻）。②鼾睡：打着呼噜熟睡（卧榻之侧岂容他人鼾睡）；酣睡：睡得很熟（无打呼噜义）。③邯郸学步：“邯郸”是战国赵国都城（地名，非人名），喻盲目模仿反失原有技能。",
+    "frequency": 9,
+    "phonetic": "hài rén / hān shuì / hán dān（P94-P95）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_010",
+    "word": "含义 vs 含意 / 寒潮 vs 寒流 / 寒门 vs 寒士",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "成语的含义稳定；体味他话里的含意；千岛寒流；出身寒门。",
+    "translation": "客观词义用“含义”，主观言外意用“含意”。",
+    "meaning": "①含义：偏重文字词语本身客观蕴含的意义（成语的含义）；含意：偏重说话人/作者主观想表达的意思（诗句/话语的含意）。②寒潮：气象灾害性冷空气；寒流：既可指寒潮，主要指地理学中从高纬流向低纬的低温洋流（秘鲁寒流）。③寒门：贫寒卑微家庭（不限于书生）；寒士：贫穷读书人（或泛指贫苦人）。",
+    "frequency": 10,
+    "phonetic": "hán yì / hán cháo / hán mén（P95）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_011",
+    "word": "汗青 vs 杀青 / 汗牛充栋（不作冲） / 瀚海（沙漠）",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "全书杀青；丹心照汗青；藏书汗牛充栋；茫茫瀚海。",
+    "translation": "“汗牛充栋”专指书多，“瀚海”指沙漠非大海。",
+    "meaning": "①汗青：火烤竹简渗水，指著作完成并借指史册（留取丹心照汗青）；杀青：指著作定稿，也指绿茶初制高温烘干工序，不能指史册。②汗牛充栋：“充”意为装满不作“冲”，专形容藏书极多，不可用于邮票等别物。③瀚海：指广袤沙漠（风沙如浪），绝非浩瀚大海。",
+    "frequency": 11,
+    "phonetic": "hàn qīng / chōng dòng / hàn hǎi（P95-P96）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_012",
+    "word": "行款/脚行/行伍（háng） / 引吭高歌（háng）",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "书写注意行（háng）款；行（háng）伍出身；引吭（háng）高歌。",
+    "translation": "“行伍”不作行武，“引吭高歌”读háng不读kēng。",
+    "meaning": "①行（háng）：表行业（脚行、改行）、行列（行款、行距）、军队（行伍出身，不作行武）、内行/行家、排行（我行二）、营业机构（银行）均读háng不读xíng；“武行”指戏曲武打配角。②吭（háng）：作喉咙讲均读háng（引吭高歌、仰首伸吭、扼吭拊背），不读一声不吭的kēng。",
+    "frequency": 12,
+    "phonetic": "háng kuǎn / háng wǔ / yǐn háng（P96-P97）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_013",
+    "word": "树行子（hàng） / 沆瀣一气（hàngxiè） / 巷道（hàng） / 啼饥号寒（háo）",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "兵匪沆瀣（hàngxiè）一气；矿井巷（hàng）道；百姓啼饥号（háo）寒。",
+    "translation": "矿井通道读巷（hàng）道，大声哭号读háo。",
+    "meaning": "①树行子（shùhàngzi）：成行树木/小树林，读hàng不读háng/xíng。②沆瀣一气（hàngxiè）：源唐代崔沆与门生崔瀣，喻臭味相投者勾结，“沆”不读háng/kàng，“瀣”不作“薤”。③巷道（hàngdào）：采矿地下通道，不读小巷的xiàng。④号（háo）：大声哭叫/风呼啸读háo（啼饥号寒、狂风怒号、哀号），不读hào。",
+    "frequency": 13,
+    "phonetic": "shù hàng zi / hàng xiè / hàng dào / háo（P97-P98）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_014",
+    "word": "好容易 / 好不威风 / 让我好找 / 好在 vs 幸亏",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "好容易才买到票；好不热闹；好在他懂英语，幸亏你提醒我带伞。",
+    "translation": "“好容易”是不容易，“好不威风”是很威风；原本有利“好在”，偶然避免“幸亏”。",
+    "meaning": "①好容易=好不容易（都很不容易，非很容易）。②好不+形容词=好+形容词，表程度深/肯定（好不威风=很威风，非一点不威风；唯“容易”前表否定）。③让我好找：好不容易才找到（“好”为副词表很）；别于“他家好找”（容易找）。④好在：指原本就存在的有利条件（好在他懂英语）；幸亏：指偶然出现条件避免坏后果（幸亏碰见猎人）。",
+    "frequency": 14,
+    "phonetic": "hǎo róng yi / hǎo bù / hǎo zài（P98）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_015",
+    "word": "好赖 vs 好歹 / 君子好逑（hǎo） / 好事之徒（hàoshì）",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "万一有个好歹；窈窕淑女，君子好（hǎo）逑；总有好（hào）事之徒探听。",
+    "translation": "“好逑”是好配偶读hǎo，“好事之徒”读hào。",
+    "meaning": "①好赖 vs 好歹：表好坏、将就、无论如何时通用；特指生命危险时只能用“好歹”（万一有个好歹）。②君子好逑（hǎoqiú）：好配偶（逑：配偶），“好”读hǎo不读hào。③好事之徒（hàoshì）：爱管闲事惹是非的人（动词表喜欢，读hào）；别于“做好事/喜庆事/反语干的好事（hǎoshì）”。",
+    "frequency": 15,
+    "phonetic": "hǎo lài / hǎo qiú / hào shì（P98-P99）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_016",
+    "word": "大坝合龙（不作拢） / 合家 vs 阖家 / 何如 vs 如何 / 何况 vs 而况",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "大桥顺利合龙；祝您阖家幸福；与其强攻，何如智取；更何况下着大雨。",
+    "translation": "堤桥合口用“合龙”；敬称他家“阖家”；“而况”前不加“更”。",
+    "meaning": "①合龙：堤坝桥梁两端在龙口接合，不可作“合拢”（闭上/收拢）。②合家：中性词（春节合家团圆）；阖家（阖府）：敬词专称对方全家（敬请阖家光临）。③何如 vs 如何：句末表“怎么样”通用；句首“如何”带反问责怪（如何不去=为何不去），“何如”表“不如”（何如不去=不如不去）。④何况 vs 而况：反问进层，“而况”前不可加“更/又”，“何况”前可说“更何况”。",
+    "frequency": 16,
+    "phonetic": "hé lóng / hé jiā / hé rú / hé kuàng（P99-P100）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_017",
+    "word": "和服（不叫和装） / 和蔼 vs 和善 / 河东狮吼（限悍妻）",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "态度和蔼（从艹）可亲；性情和善；她常对丈夫作河东狮吼。",
+    "translation": "“和蔼”从艹不从雨，“河东狮吼”不能形容男子。",
+    "meaning": "①和服：日本民族服装，不可类推称“和装”（中服/中装、西服/西装可）。②和蔼：侧重态度温和（“蔼”上从艹，不可作烟霭之“霭”）；和善：侧重性情温和善良。③河东狮吼：源宋代河东柳氏嫉妒击壁，专喻凶悍之妻对丈夫发怒，绝不可用于男子。",
+    "frequency": 17,
+    "phonetic": "hé fú / hé ǎi / hé dōng shī hǒu（P100）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_018",
+    "word": "𬌗（hé，牙科字） / 涸（hé，不读gù） / 一丘之貉（hé）",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "涸（hé）辙之鲋；他们俩是一丘之貉（hé）；貉（háo）子皮。",
+    "translation": "“涸”读hé不读gù，“一丘之貉”读hé，“貉子”读háo。",
+    "meaning": "①𬌗（hé，左“牙”右“合”）：牙科专业字，指上下颌牙齿咬合（𬌗学、前牙开𬌗），不读gé。②涸（hé）：水干枯（干涸、涸辙之鲋），不读痼疾/禁锢/孟良崮的gù。③一丘之貉（hé）：似狐哺乳动物，喻同属一类坏人，不读luò或háo（仅“貉子/貉绒”读háo）。",
+    "frequency": 18,
+    "phonetic": "hé / hé / yī qiū zhī hé（P100-P101）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_019",
+    "word": "恐吓（hè） / 贺岁 vs 贺寿 / 荷枪实弹（hè） / 黑马 / 很青春",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "写恐吓（hè）信；为百岁母亲贺寿；荷（hè）枪实弹；赛事冲出一匹黑马。",
+    "translation": "背扛负荷读荷（hè），贺年“贺岁”贺生“贺寿”。",
+    "meaning": "①恐吓（hè）：威胁要挟（威吓、恫吓及表不满叹词“吓”均读hè），不读吓唬的xià。②贺岁：贺年（贺岁片）；贺寿：庆贺生日（不可混称贺岁活动）。③荷（hè）：背/扛（荷枪实弹、荷锄）、担负（负荷、荷重）、书信客气话（感荷、为荷）均读hè不读hé。④黑马：喻实力出人意料的竞争者/优胜者。⑤很青春：名词临时活用为形容词（《现规》认可），无语病。",
+    "frequency": 19,
+    "phonetic": "kǒng hè / hè suì / hè qiāng（P101-P102）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p09_020",
+    "word": "道行（héng） / 横行天下（非贬义） / 横批 vs 横披 / 横财（hèng）",
+    "pack": "cn_denghuachang_shiyong_p09",
+    "example": "高僧道行（héng）高深；男儿本自重横行；书房挂一幅横披；发横（hèng）财。",
+    "translation": "“道行”读héng，“横批”配对联，“横披”是字画。",
+    "meaning": "①道行（dàohéng）：僧道修行功夫，借指涵养本领，读héng不读xíng/háng/hàng。②横行天下：纵横驰骋、所向披靡（不含贬义），别于横行霸道/横行无忌。③横批：对联上方横幅；横披：两端有轴的横幅字画。④横（hèng）：意想不到/不正常或蛮不讲理读去声hèng（横财、蛮横、强横、横死、飞来横祸）；成语横行无忌、横征暴敛、横加干涉仍读héng。",
+    "frequency": 20,
+    "phonetic": "dào héng / héng xíng / héng pī / hèng cái（P102）"
+  }
+]

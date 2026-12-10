@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-10T02:25:00Z",
+  "updated_at": "2026-12-10T03:45:00Z",
   "completed_count": 5,
   "total_files": 16,
   "files": [
@@ -262,9 +262,11 @@
         "p05_音序D上：达到至有的放矢（part04 原书P40-P48）",
         "p06_音序D下至F起：颠扑不破至翻一番（part04 原书P48-P64）",
         "p07_音序F完：烦言至副班长（part05 原书P65-P73）",
-        "p08_音序G：咖喱至归去来兮（part05 原书P74-P89）"
+        "p08_音序G：咖喱至归去来兮（part05 原书P74-P89）",
+        "p09_音序G完及H上：硅肺至横财（part06 原书P90-P102）",
+        "p10_音序H下及J上：轰动至极尽能事（part06 原书P102-P114）"
       ],
-      "entries": 150
+      "entries": 191
     },
     {
       "order": 15,
