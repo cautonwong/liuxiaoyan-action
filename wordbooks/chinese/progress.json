@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-10T11:40:00Z",
+  "updated_at": "2026-12-10T12:12:00Z",
   "completed_count": 5,
   "total_files": 16,
   "files": [
@@ -280,9 +280,11 @@
         "p23_音序T完及W全：忒甜至寤生（part13 原书P265-P281）",
         "p24_音序X上：白皙至枭首（part13 原书P282-P289）",
         "p25_音序X完：元宵至徇情（part14 原书P290-P303）",
-        "p26_音序Y上：压题至不为已甚（part14 原书P304-P314）"
+        "p26_音序Y上：压题至不为已甚（part14 原书P304-P314）",
+        "p27_音序Y完：以来至判若云泥（part15 原书P315-P329）",
+        "p28_音序Z上：再见至志哀（part15 原书P330-P339）"
       ],
-      "entries": 413
+      "entries": 438
     },
     {
       "order": 15,
