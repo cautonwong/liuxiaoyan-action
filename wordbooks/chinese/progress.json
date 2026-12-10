@@ -1,8 +1,8 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-10T22:45:00Z",
-  "completed_count": 6,
+  "updated_at": "2026-12-10T23:36:00Z",
+  "completed_count": 7,
   "total_files": 16,
   "files": [
     {
@@ -303,7 +303,7 @@
       "file_id": "1NsWbmj3w8utlaQ0vss14x1vygMccwKM_",
       "title": "初中语文基础知识手册 新课标 (丁越编著) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 138.1,
-      "status": "in_progress",
+      "status": "completed",
       "completed_batches": [
         "p01_第一章语音全解与易错字多音字（part01-02 原书P1-P29）",
         "p02_第二章汉字演变构造六书与检字法（part02 原书P30-P40）",
@@ -322,9 +322,11 @@
         "p15_第三篇第二章说明文阅读与第三章议论文阅读（part15 原书P341-P367）",
         "p16_第三篇第四章小说散文现代诗歌戏剧鉴赏（part16 原书P368-P387）",
         "p17_第三篇剧本童话寓言神话阅读与第四篇记叙文写作上（part17 原书P388-P412）",
-        "p18_第四篇记叙文专项与说明文议论文写作（part18 原书P413-P437）"
+        "p18_第四篇记叙文专项与说明文议论文写作（part18 原书P413-P437）",
+        "p19_第四篇议论文模式读后感与应用文写作上（part19 原书P438-P462）",
+        "p20_第四篇应用文写作下调查报告计划总结条据演讲广播稿与收官（part20 原书P463-P472）"
       ],
-      "entries": 161
+      "entries": 170
     }
   ],
   "split_folder_id": "1xmH_qqztq_HtPjWL628VDUCYZ2Zk4whX"

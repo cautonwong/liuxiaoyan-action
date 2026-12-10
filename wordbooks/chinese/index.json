@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T22:45:00Z",
-  "total_books": 138,
-  "total_entries": 2060,
+  "updated_at": "2026-12-10T23:36:00Z",
+  "total_books": 140,
+  "total_entries": 2069,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1382,6 +1382,26 @@
       "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p18.json",
       "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p18.csv",
       "csv_bytes": 6491
+    },
+    {
+      "id": "cn_dingyue_cz_yuwen_p19",
+      "name": "新课标初中语文基础知识手册·第19辑（第四篇第三章议论文写作下与读后感 + 第四章应用文写作上：通知·启事·电报·申请书·书信·日记·新闻，原书P438-P462）",
+      "source_pdf": "初中语文基础知识手册 新课标 (丁越编著)_part19_p448-472.pdf（原书 P438-P462）",
+      "drive_file_id": "160xfWQ9kypIyfC1C9hJXGYI6b_38ikEP",
+      "count": 5,
+      "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p19.json",
+      "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p19.csv",
+      "csv_bytes": 5042
+    },
+    {
+      "id": "cn_dingyue_cz_yuwen_p20",
+      "name": "新课标初中语文基础知识手册·第20辑（第四篇第四章应用文写作下：调查报告·计划·总结·条据·请柬·海报·演讲稿·广播稿与优化，原书P463-P472全书收官）",
+      "source_pdf": "初中语文基础知识手册 新课标 (丁越编著)_part20_p473-483.pdf（原书 P463-P472）",
+      "drive_file_id": "1vUJIOO0QSb_fxiyo4CQUg7IfynacftHD",
+      "count": 4,
+      "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p20.json",
+      "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p20.csv",
+      "csv_bytes": 3431
     }
   ]
 }
