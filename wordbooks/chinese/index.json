@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T15:18:00Z",
-  "total_books": 124,
-  "total_entries": 1939,
+  "updated_at": "2026-12-10T16:40:00Z",
+  "total_books": 126,
+  "total_entries": 1958,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1242,6 +1242,26 @@
       "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p04.json",
       "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p04.csv",
       "csv_bytes": 12216
+    },
+    {
+      "id": "cn_dingyue_cz_yuwen_p05",
+      "name": "新课标初中语文基础知识手册·第5辑（第四章句子下复句句式病句与第五章标点符号，原书P91-P117）",
+      "source_pdf": "初中语文基础知识手册 新课标 (丁越编著)_part05_p101-125.pdf & part06_p126-150.pdf（原书 P91-P117）",
+      "drive_file_id": "1Uob7iR_TGyQJljKUV5I7MYWjg4AmM17M",
+      "count": 10,
+      "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p05.json",
+      "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p05.csv",
+      "csv_bytes": 10183
+    },
+    {
+      "id": "cn_dingyue_cz_yuwen_p06",
+      "name": "新课标初中语文基础知识手册·第6辑（第六章修辞全解与辨析语病及第七章口语交际上，原书P118-P140）",
+      "source_pdf": "初中语文基础知识手册 新课标 (丁越编著)_part06_p126-150.pdf（原书 P118-P140）",
+      "drive_file_id": "1-DuTVtvI-6wOIjodPkMLRMgMKXEtolui",
+      "count": 9,
+      "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p06.json",
+      "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p06.csv",
+      "csv_bytes": 9102
     }
   ]
 }
