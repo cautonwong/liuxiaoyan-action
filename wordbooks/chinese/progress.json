@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-10T07:55:00Z",
+  "updated_at": "2026-12-10T08:40:00Z",
   "completed_count": 5,
   "total_files": 16,
   "files": [
@@ -272,9 +272,11 @@
         "p15_音序L完及M上：家大舍小至勉为其难（part09 原书P165-P177）",
         "p16_音序M完及N全：面子至女优（part09 原书P177-P189）",
         "p17_音序O全及P全：偶合至一曝十寒（part10 原书P190-P201）",
-        "p18_音序Q上：七月流火至穷而后工（part10 原书P202-P214）"
+        "p18_音序Q上：七月流火至穷而后工（part10 原书P202-P214）",
+        "p19_音序Q完及R全：穷家富路至爇（part11 原书P215-P225）",
+        "p20_音序S上：仨至什一（part11 原书P226-P239）"
       ],
-      "entries": 312
+      "entries": 339
     },
     {
       "order": 15,
