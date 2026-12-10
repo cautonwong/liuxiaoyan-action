@@ -1,0 +1,142 @@
+[
+  {
+    "id": "cn_denghuachang_shiyong_p05_001",
+    "word": "达到 vs 到达 / 一沓信纸（不读tà） / 打烊 vs 打样 vs 打佯儿",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "列车准时到达广州；成绩达到国际水平；一大沓（dá）试卷；店铺打烊了。",
+    "translation": "量词“沓”读dá，纷至沓来读tà。",
+    "meaning": "①达到：实现目的或上升到某程度（不带处所宾语，可说“达得到/达不到”）；到达：到了某地方（须带地点宾语，列车到达南京）。②一沓（dá）：量词用于叠在一起的薄纸张（一沓报纸/钞票），不读杂沓/纷至沓来的tà。③打烊（dǎyàng）：吴方言指商店晚上关门；打样：画设计图样或印校对样张；打佯（yáng）儿：假装不知。",
+    "frequency": 1,
+    "phonetic": "dá dào / yī dá / dǎ yàng（P40）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p05_002",
+    "word": "大伯（不读dàbǎi） / 大王（二读） / 大概其（不作大概齐） / 大奅 vs 大炮",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "向山大王（dàiwang）请安；汽车大王（dàwáng）；这本书我只是大概其看了看。",
+    "translation": "区分“大伯（dàbó）”与“大伯（bǎi）子”。",
+    "meaning": "①大伯（dàbó）：父之大哥或年长男子尊称（仅“大伯子”指夫兄时读dàbǎizi）。②大王：dàiwang（戏曲旧小说称国王/强盗首领：山大王）；dàwáng（国君尊称或某领域巨头/能手：钢铁大王）。③大概其：推荐词形，不作“大概齐”。④大奅（dàpào）：说大话，与“大炮”通，但喻直率之人或火炮时只用“大炮”。",
+    "frequency": 2,
+    "phonetic": "dà bó / dài wang / dà gài qí（P40-P41）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p05_003",
+    "word": "大家闺秀 / 大排档 vs 排挡 / 大背着枪 vs 背着大枪",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "街头大排档（木旁）；汽车排挡（扌旁）；大家闺秀举止文雅。",
+    "translation": "餐饮摊位从木作“大排档”，汽车挂挡从手作“排挡”。",
+    "meaning": "①大家闺秀：“大家”指有名望的家族（非人称代词，也异于书法大家之专家）。②大排档（dàpáidàng，木旁）：粤语源指露天简易大众餐饮摊点；排挡（páidǎng，扌旁）：汽车变速换挡装置。③大背着枪：将枪背带套过头斜背肩上（行军姿势）；背着大枪：背着步枪。",
+    "frequency": 3,
+    "phonetic": "dà jiā / dà pái dàng（P41）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p05_004",
+    "word": "大事宣传（不作大肆） / 贻笑大方（非不吝啬） / 大车 vs 大俥 / 士大夫（不读dàifu） / 汏 vs 汰",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "切勿因无知而贻笑大方；御史大夫（dàfū）；大事宣传先进事迹。",
+    "translation": "古官称“大夫”统读dàfū，医生读dàifu；中性大力做用“大事”。",
+    "meaning": "①大事：中性词，大力从事（大事宣传/渲染）；大肆（sì）：贬义，毫无顾忌做坏事（大肆挥霍/掠夺）。②贻笑大方：“大方”指专家学者/内行人（大方之家），非出手大方。③大俥（dàchē）：火车司机/轮船管机者尊称（异于载重“大车”）。④士大夫（dàfū）：古代官职皆读dàfū（御史大夫）；仅医生读dàifu。⑤汏（dà）：上海方言洗涮（汏衣裳），异于淘汰（tài）。",
+    "frequency": 4,
+    "phonetic": "dà shì / dà fāng / shì dà fū / dà（P41-P42）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p05_005",
+    "word": "责无旁贷 / 严惩不贷 / 以逸待劳（均不作代）",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "救死扶伤责无旁贷；触犯刑律严惩不贷；养精蓄锐以逸待劳。",
+    "translation": "推卸、宽恕用“贷”，等待用“待”，三者皆不可作“代”。",
+    "meaning": "①责无旁贷：“贷”意为推卸，自己应尽之责不能推给别人，不作“代”。②严惩不贷：“贷”意为宽恕，严厉惩罚绝不宽恕，不作“代”。③以逸待劳：“待”意为等待，养精蓄锐待敌疲劳再击，不作“代”。",
+    "frequency": 5,
+    "phonetic": "zé wú páng dài / yǐ yì dài láo（P42）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p05_006",
+    "word": "戴着手铐 vs 带着手铐 / 戴罪立功（不作带） / 担负 vs 负担",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "犯人戴着手铐；决心戴罪立功；减轻农民负担。",
+    "translation": "套在身上用“戴”，随身携带用“带”。",
+    "meaning": "①戴：把东西套在身体某部位（戴帽子/手铐/眼镜/戴孝）；带：随身携带（公安带着手铐，犯人戴着手铐）。②戴罪立功：背负罪名立功折罪，辞书无“带罪立功”。③担负：动词，多配积极任务重任；负担：作动词多配费用/损失等消极物，还可作名词（思想负担/减轻负担）。",
+    "frequency": 6,
+    "phonetic": "dài / dān fù（P42-P43）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p05_007",
+    "word": "虎视眈眈（不作耽耽） / 箪食壶浆 vs 箪食瓢饮",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "歹徒虎视眈眈；群众箪食（shí）壶浆迎接子弟兵；颜回箪食瓢饮。",
+    "translation": "看用目旁“眈”，犒军用“壶浆”，清贫用“瓢饮”。",
+    "meaning": "①虎视眈眈（dāndān）：从“目”旁，像老虎贪婪凶狠注视，不作耽误的“耽”。②箪食（shí，旧读sì今规范读shí）壶浆：百姓盛饭盛汤犒劳欢迎爱戴之军队；箪食瓢饮：一箪饭一瓢水，形容清贫生活（安贫乐道）。",
+    "frequency": 7,
+    "phonetic": "hǔ shì dān dān / dān shí hú jiāng（P43）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p05_008",
+    "word": "一石谷子（不读shí） / 信誓旦旦（非天天） / 疍民（不作蛋民） / 淡泊 vs 淡薄",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "以升量石（dàn）；非淡泊无以明志；人情淡薄、浓雾淡薄。",
+    "translation": "不慕名利用“淡泊”，稀疏浅淡用“淡薄”。",
+    "meaning": "①石（dàn）：市制容量单位（10斗=1石；以升量石同读dàn），不读石头之shí。②信誓旦旦：“旦旦”意为诚恳的样子（异于《捕蛇者说》“旦旦有是”之天天）。③疍（dàn）民：粤桂闽水上渔民，不作“蛋民”。④淡泊：动词，不追求热衷抽象名利（淡泊明志）；淡薄：形容词，指云雾稀疏、味道/兴趣/感情/记忆浅淡。",
+    "frequency": 8,
+    "phonetic": "dàn / dàn dàn / dàn mín / dàn bó（P43-P44）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p05_009",
+    "word": "锐不可当（不作挡） / 当局者迷（非掌权者） / 党同伐异（非政党）",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "攻势锐不可当（dāng）；当局者迷，旁观者清；反对党同伐异。",
+    "translation": "“锐不可当、螳臂当车”均读dāng。",
+    "meaning": "①锐不可当（dāng）：不可抵挡（同以一当十、螳臂当车、势不可当），读dāng不读dǎng，一般不作“挡”。②当局者迷：“当”为面对、“局”为棋局，指下棋当事人（与旁观者相对），非政府/学校当局。③党同伐异：“党”意为偏袒（偏袒同伙、攻击异己），非政党。",
+    "frequency": 9,
+    "phonetic": "ruì bù kě dāng / dāng jú / dǎng tóng fá yì（P44）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p05_010",
+    "word": "长歌当哭（不读dāng） / 凼（不作氹） / 荡气回肠 vs 扬眉吐气",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "鲁迅“长歌当（dàng）哭”；乐曲令人荡气回肠；百姓扬眉吐气。",
+    "translation": "“当作”义的“当”读dàng；感人作品用荡气回肠，解气舒畅用扬眉吐气。",
+    "meaning": "①长歌当（dàng）哭：把放声歌咏当作痛哭（同安步当车），“当”读dàng（当作），不读dāng。②凼（dàng）：粤语水坑/肥坑（水凼、凼肥），规范不作“氹”（仅澳门“氹仔岛”保留“氹”）。③荡气回肠：形容文章乐曲婉转动人；扬眉吐气：形容解脱压抑后心情舒畅（恶霸伏法百姓应是“扬眉吐气”而非“荡气回肠”）。",
+    "frequency": 10,
+    "phonetic": "cháng gē dàng kū / dàng / dàng qì huí cháng（P45）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p05_011",
+    "word": "盗嫂（非偷东西） / 悼亡（不能悼丈夫） / 道地 vs 地道 / 大纛（不读dú）",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "李商隐悼亡诗；道地/地道的特产；过马路走地道（dìdào）；高牙大纛（dào）。",
+    "translation": "“悼亡”专指悼亡妻；“纛”统读dào。",
+    "meaning": "①盗嫂：“盗”作私通讲（《汉书》“盗其嫂”），非偷窃财物。②悼亡：出自晋潘岳悼妻诗，只用于男子哀悼亡妻（不能用于李清照悼夫或子悼母）。③道地/地道（dìdao）：作形容词正宗纯正时可通；但“地道（dìdào）”可作名词指地下通道。④纛（dào）：古代军队/仪仗大旗（高牙大纛），现规范统读dào，不读dú。",
+    "frequency": 11,
+    "phonetic": "dào sǎo / dào wáng / dào dì / dào（P45-P46）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p05_012",
+    "word": "读书得间（不读déjiān） / 得以（无否定式） / 得亏 vs 亏得 / 等等 vs 等",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "读书得间（jiàn）；理想得以实现；得（děi）亏抢救及时；京津沪渝等四市。",
+    "translation": "“得以”无否定式；列举煞尾只用“等”不用“等等”。",
+    "meaning": "①读书得间（déjiàn）：“间”为缝隙/窍门，指读书能发现问题领悟道理，不读jiān。②得以：能够/可以，没有否定式（不能说“不可能得以实现”）。③得亏（děikuī）：幸亏/多亏；亏得除幸亏义外还可反说表讥讽（亏得你还是大学生）。④等等：表列举未尽，一般不用于专有名词后；表列举煞尾时只能用“等”（北京、上海等四大直辖市）。",
+    "frequency": 12,
+    "phonetic": "dú shū dé jiàn / dé yǐ / děi kuī（P46-P47）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p05_013",
+    "word": "澄清（二读） / 堤防 vs 提防 / 的士（不读díshì）",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "澄清（chéng）事实；把浑水澄清（dèng）一下；加固堤（dī）防，提（dī）防小人；打的（dī）。",
+    "translation": "“提防”读dīfang，“的士/打的”规范读dī。",
+    "meaning": "①澄清：dèngqīng（使液体杂质沉淀变清：用明矾澄清浊水）；chéngqīng（水清澈，或搞清楚弄明白：澄清事实/误会）。②堤防（dīfáng）：名词，防水堤；提防（dīfang）：动词，小心防备，二者首字皆读dī，不读tí。③的士（打的、的哥、的姐）：《现规》《现汉第6版》已规范读阴平dī，不读dí。",
+    "frequency": 13,
+    "phonetic": "dèng qīng / dī fáng / dī shì（P47）"
+  },
+  {
+    "id": "cn_denghuachang_shiyong_p05_014",
+    "word": "诋毁（不作抵） / 芪 vs 芪 / 中流砥柱（不作抵柱） / 地主之谊 / 弟兄 vs 兄弟 / 有的放矢（不读de/dí）",
+    "pack": "cn_denghuachang_shiyong_p05",
+    "example": "不可诋毁他人；民族的中流砥柱；略尽地主之谊；有的（dì）放矢。",
+    "translation": "箭靶中心“的”统读dì（众矢之的、一语破的）。",
+    "meaning": "①诋（dǐ，讠旁）毁：诽谤污蔑，不作“抵”。②中流砥（dǐ，石旁）柱（同砥砺）：危难中的支柱力量，不作“抵柱”。③地主之谊：本地主人招待外客的情谊，非阶级成分。④弟兄/兄弟：喻亲密组织只能用“兄弟”（兄弟单位）；轻声“兄弟（xiōngdi）”指弟弟或男子谦称。⑤有的（dì）放矢：“的”为箭靶中心（同目的、众矢之的、一语破的、鹄的），读dì不读de/dī/dí。",
+    "frequency": 14,
+    "phonetic": "dǐ huǐ / dǐ zhù / yǒu dì fàng shǐ（P47-P48）"
+  }
+]
