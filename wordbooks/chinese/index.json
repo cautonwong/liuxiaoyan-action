@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T19:50:00Z",
-  "total_books": 132,
-  "total_entries": 2012,
+  "updated_at": "2026-12-10T21:05:00Z",
+  "total_books": 134,
+  "total_entries": 2029,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1322,6 +1322,26 @@
       "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p12.json",
       "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p12.csv",
       "csv_bytes": 7916
+    },
+    {
+      "id": "cn_dingyue_cz_yuwen_p13",
+      "name": "新课标初中语文基础知识手册·第13辑（第二篇第三章文言文阅读：特殊句式、固定句式、阅读法与翻译技巧，原书P291-P305）",
+      "source_pdf": "初中语文基础知识手册 新课标 (丁越编著)_part13_p301-325.pdf（原书 P291-P305）",
+      "drive_file_id": "1cPwK3zOk72Y0EeK4vcKxbUVavnrjfSBb",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p13.json",
+      "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p13.csv",
+      "csv_bytes": 6900
+    },
+    {
+      "id": "cn_dingyue_cz_yuwen_p14",
+      "name": "新课标初中语文基础知识手册·第14辑（第二篇第四章古诗词曲鉴赏全解 + 第三篇第一章记叙文与新闻通讯阅读，原书P306-P340）",
+      "source_pdf": "初中语文基础知识手册 新课标 (丁越编著)_part14_p326-350.pdf（原书 P316-P340；含part13原书P306-P315）",
+      "drive_file_id": "1WBuEzYGqtEZFsTO9eMUcPooN-lpgekn_",
+      "count": 10,
+      "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p14.json",
+      "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p14.csv",
+      "csv_bytes": 9109
     }
   ]
 }
