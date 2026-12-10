@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-10T21:05:00Z",
+  "updated_at": "2026-12-10T21:48:00Z",
   "completed_count": 6,
   "total_files": 16,
   "files": [
@@ -318,9 +318,11 @@
         "p11_第二篇文言一词多义M-Z与虚词代词程度副词（part11 原书P241-P265）",
         "p12_第二篇第二章文言虚词副介连助叹兼与辨析（part12 原书P266-P290）",
         "p13_第二篇第三章文言句式阅读法与翻译技巧（part13 原书P291-P305）",
-        "p14_第二篇第四章古诗词曲鉴赏与第三篇第一章记叙文新闻阅读（part13-14 原书P306-P340）"
+        "p14_第二篇第四章古诗词曲鉴赏与第三篇第一章记叙文新闻阅读（part13-14 原书P306-P340）",
+        "p15_第三篇第二章说明文阅读与第三章议论文阅读（part15 原书P341-P367）",
+        "p16_第三篇第四章小说散文现代诗歌戏剧鉴赏（part16 原书P368-P387）"
       ],
-      "entries": 130
+      "entries": 148
     }
   ],
   "split_folder_id": "1xmH_qqztq_HtPjWL628VDUCYZ2Zk4whX"

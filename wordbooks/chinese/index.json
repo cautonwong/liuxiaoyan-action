@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T21:05:00Z",
-  "total_books": 134,
-  "total_entries": 2029,
+  "updated_at": "2026-12-10T21:48:00Z",
+  "total_books": 136,
+  "total_entries": 2047,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1342,6 +1342,26 @@
       "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p14.json",
       "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p14.csv",
       "csv_bytes": 9109
+    },
+    {
+      "id": "cn_dingyue_cz_yuwen_p15",
+      "name": "新课标初中语文基础知识手册·第15辑（第三篇第二章说明文阅读 + 第三章议论文阅读，原书P341-P367）",
+      "source_pdf": "初中语文基础知识手册 新课标 (丁越编著)_part15_p351-375.pdf（原书 P341-P365；含part16原书P366-P367议论文例题收尾）",
+      "drive_file_id": "1k3gAqFMHY4x-ehOw5jzjqNIJt777Xf4e",
+      "count": 9,
+      "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p15.json",
+      "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p15.csv",
+      "csv_bytes": 9083
+    },
+    {
+      "id": "cn_dingyue_cz_yuwen_p16",
+      "name": "新课标初中语文基础知识手册·第16辑（第三篇第四章文学作品阅读：小说·散文·现代诗歌·戏剧鉴赏，原书P368-P387）",
+      "source_pdf": "初中语文基础知识手册 新课标 (丁越编著)_part16_p376-397.pdf（原书 P368-P387）",
+      "drive_file_id": "1iPmjsDbQsrMAqCvx-cE4ml-YSq9RLFRM",
+      "count": 9,
+      "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p16.json",
+      "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p16.csv",
+      "csv_bytes": 9723
     }
   ]
 }
