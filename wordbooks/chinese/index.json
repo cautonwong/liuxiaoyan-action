@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T03:39:00Z",
-  "total_books": 148,
-  "total_entries": 2131,
+  "updated_at": "2026-12-11T05:23:00Z",
+  "total_books": 150,
+  "total_entries": 2147,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1482,6 +1482,26 @@
       "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p08.json",
       "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p08.csv",
       "csv_bytes": 11759
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p09",
+      "name": "中小学基础知识手册丛书·初中语文第09辑（中考理解性默写8-50题 + 对联声律启蒙/笠翁对韵/1-12言常见对联 + 文言文阅读学习三法·古音异读全表·多音多义词上，原书P184-P208）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part09_p201-225.pdf（原书 P184-P208）",
+      "drive_file_id": "1O0TgtGzM9aFoQAQkF5Ep2MTR79zxu3Tu",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p09.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p09.csv",
+      "csv_bytes": 10247
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p10",
+      "name": "中小学基础知识手册丛书·初中语文第10辑（文言多音多义词下 + 第二部分词义：文言实词古今异义六规律与单双音49例·一词多义30词·偏义复词·通假字47例·词类活用全解 + 文言虚词代词与程度范围副词，原书P209-P233）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part10_p226-250.pdf（原书 P209-P233）",
+      "drive_file_id": "1_WifFvJIJOq60HA5D3m0_3kmfSkS3TEE",
+      "count": 9,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p10.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p10.csv",
+      "csv_bytes": 13324
     }
   ]
 }
