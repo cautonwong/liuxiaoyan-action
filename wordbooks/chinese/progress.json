@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-11T19:15:00Z",
+  "updated_at": "2026-12-11T20:15:00Z",
   "completed_count": 14,
   "total_files": 16,
   "files": [
@@ -212,7 +212,14 @@
       "file_id": "1Aczl1N3OHABA1U7SMsvWl7ojm4ciB28Y",
       "title": "高中语文基础知识手册 (LIN YU SHAN) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 36.6,
-      "status": "pending"
+      "status": "in_progress",
+      "completed_batches": [
+        "p1_第一编现代汉语·第一章语音：汉语拼音拼写规则与七类易误读字集录（part01 原书P1-P12）",
+        "p2_第一编现代汉语·第二章汉字：汉字演变六书、易错字词成语、异形词整理表与易混字集录（part01 原书P13-P27）",
+        "p3_第一编现代汉语·第三章词语（上）：词类词义、短语熟语成语、新词语与实虚词辨析（part01 原书P28-P39）"
+      ],
+      "entries": 18,
+      "note": "已完成 part01 原书 P1-P39（第一编现代汉语：第一章语音、第二章汉字、第三章词语上），下轮继续 part01 原书 P40-P74（PDF P56-P90）及 part02-part06。"
     },
     {
       "order": 11,

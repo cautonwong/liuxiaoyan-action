@@ -1144,5 +1144,23 @@
     "name": "初中语文知识手册（作业帮·部编版古诗文集合）第3辑（七下至九下必背文言文30篇核心考点与37篇总汇，原书P47-P69）",
     "count": 6,
     "source_tag": "cn_zyb_cz_yuwen_p3"
+  },
+  {
+    "id": "cn_linyushan_gz_yuwen",
+    "name": "高中语文基础知识手册（林玉山）第1辑（第一编现代汉语·第一章语音：汉语拼音规则与各类易误读字集录，原书P1-P12）",
+    "count": 6,
+    "source_tag": "cn_linyushan_gz_yuwen"
+  },
+  {
+    "id": "cn_linyushan_gz_yuwen_p2",
+    "name": "高中语文基础知识手册（林玉山）第2辑（第一编现代汉语·第二章汉字：演变六书、易错字词成语、异形词与易混字，原书P13-P27）",
+    "count": 6,
+    "source_tag": "cn_linyushan_gz_yuwen_p2"
+  },
+  {
+    "id": "cn_linyushan_gz_yuwen_p3",
+    "name": "高中语文基础知识手册（林玉山）第3辑（第一编现代汉语·第三章词语上：词类词义、短语成语、新词语与实虚词辨析，原书P28-P39）",
+    "count": 6,
+    "source_tag": "cn_linyushan_gz_yuwen_p3"
   }
 ]

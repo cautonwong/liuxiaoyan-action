@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T19:15:00Z",
-  "total_books": 186,
-  "total_entries": 2386,
+  "updated_at": "2026-12-11T20:15:00Z",
+  "total_books": 189,
+  "total_entries": 2404,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1862,6 +1862,36 @@
       "godot_json_path": "godot/data/books/cn_zyb_cz_yuwen_p3.json",
       "csv_path": "wordbooks/chinese/cn_zyb_cz_yuwen_p3.csv",
       "csv_bytes": 9515
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen",
+      "name": "高中语文基础知识手册（林玉山）第1辑（第一编现代汉语·第一章语音：汉语拼音规则与各类易误读字集录，原书P1-P12）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part01_p1-90.pdf（原书 P1-P12）",
+      "drive_file_id": "1ZB-QFEi2-UE0Eq0I0Vqg-75UwdW6RcRt",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen.csv",
+      "csv_bytes": 9306
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p2",
+      "name": "高中语文基础知识手册（林玉山）第2辑（第一编现代汉语·第二章汉字：演变六书、易错字词成语、异形词与易混字，原书P13-P27）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part01_p1-90.pdf（原书 P13-P27）",
+      "drive_file_id": "1ZB-QFEi2-UE0Eq0I0Vqg-75UwdW6RcRt",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p2.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p2.csv",
+      "csv_bytes": 16805
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p3",
+      "name": "高中语文基础知识手册（林玉山）第3辑（第一编现代汉语·第三章词语上：词类词义、短语成语、新词语与实虚词辨析，原书P28-P39）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part01_p1-90.pdf（原书 P28-P39）",
+      "drive_file_id": "1ZB-QFEi2-UE0Eq0I0Vqg-75UwdW6RcRt",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p3.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p3.csv",
+      "csv_bytes": 8133
     }
   ]
 }
