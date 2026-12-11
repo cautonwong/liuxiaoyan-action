@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-11T00:55:00Z",
+  "updated_at": "2026-12-11T02:01:00Z",
   "completed_count": 7,
   "total_files": 16,
   "files": [
@@ -298,9 +298,11 @@
       "status": "in_progress",
       "completed_batches": [
         "p01_汉语知识第一部分语音上（part01 原书P1-P8）",
-        "p02_语音易错集录与第二部分汉字（part02 原书P9-P33）"
+        "p02_语音易错集录与第二部分汉字（part02 原书P9-P33）",
+        "p03_多音字下与常用字难点巧记及百家姓上（part03 原书P34-P58）",
+        "p04_百家姓下与第三部分词语及近义词辨析（part04 原书P59-P83）"
       ],
-      "entries": 17
+      "entries": 31
     },
     {
       "order": 16,

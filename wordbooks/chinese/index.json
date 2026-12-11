@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T00:55:00Z",
-  "total_books": 142,
-  "total_entries": 2086,
+  "updated_at": "2026-12-11T02:01:00Z",
+  "total_books": 144,
+  "total_entries": 2100,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1422,6 +1422,26 @@
       "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p02.json",
       "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p02.csv",
       "csv_bytes": 16877
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p03",
+      "name": "中小学基础知识手册丛书·初中语文第03辑（第二部分汉字续：多音多义字M-Z·现代汉语2500常用字难点巧记·百家姓注音上，原书P34-P58）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part03_p51-75.pdf（原书 P34-P58）",
+      "drive_file_id": "1L6Ki2OAQcJXf3riW-siKhIRFgZkkQMWN",
+      "count": 4,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p03.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p03.csv",
+      "csv_bytes": 6135
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p04",
+      "name": "中小学基础知识手册丛书·初中语文第04辑（百家姓注音下 + 第三部分词语：词类构词·词义语境义·同反义词·词的色彩·成语熟语·异形词与近义词辨析，原书P59-P83）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part04_p76-100.pdf（原书 P59-P83）",
+      "drive_file_id": "15X33Tl0Avd3UNnCK5VdCbES7LQRrv1wX",
+      "count": 10,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p04.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p04.csv",
+      "csv_bytes": 13246
     }
   ]
 }
