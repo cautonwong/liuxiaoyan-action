@@ -1012,5 +1012,17 @@
     "name": "中学基础知识手册·语文（李锡澜）第9辑（写作修辞五要求·逻辑三关·标点五误用·错别字纠错八法与14组易混偏旁·练字歌诀与书写格式规范，原书P343-P374）",
     "count": 7,
     "source_tag": "cn_lixilan_zx_yuwen_p9"
+  },
+  {
+    "id": "cn_caoweinian_gz_yuwen_p5",
+    "name": "高中语文基础知识手册（曹慰年主编）第5辑（十大复句与十一类句群·高考六大病句全解·16种标点符号细则与序次占位·八大修辞格与五组易混修辞精辨，原书P68-P103）",
+    "count": 6,
+    "source_tag": "cn_caoweinian_gz_yuwen_p5"
+  },
+  {
+    "id": "cn_caoweinian_gz_yuwen_p6",
+    "name": "高中语文基础知识手册（曹慰年主编）第6辑（语言简明得体连贯与七大句式转换·文言实词六特点·通假·古今异义·一词多义·词类活用与偏义复词，原书P103-P140）",
+    "count": 7,
+    "source_tag": "cn_caoweinian_gz_yuwen_p6"
   }
 ]
