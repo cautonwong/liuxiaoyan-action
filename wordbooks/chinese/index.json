@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T13:58:00Z",
-  "total_books": 170,
-  "total_entries": 2286,
+  "updated_at": "2026-12-11T15:02:00Z",
+  "total_books": 172,
+  "total_entries": 2300,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1702,6 +1702,26 @@
       "godot_json_path": "godot/data/books/cn_caoweinian_cz_yuwen_p7.json",
       "csv_path": "wordbooks/chinese/cn_caoweinian_cz_yuwen_p7.csv",
       "csv_bytes": 10252
+    },
+    {
+      "id": "cn_zhangrenxian_cz_yuwen_p6",
+      "name": "新课标初中语文必备知识手册（张仁贤主编）第6辑（古代文化常识全七节：姓氏称谓·官职任免·地理山川·科举教育·风俗礼仪·饮食器物·音乐文娱，原书P62-P84）",
+      "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编)_part01_p1-181.pdf（原书 P62-P84）",
+      "drive_file_id": "1L5YxW3mXqOytcJFwtJHCIcxv9CbtzYau",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p6.json",
+      "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p6.csv",
+      "csv_bytes": 12887
+    },
+    {
+      "id": "cn_zhangrenxian_cz_yuwen_p7",
+      "name": "新课标初中语文必备知识手册（张仁贤主编）第7辑（新课标初中必背古诗词34首精注·必背文言文15篇核心考点·古代汉语考试指导与备考方略，原书P85-P123）",
+      "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编)_part01_p1-181.pdf（原书 P85-P123）",
+      "drive_file_id": "1L5YxW3mXqOytcJFwtJHCIcxv9CbtzYau",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p7.json",
+      "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p7.csv",
+      "csv_bytes": 16606
     }
   ]
 }
