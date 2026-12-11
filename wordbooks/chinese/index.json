@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T15:02:00Z",
-  "total_books": 172,
-  "total_entries": 2300,
+  "updated_at": "2026-12-11T15:35:00Z",
+  "total_books": 174,
+  "total_entries": 2313,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1722,6 +1722,26 @@
       "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p7.json",
       "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p7.csv",
       "csv_bytes": 16606
+    },
+    {
+      "id": "cn_zhangrenxian_cz_yuwen_p8",
+      "name": "新课标初中语文必备知识手册（张仁贤主编）第8辑（文学常识：四大文学样式与其他七样式·古今中外重要作家与作品全览，原书P124-P151）",
+      "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编)_part01_p1-181.pdf（原书 P124-P151）",
+      "drive_file_id": "1L5YxW3mXqOytcJFwtJHCIcxv9CbtzYau",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p8.json",
+      "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p8.csv",
+      "csv_bytes": 15133
+    },
+    {
+      "id": "cn_zhangrenxian_cz_yuwen_p9",
+      "name": "新课标初中语文必备知识手册（张仁贤主编）第9辑（中外名著导读·中国古代典籍与四大名著/晚清谴责小说/五四开山名著20部全解，原书P152-P162）",
+      "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编)_part01_p1-181.pdf（原书 P152-P162）",
+      "drive_file_id": "1L5YxW3mXqOytcJFwtJHCIcxv9CbtzYau",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p9.json",
+      "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p9.csv",
+      "csv_bytes": 8267
     }
   ]
 }
