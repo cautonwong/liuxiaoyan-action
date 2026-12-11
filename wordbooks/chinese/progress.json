@@ -1,8 +1,8 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-11T18:30:00Z",
-  "completed_count": 13,
+  "updated_at": "2026-12-11T19:15:00Z",
+  "completed_count": 14,
   "total_files": 16,
   "files": [
     {
@@ -173,8 +173,13 @@
       "file_id": "1ZHaGdYxmZ16h9chHffLzxNNjq4mjybLJ",
       "title": "初中语文知识手册 (作业帮) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 19.9,
-      "status": "pending",
-      "note": "无文本层扫描版PDF，延后至OCR批次处理"
+      "status": "completed",
+      "completed_batches": [
+        "p1_部编版初中84首古诗词总表及七上至八上前部36首全览与默写赏析（part01 原书P1-P19）",
+        "p2_八上后部至九下必背古诗词48首及七上文言文7篇核心考点（part02 原书P20-P46）",
+        "p3_七下至九下必背文言文30篇核心考点与37篇通假古今名句总汇（完结part03-04 原书P47-P69，全书100%完结）"
+      ],
+      "entries": 18
     },
     {
       "order": 9,

@@ -1126,5 +1126,23 @@
     "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第15辑（易混近义词辨析九大维度与A–F高频近义实词全辨，原书P130-P145）",
     "count": 6,
     "source_tag": "cn_wuzhiqiang_gz_yuwen_p15"
+  },
+  {
+    "id": "cn_zyb_cz_yuwen",
+    "name": "初中语文知识手册（作业帮·部编版古诗文集合）第1辑（七上至八上前部必背古诗词36首全览、名句默写与赏析，原书P1-P19）",
+    "count": 6,
+    "source_tag": "cn_zyb_cz_yuwen"
+  },
+  {
+    "id": "cn_zyb_cz_yuwen_p2",
+    "name": "初中语文知识手册（作业帮·部编版古诗文集合）第2辑（八上后部至九下必背古诗词48首与七上文言文7篇，原书P20-P46）",
+    "count": 6,
+    "source_tag": "cn_zyb_cz_yuwen_p2"
+  },
+  {
+    "id": "cn_zyb_cz_yuwen_p3",
+    "name": "初中语文知识手册（作业帮·部编版古诗文集合）第3辑（七下至九下必背文言文30篇核心考点与37篇总汇，原书P47-P69）",
+    "count": 6,
+    "source_tag": "cn_zyb_cz_yuwen_p3"
   }
 ]
