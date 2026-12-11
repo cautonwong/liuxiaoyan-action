@@ -1036,5 +1036,17 @@
     "name": "高中语文基础知识手册（曹慰年主编）第8辑（四大文学体裁全解：古今诗歌与六流派·散文·小说·戏剧 + 历代名言警句279则精选汇编，原书P256-P290）",
     "count": 7,
     "source_tag": "cn_caoweinian_gz_yuwen_p8"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p6",
+    "name": "初中语文基础知识手册（曹慰年主编）第6辑（16种标点符号与序次占位·16种修辞格及6组辨析·文言实词五大特点/古今异义/一词多义/词类活用，原书P71-P110）",
+    "count": 7,
+    "source_tag": "cn_caoweinian_cz_yuwen_p6"
+  },
+  {
+    "id": "cn_caoweinian_cz_yuwen_p7",
+    "name": "初中语文基础知识手册（曹慰年主编）第7辑（初中五类写作：仿/扩/缩/改/续写·常用写作知识七大板块·附《值得铭记的话》六大主题156则中外名言，原书P188-P216）",
+    "count": 7,
+    "source_tag": "cn_caoweinian_cz_yuwen_p7"
   }
 ]

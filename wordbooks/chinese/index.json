@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T13:02:00Z",
-  "total_books": 168,
-  "total_entries": 2272,
+  "updated_at": "2026-12-11T13:58:00Z",
+  "total_books": 170,
+  "total_entries": 2286,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1682,6 +1682,26 @@
       "godot_json_path": "godot/data/books/cn_caoweinian_gz_yuwen_p8.json",
       "csv_path": "wordbooks/chinese/cn_caoweinian_gz_yuwen_p8.csv",
       "csv_bytes": 13617
+    },
+    {
+      "id": "cn_caoweinian_cz_yuwen_p6",
+      "name": "初中语文基础知识手册（曹慰年主编）第6辑（16种标点符号与序次占位·16种修辞格及6组辨析·文言实词五大特点/古今异义/一词多义/词类活用，原书P71-P110）",
+      "source_pdf": "初中语文基础知识手册 (曹慰年主编)_part01.pdf（原书 P71-P110）",
+      "drive_file_id": "1kAqEPHOh-KY7QC9WWoxGNm6XU7QNwFp2",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_caoweinian_cz_yuwen_p6.json",
+      "csv_path": "wordbooks/chinese/cn_caoweinian_cz_yuwen_p6.csv",
+      "csv_bytes": 11175
+    },
+    {
+      "id": "cn_caoweinian_cz_yuwen_p7",
+      "name": "初中语文基础知识手册（曹慰年主编）第7辑（初中五类写作：仿/扩/缩/改/续写·常用写作知识七大板块·附《值得铭记的话》六大主题156则中外名言，原书P188-P216）",
+      "source_pdf": "初中语文基础知识手册 (曹慰年主编)_part02.pdf（原书 P188-P216）",
+      "drive_file_id": "1SIeVPmPrf0k9ulXFjarG3YrDa0vN2G3_",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_caoweinian_cz_yuwen_p7.json",
+      "csv_path": "wordbooks/chinese/cn_caoweinian_cz_yuwen_p7.csv",
+      "csv_bytes": 10252
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-11T13:02:00Z",
-  "completed_count": 10,
+  "updated_at": "2026-12-11T13:58:00Z",
+  "completed_count": 11,
   "total_files": 16,
   "files": [
     {
@@ -102,7 +102,7 @@
       "file_id": "1B3tX_B53AS0S_V4wEzyujii9QOkLzqu4",
       "title": "初中语文基础知识手册 (曹慰年主编, 魏新磊主编 , 王荣[等]编写, 魏新磊, 王荣, 卢秋轶, 孙连玉) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 14.4,
-      "status": "in_progress",
+      "status": "completed",
       "completed_batches": [
         "第一部分·一 语音（30组多音字深度辨析）",
         "第一部分·三 词语（惯用语/歇后语/谚语精选）",
@@ -110,9 +110,11 @@
         "p2_语音音变与字词句全解",
         "p3_文言六虚词·特殊句式·53个固定结构·文学与天文历法节日常识（part02 原书P111-P148）",
         "p4_诗歌散文小说戏剧体裁·古代文体与史书体例·现代文阅读要点（part02 原书P151-P187）",
-        "p5_42条励志名言警句·175句课内外古诗词名句分类全辑（part03 原书P217-P230）"
+        "p5_42条励志名言警句·175句课内外古诗词名句分类全辑（part03 原书P217-P230）",
+        "p6_16种标点符号与序次占位·16种修辞格及6组辨析·文言实词古今异义多义活用（part01 原书P71-P110）",
+        "p7_初中五类写作·常用写作知识七大板块与六大主题156则中外名言（part02 原书P188-P216，全书完结）"
       ],
-      "entries": 91
+      "entries": 105
     },
     {
       "order": 6,
