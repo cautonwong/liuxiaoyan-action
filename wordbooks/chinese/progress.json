@@ -1,8 +1,8 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-11T15:35:00Z",
-  "completed_count": 11,
+  "updated_at": "2026-12-11T16:48:00Z",
+  "completed_count": 12,
   "total_files": 16,
   "files": [
     {
@@ -122,7 +122,7 @@
       "file_id": "1djcUBokOMh3ziGZxT1PvD35DfDAookWf",
       "title": "新课标初中语文必备知识手册 (张仁贤主编, 张仁贤主编, 张仁贤) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 17.8,
-      "status": "in_progress",
+      "status": "completed",
       "completed_batches": [
         "第一篇 现代汉语（方言/汉字演变/笔顺/工具书/仿写/易混标点与修辞/语用四原则）",
         "第二篇 古代汉语（异读/通假古今字/实词活用/虚词/四大特殊句式/固定句式/翻译与断句技法）",
@@ -133,9 +133,12 @@
         "p6_古代文化常识全七节（姓氏称谓/官职任免/地理山川/科举教育/风俗礼仪/饮食器物/音乐文娱，part01 原书P62-P84）",
         "p7_新课标初中必背古诗词34首·必背文言文15篇核心考点与古代汉语考试指导（part01 原书P85-P123，第二篇完结）",
         "p8_文学常识：四大文学样式与其他七样式及古今中外作家作品全览（part01 原书P124-P151）",
-        "p9_中国古代典籍/四大名著/晚清谴责小说与五四开山名著20部导读（part01 原书P152-P162，part01全卷完结）"
+        "p9_中国古代典籍/四大名著/晚清谴责小说与五四开山名著20部导读（part01 原书P152-P162，part01全卷完结）",
+        "p10_写作：记叙文分类/说明文/议论文与应用文全十二类规范（part02 原书P242-P279）",
+        "p11_写作：话题/命题/半命题/给材料作文与改扩缩写续写全攻略（part02 原书P280-P309）",
+        "p12_第十章写作常用素材大全全五节（part02 原书P310-P342，全书100%完结）"
       ],
-      "entries": 98
+      "entries": 117
     },
     {
       "order": 7,

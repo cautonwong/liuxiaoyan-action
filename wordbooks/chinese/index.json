@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T15:35:00Z",
-  "total_books": 174,
-  "total_entries": 2313,
+  "updated_at": "2026-12-11T16:48:00Z",
+  "total_books": 177,
+  "total_entries": 2332,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1742,6 +1742,36 @@
       "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p9.json",
       "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p9.csv",
       "csv_bytes": 8267
+    },
+    {
+      "id": "cn_zhangrenxian_cz_yuwen_p10",
+      "name": "新课标初中语文必备知识手册（张仁贤主编）第10辑（写作：记叙文分类/说明文/议论文/应用文全十二类规范，原书P242-P279）",
+      "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编)_part02_p182-362.pdf（原书 P242-P279）",
+      "drive_file_id": "1mOeUSeMX9mOwcZBJr-hMUE9Rz06tK4Bx",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p10.json",
+      "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p10.csv",
+      "csv_bytes": 9928
+    },
+    {
+      "id": "cn_zhangrenxian_cz_yuwen_p11",
+      "name": "新课标初中语文必备知识手册（张仁贤主编）第11辑（写作：话题/命题/半命题/材料作文与改扩缩写续写全攻略，原书P280-P309）",
+      "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编)_part02_p182-362.pdf（原书 P280-P309）",
+      "drive_file_id": "1mOeUSeMX9mOwcZBJr-hMUE9Rz06tK4Bx",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p11.json",
+      "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p11.csv",
+      "csv_bytes": 6871
+    },
+    {
+      "id": "cn_zhangrenxian_cz_yuwen_p12",
+      "name": "新课标初中语文必备知识手册（张仁贤主编）第12辑（写作常用素材大全：名人逸事/名言警句/古诗文名句/典故歇后语，原书P310-P342）",
+      "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编)_part02_p182-362.pdf（原书 P310-P342）",
+      "drive_file_id": "1mOeUSeMX9mOwcZBJr-hMUE9Rz06tK4Bx",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p12.json",
+      "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p12.csv",
+      "csv_bytes": 12685
     }
   ]
 }
