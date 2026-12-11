@@ -1,8 +1,8 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-11T09:24:00Z",
-  "completed_count": 8,
+  "updated_at": "2026-12-11T10:30:00Z",
+  "completed_count": 9,
   "total_files": 16,
   "files": [
     {
@@ -59,7 +59,7 @@
       "file_id": "18y93TAby3miWOibQYJRcVcoAWR6nYov4",
       "title": "中学基础知识手册 语文 (李锡澜编写) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 12.8,
-      "status": "in_progress",
+      "status": "completed",
       "completed_batches": [
         "第一部分·第一 有关阅读的说明（P3-P15）",
         "第一部分·第二 怎样阅读语体文（P16-P68：词语/语法/修辞/结构）",
@@ -68,9 +68,11 @@
         "p4_思想内容与写作特点分析及文言古今异义与多义实词（part01 原书P69-P113）",
         "p5_文言同义词细辨与特殊词语成语通假古今字及定词义（part01 原书P114-P142）",
         "p6_文言语法特点上：实词活用使动意动与五大虚词及互用（part01 原书P155-P178）",
-        "p7_文言九大特殊句式固定格式与七大特殊修辞及思想内容理解（part01 原书P178-P208）"
+        "p7_文言九大特殊句式固定格式与七大特殊修辞及思想内容理解（part01 原书P178-P208）",
+        "p8_改写范例·九大应用文·双音词成语辨析与五大病句语法规范（part02 原书P297-P343）",
+        "p9_修辞逻辑标点错别字偏旁辨形与书写格式规范（part02 原书P343-P374，全书完结）"
       ],
-      "entries": 130
+      "entries": 145
     },
     {
       "order": 4,

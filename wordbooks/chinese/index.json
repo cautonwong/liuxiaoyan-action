@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T09:24:00Z",
-  "total_books": 162,
-  "total_entries": 2230,
+  "updated_at": "2026-12-11T10:30:00Z",
+  "total_books": 164,
+  "total_entries": 2245,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1622,6 +1622,26 @@
       "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p7.json",
       "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p7.csv",
       "csv_bytes": 8346
+    },
+    {
+      "id": "cn_lixilan_zx_yuwen_p8",
+      "name": "中学基础知识手册·语文（李锡澜）第8辑（改写范例评点·九大应用文写作规范·30组易混双音词/19组成语辨析与忌生造词·五大病句与“的/地/得”及关联词，原书P297-P343）",
+      "source_pdf": "中学基础知识手册 语文 (李锡澜编写)_part02_p229-405.pdf（原书 P297-P343）",
+      "drive_file_id": "1yFDEDU0h1EjEBbYdwvBH55E_bPXnN9E-",
+      "count": 8,
+      "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p8.json",
+      "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p8.csv",
+      "csv_bytes": 12229
+    },
+    {
+      "id": "cn_lixilan_zx_yuwen_p9",
+      "name": "中学基础知识手册·语文（李锡澜）第9辑（写作修辞五要求·逻辑三关·标点五误用·错别字纠错八法与14组易混偏旁·练字歌诀与书写格式规范，原书P343-P374）",
+      "source_pdf": "中学基础知识手册 语文 (李锡澜编写)_part02_p229-405.pdf（原书 P343-P374）",
+      "drive_file_id": "1yFDEDU0h1EjEBbYdwvBH55E_bPXnN9E-",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p9.json",
+      "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p9.csv",
+      "csv_bytes": 8050
     }
   ]
 }
