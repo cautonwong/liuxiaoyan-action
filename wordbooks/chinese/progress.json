@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-11T05:23:00Z",
+  "updated_at": "2026-12-11T06:13:00Z",
   "completed_count": 7,
   "total_files": 16,
   "files": [
@@ -306,9 +306,11 @@
         "p07_标点符号下与文学体裁及古代作家作品（part07 原书P134-P158）",
         "p08_现当代与外国作家作品及名句名段默写集录（part08 原书P159-P183）",
         "p09_理解性默写续与对联集录及文言读音上（part09 原书P184-P208）",
-        "p10_文言实词异义多义通假活用与虚词代副词（part10 原书P209-P233）"
+        "p10_文言实词异义多义通假活用与虚词代副词（part10 原书P209-P233）",
+        "p11_文言虚词全表32词与省略句七类（part11 原书P234-P258）",
+        "p12_文言倒装判断被动固定句式断句翻译与记叙文阅读（part12 原书P259-P283）"
       ],
-      "entries": 78
+      "entries": 92
     },
     {
       "order": 16,

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T05:23:00Z",
-  "total_books": 150,
-  "total_entries": 2147,
+  "updated_at": "2026-12-11T06:13:00Z",
+  "total_books": 152,
+  "total_entries": 2161,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1502,6 +1502,26 @@
       "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p10.json",
       "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p10.csv",
       "csv_bytes": 13324
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p11",
+      "name": "中小学基础知识手册丛书·初中语文第11辑（文言虚词体系：时间/频率/情态/语气/谦敬副词·介词·连词·助词·叹词·兼词 + 32个常用文言虚词全表 + 第三部分文言句式：省略句七大类型，原书P234-P258）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part11_p251-275.pdf（原书 P234-P258）",
+      "drive_file_id": "1tUfT2KVYAtAigBRpSy78K3MJgK0In3_u",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p11.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p11.csv",
+      "csv_bytes": 10219
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p12",
+      "name": "中小学基础知识手册丛书·初中语文第12辑（文言倒装句·判断句·被动句·17种固定句式 + 第四部分文言断句六法与翻译九法 + 现代文阅读三步功夫/十步法/四遍八步法/比较阅读 + 记叙文阅读全解，原书P259-P283）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part12_p276-300.pdf（原书 P259-P283）",
+      "drive_file_id": "1EiCBg_1AKudUQWZ2CExxFmb3Q7Gp2VKX",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p12.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p12.csv",
+      "csv_bytes": 9723
     }
   ]
 }
