@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T02:47:00Z",
-  "total_books": 146,
-  "total_entries": 2116,
+  "updated_at": "2026-12-11T03:39:00Z",
+  "total_books": 148,
+  "total_entries": 2131,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1462,6 +1462,26 @@
       "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p06.json",
       "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p06.csv",
       "csv_bytes": 10452
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p07",
+      "name": "中小学基础知识手册丛书·初中语文第07辑（第六部分标点符号下：三大句末点号·九大标号与书写位置 + 文学体裁及作家作品：四大文学体裁·十二类常见体裁·古代必握38位与应了解40位作家·古代名著15部，原书P134-P158）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part07_p151-175.pdf（原书 P134-P158）",
+      "drive_file_id": "1gIlg4KHFal-67Q8ziBErpen3nOTXfPqE",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p07.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p07.csv",
+      "csv_bytes": 10446
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p08",
+      "name": "中小学基础知识手册丛书·初中语文第08辑（古代总集名著续 + 中国现当代必握38位与应了解42位作家 + 外国必握9位与应了解41位作家 + 第三部分名句名段名联集录与中考理解性默写，原书P159-P183）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part08_p176-200.pdf（原书 P159-P183）",
+      "drive_file_id": "1SUzuFlJis31DFywLFUo7tzxYHUQpsJko",
+      "count": 8,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p08.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p08.csv",
+      "csv_bytes": 11759
     }
   ]
 }
