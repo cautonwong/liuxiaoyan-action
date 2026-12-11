@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T17:42:00Z",
-  "total_books": 180,
-  "total_entries": 2350,
+  "updated_at": "2026-12-11T18:30:00Z",
+  "total_books": 183,
+  "total_entries": 2368,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1802,6 +1802,36 @@
       "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p12.json",
       "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p12.csv",
       "csv_bytes": 8892
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p13",
+      "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第13辑（易混字辨析·双音词与成语易错字·标点全解与难点·高考真题词，原书P62-P97）",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强，郭良东主编)_part01_p1-158.pdf（原书 P62-P97）",
+      "drive_file_id": "1xUdiY4sgzeEVuJ4mTab6tA6qzWYLdYbM",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p13.json",
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p13.csv",
+      "csv_bytes": 14093
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p14",
+      "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第14辑（常见熟语大全：198高频成语·199经典惯用语·古今中外227格言，原书P97-P129）",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强，郭良东主编)_part01_p1-158.pdf（原书 P97-P129）",
+      "drive_file_id": "1xUdiY4sgzeEVuJ4mTab6tA6qzWYLdYbM",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p14.json",
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p14.csv",
+      "csv_bytes": 17075
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p15",
+      "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第15辑（易混近义词辨析九大维度与A–F高频近义实词全辨，原书P130-P145）",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强，郭良东主编)_part01_p1-158.pdf（原书 P130-P145）",
+      "drive_file_id": "1xUdiY4sgzeEVuJ4mTab6tA6qzWYLdYbM",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p15.json",
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p15.csv",
+      "csv_bytes": 12638
     }
   ]
 }

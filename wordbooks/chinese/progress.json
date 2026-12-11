@@ -1,8 +1,8 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-11T17:42:00Z",
-  "completed_count": 12,
+  "updated_at": "2026-12-11T18:30:00Z",
+  "completed_count": 13,
   "total_files": 16,
   "files": [
     {
@@ -146,7 +146,7 @@
       "file_id": "1WJ4jFksWmSvnL0IgykZv-HAOAY6qfjWR",
       "title": "记忆知识手册 高中语文 (Pdg2Pic, 吴志强，郭良东主编) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 18.5,
-      "status": "in_progress",
+      "status": "completed",
       "completed_batches": [
         "第一部分·一 语音（易错姓氏、历史人名与全国古音地名辑录）",
         "第一部分·二 汉字（《第一批异形词整理表》规范词形与23组易混字精辨）",
@@ -160,9 +160,12 @@
         "p9_现代文科技文与社科文阅读考点·四步解题法与信息筛选策略（part03 原书P374-P383）",
         "p10_压缩语段辨析·选用仿用变换句式·简明连贯得体礼貌用语·修辞精辨（part02 原书P226-P258）",
         "p11_文学常识：中国古代与现当代作家·外国重要作家·名胜与作者对联36副（part02 原书P259-P284）",
-        "p12_古代文化常识四块·背诵40篇与200名句·现代文社科与文学阅读收官（完结part02 P284-P303与part03 P384-P389）"
+        "p12_古代文化常识四块·背诵40篇与200名句·现代文社科与文学阅读收官（完结part02 P284-P303与part03 P384-P389）",
+        "p13_易混字辨析·双音词与成语易错字·标点符号全解与难点·2001-2005高考真题词（part01 原书P62-P97）",
+        "p14_常见熟语汇集：198高频成语·199经典惯用语与俗语·古今中外227格言精华（part01 原书P97-P129）",
+        "p15_易混近义词辨析九大维度与A至F高频近义实词精辨（完结part01 原书P130-P145，全书100%完结）"
       ],
-      "entries": 118
+      "entries": 136
     },
     {
       "order": 8,
