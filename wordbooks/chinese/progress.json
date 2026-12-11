@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-11T06:13:00Z",
+  "updated_at": "2026-12-11T08:26:00Z",
   "completed_count": 7,
   "total_files": 16,
   "files": [
@@ -308,9 +308,11 @@
         "p09_理解性默写续与对联集录及文言读音上（part09 原书P184-P208）",
         "p10_文言实词异义多义通假活用与虚词代副词（part10 原书P209-P233）",
         "p11_文言虚词全表32词与省略句七类（part11 原书P234-P258）",
-        "p12_文言倒装判断被动固定句式断句翻译与记叙文阅读（part12 原书P259-P283）"
+        "p12_文言倒装判断被动固定句式断句翻译与记叙文阅读（part12 原书P259-P283）",
+        "p13_记叙文阅读续完与说明文阅读全解（part13 原书P284-P308）",
+        "p14_议论文阅读全解与小说散文剧本阅读核心（part14 原书P309-P330）"
       ],
-      "entries": 92
+      "entries": 106
     },
     {
       "order": 16,
