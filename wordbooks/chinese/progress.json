@@ -1,8 +1,8 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-11T11:15:00Z",
-  "completed_count": 9,
+  "updated_at": "2026-12-11T13:02:00Z",
+  "completed_count": 10,
   "total_files": 16,
   "files": [
     {
@@ -80,7 +80,7 @@
       "file_id": "1RT8ZBlKJiuTWJi0c7nRRM9mxL3UnsvZL",
       "title": "高中语文基础知识手册 (Pdg2Pic, 曹慰年主编) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 14.4,
-      "status": "in_progress",
+      "status": "completed",
       "completed_batches": [
         "第一部分·一 语音（拼音/音变/易错字音/多音字/审音表）",
         "第一部分·二 汉字（六书/高考易错字形/数字用法）",
@@ -90,9 +90,11 @@
         "p3_18个文言虚词·四大特殊句式·45个固定结构·断句与翻译全法（part02 原书P141-P178）",
         "p4_古今中外文学常识·文学史第一·并称合称·古代文化常识全编（part02 原书P181-P220）",
         "p5_复句句群·六大病句·16种标点与八大修辞及五组易混辨析（part01 原书P68-P103）",
-        "p6_语言简明得体连贯·七大句式转换与文言实词通假异义多义活用偏义（part01 原书P103-P140，part01完结）"
+        "p6_语言简明得体连贯·七大句式转换与文言实词通假异义多义活用偏义（part01 原书P103-P140，part01完结）",
+        "p7_文化常识下（宗法礼仪/科举/乐律刑律）与三大文体及九大应用文（part02 原书P220-P255）",
+        "p8_四大文学体裁全解与历代名言警句279则精选汇编（part02 原书P256-P290，全书完结）"
       ],
-      "entries": 137
+      "entries": 151
     },
     {
       "order": 5,

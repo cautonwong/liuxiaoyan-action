@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T11:15:00Z",
-  "total_books": 166,
-  "total_entries": 2258,
+  "updated_at": "2026-12-11T13:02:00Z",
+  "total_books": 168,
+  "total_entries": 2272,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1662,6 +1662,26 @@
       "godot_json_path": "godot/data/books/cn_caoweinian_gz_yuwen_p6.json",
       "csv_path": "wordbooks/chinese/cn_caoweinian_gz_yuwen_p6.csv",
       "csv_bytes": 9716
+    },
+    {
+      "id": "cn_caoweinian_gz_yuwen_p7",
+      "name": "高中语文基础知识手册（曹慰年主编）第7辑（古代文化常识下：古都别称·宗法礼仪·科举四级·乐律书画刑律 + 记叙/说明/议论三大文体与九大应用文格式，原书P220-P255）",
+      "source_pdf": "高中语文基础知识手册 (Pdg2Pic, 曹慰年主编)_part02_p151-300.pdf（原书 P220-P255）",
+      "drive_file_id": "1po3eeW_j90dKA9s3SFnj5IjbuDknUlcE",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_caoweinian_gz_yuwen_p7.json",
+      "csv_path": "wordbooks/chinese/cn_caoweinian_gz_yuwen_p7.csv",
+      "csv_bytes": 10193
+    },
+    {
+      "id": "cn_caoweinian_gz_yuwen_p8",
+      "name": "高中语文基础知识手册（曹慰年主编）第8辑（四大文学体裁全解：古今诗歌与六流派·散文·小说·戏剧 + 历代名言警句279则精选汇编，原书P256-P290）",
+      "source_pdf": "高中语文基础知识手册 (Pdg2Pic, 曹慰年主编)_part02_p151-300.pdf（原书 P256-P290）",
+      "drive_file_id": "1po3eeW_j90dKA9s3SFnj5IjbuDknUlcE",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_caoweinian_gz_yuwen_p8.json",
+      "csv_path": "wordbooks/chinese/cn_caoweinian_gz_yuwen_p8.csv",
+      "csv_bytes": 13617
     }
   ]
 }
