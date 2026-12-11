@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T02:01:00Z",
-  "total_books": 144,
-  "total_entries": 2100,
+  "updated_at": "2026-12-11T02:47:00Z",
+  "total_books": 146,
+  "total_entries": 2116,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1442,6 +1442,26 @@
       "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p04.json",
       "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p04.csv",
       "csv_bytes": 13246
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p05",
+      "name": "中小学基础知识手册丛书·初中语文第05辑（近义词辨析续完 + 第四部分句子上：词类划分与辨析·短语类型·句子成分与主干·单句特殊句式与复句入门，原书P84-P108）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part05_p101-125.pdf（原书 P84-P108）",
+      "drive_file_id": "1yB5eA13kHouiA-8-nezyWq42h1euNLxD",
+      "count": 8,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p05.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p05.csv",
+      "csv_bytes": 11143
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p06",
+      "name": "中小学基础知识手册丛书·初中语文第06辑（第四部分句子下：复句八类与多重复句·病句修改 + 第五部分修辞：十三大修辞格·句式变换·简明连贯得体 + 第六部分标点上：句逗顿分四点号，原书P109-P133）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part06_p126-150.pdf（原书 P109-P133）",
+      "drive_file_id": "1rTrC44XBxHhpnSk38cLV5sBW_2IeMe0M",
+      "count": 8,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p06.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p06.csv",
+      "csv_bytes": 10452
     }
   ]
 }
