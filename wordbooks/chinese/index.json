@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T08:28:00Z",
-  "total_books": 158,
-  "total_entries": 2200,
+  "updated_at": "2026-12-11T08:52:00Z",
+  "total_books": 160,
+  "total_entries": 2216,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1582,6 +1582,26 @@
       "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p18.json",
       "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p18.csv",
       "csv_bytes": 3287
+    },
+    {
+      "id": "cn_lixilan_zx_yuwen_p4",
+      "name": "中学基础知识手册·语文（李锡澜）第4辑（语体文中心思想与写作特点分析 + 文言古今异义·高频多义实词·单双音词与古今同形巧合，原书P69-P113）",
+      "source_pdf": "中学基础知识手册 语文 (李锡澜编写)_part01_p1-228.pdf（原书 P69-P113）",
+      "drive_file_id": "1FOa4EWu87bM0trwCaxFCffucDVQ7PXaR",
+      "count": 8,
+      "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p4.json",
+      "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p4.csv",
+      "csv_bytes": 8799
+    },
+    {
+      "id": "cn_lixilan_zx_yuwen_p5",
+      "name": "中学基础知识手册·语文（李锡澜）第5辑（文言同义词细辨23组·七类特殊词语·文言成语·通假字与古今字·语境定词义四法，原书P114-P142）",
+      "source_pdf": "中学基础知识手册 语文 (李锡澜编写)_part01_p1-228.pdf（原书 P114-P142）",
+      "drive_file_id": "1FOa4EWu87bM0trwCaxFCffucDVQ7PXaR",
+      "count": 8,
+      "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p5.json",
+      "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p5.csv",
+      "csv_bytes": 9754
     }
   ]
 }
