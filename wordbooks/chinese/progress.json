@@ -1,8 +1,8 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-11T08:26:00Z",
-  "completed_count": 7,
+  "updated_at": "2026-12-11T08:28:00Z",
+  "completed_count": 8,
   "total_files": 16,
   "files": [
     {
@@ -295,7 +295,7 @@
       "file_id": "1LMllD7Dwa05MSBmVcPlYleZeyUQRkfaR",
       "title": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 121.2,
-      "status": "in_progress",
+      "status": "completed",
       "completed_batches": [
         "p01_汉语知识第一部分语音上（part01 原书P1-P8）",
         "p02_语音易错集录与第二部分汉字（part02 原书P9-P33）",
@@ -310,9 +310,13 @@
         "p11_文言虚词全表32词与省略句七类（part11 原书P234-P258）",
         "p12_文言倒装判断被动固定句式断句翻译与记叙文阅读（part12 原书P259-P283）",
         "p13_记叙文阅读续完与说明文阅读全解（part13 原书P284-P308）",
-        "p14_议论文阅读全解与小说散文剧本阅读核心（part14 原书P309-P330）"
+        "p14_议论文阅读全解与小说散文剧本阅读核心（part14 原书P309-P330）",
+        "p15_剧本诗歌童话寓言阅读与写前指导及记叙文写作上（part15 原书P331-P355）",
+        "p16_记叙文写作下与说明文写作全解及议论文基础能力（part16 原书P356-P377）",
+        "p17_议论文写作全解与改扩缩续看图作文及应用文上（part17 原书P378-P402）",
+        "p18_应用文写作下与全书收官（part18 原书P403-P406）"
       ],
-      "entries": 106
+      "entries": 131
     },
     {
       "order": 16,

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T08:26:00Z",
-  "total_books": 154,
-  "total_entries": 2175,
+  "updated_at": "2026-12-11T08:28:00Z",
+  "total_books": 158,
+  "total_entries": 2200,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1542,6 +1542,46 @@
       "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p14.json",
       "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p14.csv",
       "csv_bytes": 7644
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p15",
+      "name": "中小学基础知识手册丛书·初中语文第15辑（剧本阅读续完·诗歌与童话/寓言/神话阅读 + 写作第一部分写前指导全解·记叙文写作上，原书P331-P355）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part15_p348-372.pdf（原书 P331-P355）",
+      "drive_file_id": "1dNfe1SrYDW0EJ1AoDyebp1ialiGfrKKH",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p15.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p15.csv",
+      "csv_bytes": 6990
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p16",
+      "name": "中小学基础知识手册丛书·初中语文第16辑（记叙文写作下：六大描写·议论抒情四忌·结构破平淡·状物摹景报告文学·开头结尾 + 说明文写作指导全解 + 议论文三种基础能力，原书P356-P377）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part16_p373-394.pdf（原书 P356-P377）",
+      "drive_file_id": "1iARm5fwUu8p0TpJYa3lsplOaLymxEcma",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p16.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p16.csv",
+      "csv_bytes": 6103
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p17",
+      "name": "中小学基础知识手册丛书·初中语文第17辑（议论文写作指导全解 + 改写/扩写/缩写/续写 + 看图作文全解 + 应用文写作上：初中必握6类与应了解前8类，原书P378-P402）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part17_p395-419.pdf（原书 P378-P402）",
+      "drive_file_id": "1_7D2BXFtlKSDYwOU_u6v7m43cyCafPvQ",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p17.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p17.csv",
+      "csv_bytes": 6802
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p18",
+      "name": "中小学基础知识手册丛书·初中语文第18辑（应用文写作下·全书收官：海报·唁电唁函·总结·请示批复·请柬·讲演稿·日记·条据·新闻通讯·广播稿，原书P403-P406）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part18_p420-424.pdf（原书 P403-P406）",
+      "drive_file_id": "1vwYf_8TtlK2AbHchOkdGJcrTcIK86URk",
+      "count": 4,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p18.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p18.csv",
+      "csv_bytes": 3287
     }
   ]
 }
