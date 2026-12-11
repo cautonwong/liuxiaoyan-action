@@ -1162,5 +1162,23 @@
     "name": "高中语文基础知识手册（林玉山）第3辑（第一编现代汉语·第三章词语上：词类词义、短语成语、新词语与实虚词辨析，原书P28-P39）",
     "count": 6,
     "source_tag": "cn_linyushan_gz_yuwen_p3"
+  },
+  {
+    "id": "cn_linyushan_gz_yuwen_p4",
+    "name": "高中语文基础知识手册（林玉山）第4辑（第一编现代汉语·第三章词语中：成语十二大误用与近义实词70组精辨，原书P40-P52）",
+    "count": 6,
+    "source_tag": "cn_linyushan_gz_yuwen_p4"
+  },
+  {
+    "id": "cn_linyushan_gz_yuwen_p5",
+    "name": "高中语文基础知识手册（林玉山）第5辑（第一编现代汉语·第三章词语下：近义虚词29组、易混成语25组、俗语90条与真题，原书P52-P61）",
+    "count": 6,
+    "source_tag": "cn_linyushan_gz_yuwen_p5"
+  },
+  {
+    "id": "cn_linyushan_gz_yuwen_p6",
+    "name": "高中语文基础知识手册（林玉山）第6辑（第一编现代汉语·第四章句子上：句型特殊句式、句子成分、九类复句与语序不当，原书P62-P74）",
+    "count": 6,
+    "source_tag": "cn_linyushan_gz_yuwen_p6"
   }
 ]

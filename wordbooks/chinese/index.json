@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T20:15:00Z",
-  "total_books": 189,
-  "total_entries": 2404,
+  "updated_at": "2026-12-11T21:10:00Z",
+  "total_books": 192,
+  "total_entries": 2422,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1892,6 +1892,36 @@
       "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p3.json",
       "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p3.csv",
       "csv_bytes": 8133
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p4",
+      "name": "高中语文基础知识手册（林玉山）第4辑（第一编现代汉语·第三章词语中：成语十二大误用与近义实词70组精辨，原书P40-P52）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part01_p1-90.pdf（原书 P40-P52）",
+      "drive_file_id": "1ZB-QFEi2-UE0Eq0I0Vqg-75UwdW6RcRt",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p4.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p4.csv",
+      "csv_bytes": 10771
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p5",
+      "name": "高中语文基础知识手册（林玉山）第5辑（第一编现代汉语·第三章词语下：近义虚词29组、易混成语25组、俗语90条与真题，原书P52-P61）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part01_p1-90.pdf（原书 P52-P61）",
+      "drive_file_id": "1ZB-QFEi2-UE0Eq0I0Vqg-75UwdW6RcRt",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p5.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p5.csv",
+      "csv_bytes": 8761
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p6",
+      "name": "高中语文基础知识手册（林玉山）第6辑（第一编现代汉语·第四章句子上：句型特殊句式、句子成分、九类复句与语序不当，原书P62-P74）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part01_p1-90.pdf（原书 P62-P74）",
+      "drive_file_id": "1ZB-QFEi2-UE0Eq0I0Vqg-75UwdW6RcRt",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p6.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p6.csv",
+      "csv_bytes": 7253
     }
   ]
 }
