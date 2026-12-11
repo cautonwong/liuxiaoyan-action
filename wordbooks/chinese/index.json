@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T08:52:00Z",
-  "total_books": 160,
-  "total_entries": 2216,
+  "updated_at": "2026-12-11T09:24:00Z",
+  "total_books": 162,
+  "total_entries": 2230,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1602,6 +1602,26 @@
       "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p5.json",
       "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p5.csv",
       "csv_bytes": 9754
+    },
+    {
+      "id": "cn_lixilan_zx_yuwen_p6",
+      "name": "中学基础知识手册·语文（李锡澜）第6辑（文言语法特点上：古今共性·实词一般活用与使动意动·副介连助五大虚词全解与11例虚词互用，原书P155-P178）",
+      "source_pdf": "中学基础知识手册 语文 (李锡澜编写)_part01_p1-228.pdf（原书 P155-P178）",
+      "drive_file_id": "1FOa4EWu87bM0trwCaxFCffucDVQ7PXaR",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p6.json",
+      "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p6.csv",
+      "csv_bytes": 7730
+    },
+    {
+      "id": "cn_lixilan_zx_yuwen_p7",
+      "name": "中学基础知识手册·语文（李锡澜）第7辑（文言语法特点下：9大特殊句式与固定格式 + 文言七大特殊修辞方式 + 正确理解文言文思想内容，原书P178-P208）",
+      "source_pdf": "中学基础知识手册 语文 (李锡澜编写)_part01_p1-228.pdf（原书 P178-P208）",
+      "drive_file_id": "1FOa4EWu87bM0trwCaxFCffucDVQ7PXaR",
+      "count": 7,
+      "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p7.json",
+      "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p7.csv",
+      "csv_bytes": 8346
     }
   ]
 }

@@ -988,5 +988,17 @@
     "name": "中学基础知识手册·语文（李锡澜）第5辑（文言同义词细辨23组·七类特殊词语·文言成语·通假字与古今字·语境定词义四法，原书P114-P142）",
     "count": 8,
     "source_tag": "cn_lixilan_zx_yuwen_p5"
+  },
+  {
+    "id": "cn_lixilan_zx_yuwen_p6",
+    "name": "中学基础知识手册·语文（李锡澜）第6辑（文言语法特点上：古今共性·实词一般活用与使动意动·副介连助五大虚词全解与11例虚词互用，原书P155-P178）",
+    "count": 7,
+    "source_tag": "cn_lixilan_zx_yuwen_p6"
+  },
+  {
+    "id": "cn_lixilan_zx_yuwen_p7",
+    "name": "中学基础知识手册·语文（李锡澜）第7辑（文言语法特点下：9大特殊句式与固定格式 + 文言七大特殊修辞方式 + 正确理解文言文思想内容，原书P178-P208）",
+    "count": 7,
+    "source_tag": "cn_lixilan_zx_yuwen_p7"
   }
 ]
