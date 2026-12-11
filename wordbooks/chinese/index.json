@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T23:36:00Z",
-  "total_books": 140,
-  "total_entries": 2069,
+  "updated_at": "2026-12-11T00:55:00Z",
+  "total_books": 142,
+  "total_entries": 2086,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1402,6 +1402,26 @@
       "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p20.json",
       "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p20.csv",
       "csv_bytes": 3431
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p01",
+      "name": "中小学基础知识手册丛书·初中语文第01辑（全书五大板块架构 + 汉语知识·第一部分语音：汉语拼音方案·声调隔音·拼写规则·四大音变·正音七大误读，原书P1-P8）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part01_p1-25.pdf（原书 P1-P8）",
+      "drive_file_id": "1OEUtdOU6rvR31i-M2KAusMtIIToZ5VxG",
+      "count": 5,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p01.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p01.csv",
+      "csv_bytes": 4521
+    },
+    {
+      "id": "cn_congshu_cz_yuwen_p02",
+      "name": "中小学基础知识手册丛书·初中语文第02辑（语音纠错与易错字音成语集录 + 第二部分汉字：七体六书·笔画笔顺·偏旁部首·检字法·同音形近错别字与多音字A-M，原书P9-P33）",
+      "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part02_p26-50.pdf（原书 P9-P33）",
+      "drive_file_id": "1MEIX8-RpdnUdBynJMoujRtg1kRZ9itlD",
+      "count": 12,
+      "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p02.json",
+      "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p02.csv",
+      "csv_bytes": 16877
     }
   ]
 }

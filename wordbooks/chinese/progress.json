@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-10T23:36:00Z",
+  "updated_at": "2026-12-11T00:55:00Z",
   "completed_count": 7,
   "total_files": 16,
   "files": [
@@ -295,7 +295,12 @@
       "file_id": "1LMllD7Dwa05MSBmVcPlYleZeyUQRkfaR",
       "title": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 121.2,
-      "status": "pending"
+      "status": "in_progress",
+      "completed_batches": [
+        "p01_汉语知识第一部分语音上（part01 原书P1-P8）",
+        "p02_语音易错集录与第二部分汉字（part02 原书P9-P33）"
+      ],
+      "entries": 17
     },
     {
       "order": 16,
