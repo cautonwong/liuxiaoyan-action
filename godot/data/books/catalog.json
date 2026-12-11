@@ -1090,5 +1090,23 @@
     "name": "新课标初中语文必备知识手册（张仁贤主编）第12辑（写作常用素材大全：名人逸事/名言警句/古诗文名句/典故歇后语，原书P310-P342）",
     "count": 6,
     "source_tag": "cn_zhangrenxian_cz_yuwen_p12"
+  },
+  {
+    "id": "cn_wuzhiqiang_gz_yuwen_p10",
+    "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第10辑（压缩语段辨析·选用仿用变换句式·简明连贯得体与礼貌用语·修辞精辨，原书P226-P258）",
+    "count": 6,
+    "source_tag": "cn_wuzhiqiang_gz_yuwen_p10"
+  },
+  {
+    "id": "cn_wuzhiqiang_gz_yuwen_p11",
+    "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第11辑（文学常识：中国古今作家·外国作家·名胜与作者对联36副，原书P259-P284）",
+    "count": 6,
+    "source_tag": "cn_wuzhiqiang_gz_yuwen_p11"
+  },
+  {
+    "id": "cn_wuzhiqiang_gz_yuwen_p12",
+    "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第12辑（古代文化常识全四块·背诵40篇与200名句·现代文社科/文学阅读收官，原书P284-P303及P384-P389）",
+    "count": 6,
+    "source_tag": "cn_wuzhiqiang_gz_yuwen_p12"
   }
 ]

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T16:48:00Z",
-  "total_books": 177,
-  "total_entries": 2332,
+  "updated_at": "2026-12-11T17:42:00Z",
+  "total_books": 180,
+  "total_entries": 2350,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1772,6 +1772,36 @@
       "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p12.json",
       "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p12.csv",
       "csv_bytes": 12685
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p10",
+      "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第10辑（压缩语段辨析·选用仿用变换句式·简明连贯得体与礼貌用语·修辞精辨，原书P226-P258）",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强，郭良东主编)_part02_p159-316.pdf（原书 P226-P258）",
+      "drive_file_id": "1SbExJtiGIcEqDBgZ4wZcok_KyHZ3eyHY",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p10.json",
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p10.csv",
+      "csv_bytes": 6919
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p11",
+      "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第11辑（文学常识：中国古今作家·外国作家·名胜与作者对联36副，原书P259-P284）",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强，郭良东主编)_part02_p159-316.pdf（原书 P259-P284）",
+      "drive_file_id": "1SbExJtiGIcEqDBgZ4wZcok_KyHZ3eyHY",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p11.json",
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p11.csv",
+      "csv_bytes": 12340
+    },
+    {
+      "id": "cn_wuzhiqiang_gz_yuwen_p12",
+      "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第12辑（古代文化常识全四块·背诵40篇与200名句·现代文社科/文学阅读收官，原书P284-P303及P384-P389）",
+      "source_pdf": "记忆知识手册 高中语文 (吴志强，郭良东主编)_part02_p159-316.pdf（原书 P284-P303）及 _part03_p317-407.pdf（原书 P384-P389）",
+      "drive_file_id": "1SbExJtiGIcEqDBgZ4wZcok_KyHZ3eyHY",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p12.json",
+      "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p12.csv",
+      "csv_bytes": 8892
     }
   ]
 }
