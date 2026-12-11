@@ -1180,5 +1180,23 @@
     "name": "高中语文基础知识手册（林玉山）第6辑（第一编现代汉语·第四章句子上：句型特殊句式、句子成分、九类复句与语序不当，原书P62-P74）",
     "count": 6,
     "source_tag": "cn_linyushan_gz_yuwen_p6"
+  },
+  {
+    "id": "cn_linyushan_gz_yuwen_p7",
+    "name": "高中语文基础知识手册（林玉山）第7辑（第一编现代汉语·第四章句子下：六大病句全析与不合逻辑七类，原书P75-P84）",
+    "count": 6,
+    "source_tag": "cn_linyushan_gz_yuwen_p7"
+  },
+  {
+    "id": "cn_linyushan_gz_yuwen_p8",
+    "name": "高中语文基础知识手册（林玉山）第8辑（第一编现代汉语·第五章标点符号：17种标点规范与高频误用全解，原书P85-P101）",
+    "count": 6,
+    "source_tag": "cn_linyushan_gz_yuwen_p8"
+  },
+  {
+    "id": "cn_linyushan_gz_yuwen_p9",
+    "name": "高中语文基础知识手册（林玉山）第9辑（第一编现代汉语·第六章修辞上：21种修辞、4组辨析、扩缩句与选用句式，原书P102-P119）",
+    "count": 6,
+    "source_tag": "cn_linyushan_gz_yuwen_p9"
   }
 ]

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T21:10:00Z",
-  "total_books": 192,
-  "total_entries": 2422,
+  "updated_at": "2026-12-11T22:26:00Z",
+  "total_books": 195,
+  "total_entries": 2440,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -1922,6 +1922,36 @@
       "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p6.json",
       "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p6.csv",
       "csv_bytes": 7253
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p7",
+      "name": "高中语文基础知识手册（林玉山）第7辑（第一编现代汉语·第四章句子下：六大病句全析与不合逻辑七类，原书P75-P84）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part02_p91-180.pdf（原书 P75-P84）",
+      "drive_file_id": "1tkuYUxEeXU8ynJbdvnZQHK5YufDuC5cr",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p7.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p7.csv",
+      "csv_bytes": 6134
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p8",
+      "name": "高中语文基础知识手册（林玉山）第8辑（第一编现代汉语·第五章标点符号：17种标点规范与高频误用全解，原书P85-P101）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part02_p91-180.pdf（原书 P85-P101）",
+      "drive_file_id": "1tkuYUxEeXU8ynJbdvnZQHK5YufDuC5cr",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p8.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p8.csv",
+      "csv_bytes": 7213
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p9",
+      "name": "高中语文基础知识手册（林玉山）第9辑（第一编现代汉语·第六章修辞上：21种修辞、4组辨析、扩缩句与选用句式，原书P102-P119）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part02_p91-180.pdf（原书 P102-P119）",
+      "drive_file_id": "1tkuYUxEeXU8ynJbdvnZQHK5YufDuC5cr",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p9.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p9.csv",
+      "csv_bytes": 7361
     }
   ]
 }
