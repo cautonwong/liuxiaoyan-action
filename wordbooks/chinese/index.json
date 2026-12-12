@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T02:25:00Z",
-  "total_books": 204,
-  "total_entries": 2494,
+  "updated_at": "2026-12-12T04:00:00Z",
+  "total_books": 207,
+  "total_entries": 2512,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -2042,6 +2042,36 @@
       "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p18.json",
       "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p18.csv",
       "csv_bytes": 11807
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p19",
+      "name": "高中语文基础知识手册（林玉山）第19辑（第三编文学文化·第一章文学常识中之一：清代作家、古代合称与文学史第一、现当代与外国重要作家作品，原书P255-P267）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part04_p271-360.pdf（原书 P255-P267）",
+      "drive_file_id": "1jyN5lhuJe-HtCg9loZgzh5v8fWyFqxcA",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p19.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p19.csv",
+      "csv_bytes": 12271
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p20",
+      "name": "高中语文基础知识手册（林玉山）第20辑（第三编文学文化·第一章文学常识中之二：新课标推荐文化经典、中外小说、诗歌散文、戏剧与理论著作导读，原书P267-P286）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part04_p271-360.pdf（原书 P267-P286）",
+      "drive_file_id": "1jyN5lhuJe-HtCg9loZgzh5v8fWyFqxcA",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p20.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p20.csv",
+      "csv_bytes": 9881
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p21",
+      "name": "高中语文基础知识手册（林玉山）第21辑（第三编文学文化·第一章文学常识中之三：古代诗歌词曲赋骈散戏小说体裁演变与必背古文16篇名句，原书P286-P299）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part04_p271-360.pdf（原书 P286-P299）",
+      "drive_file_id": "1jyN5lhuJe-HtCg9loZgzh5v8fWyFqxcA",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p21.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p21.csv",
+      "csv_bytes": 11171
     }
   ]
 }
