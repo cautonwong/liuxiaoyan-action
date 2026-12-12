@@ -1354,5 +1354,29 @@
     "name": "学而思高中数学知识手册第05辑（第8章立体几何、第9章空间向量与第10章直线方程开篇，原书P45-P57）",
     "count": 6,
     "source_tag": "cn_xes_gk_math_p05"
+  },
+  {
+    "id": "cn_xes_gk_math_p06",
+    "name": "学而思高中数学知识手册第06辑（第10章直线与圆位置关系及距离、第11章圆锥曲线全表，原书P58-P63）",
+    "count": 6,
+    "source_tag": "cn_xes_gk_math_p06"
+  },
+  {
+    "id": "cn_xes_gk_math_p07",
+    "name": "学而思高中数学知识手册第07辑（第12章复数、第13章数列与第14章导数及其应用，原书P64-P71）",
+    "count": 6,
+    "source_tag": "cn_xes_gk_math_p07"
+  },
+  {
+    "id": "cn_xes_gk_math_p08",
+    "name": "学而思高中数学知识手册第08辑（第15章统计、第16章概率与第17章计数原理，原书P72-P78）",
+    "count": 6,
+    "source_tag": "cn_xes_gk_math_p08"
+  },
+  {
+    "id": "cn_xes_gk_math_p09",
+    "name": "学而思高中数学知识手册第09辑（第18章随机变量及其分布与第19章成对数据统计分析，原书P79-P85·全书完结）",
+    "count": 6,
+    "source_tag": "cn_xes_gk_math_p09"
   }
 ]
