@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T04:22:00Z",
-  "total_books": 210,
-  "total_entries": 2530,
+  "updated_at": "2026-12-12T06:00:00Z",
+  "total_books": 213,
+  "total_entries": 2548,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -2102,6 +2102,36 @@
       "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p24.json",
       "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p24.csv",
       "csv_bytes": 9300
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p25",
+      "name": "高中语文基础知识手册（林玉山）第25辑（第四编阅读理解·古代诗歌完结、文言文阅读全章与论述类文本阅读全节，原书P345-P363）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part05_p361-450.pdf（原书 P345-P363）",
+      "drive_file_id": "1XHgbQfH-SaJKlIDgejF7cXBhk-u24SbG",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p25.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p25.csv",
+      "csv_bytes": 6983
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p26",
+      "name": "高中语文基础知识手册（林玉山）第26辑（第四编阅读理解·文学类文本阅读全节：小说与散文的基础知识、阅读方法与高考解题方略，原书P363-P379）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part05_p361-450.pdf（原书 P363-P379）",
+      "drive_file_id": "1XHgbQfH-SaJKlIDgejF7cXBhk-u24SbG",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p26.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p26.csv",
+      "csv_bytes": 7664
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p27",
+      "name": "高中语文基础知识手册（林玉山）第27辑（第四编阅读理解·实用类文本阅读全节：传记、新闻、访谈、科普与调查报告五大文体知识、阅读与解题方略，原书P379-P389）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part05_p361-450.pdf（原书 P379-P389）",
+      "drive_file_id": "1XHgbQfH-SaJKlIDgejF7cXBhk-u24SbG",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p27.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p27.csv",
+      "csv_bytes": 7128
     }
   ]
 }
