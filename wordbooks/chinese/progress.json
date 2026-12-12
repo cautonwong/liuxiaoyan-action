@@ -1,7 +1,7 @@
 {
   "drive_folder_id": "1z4SCcxsdujUjAeT1_1aewhU3IYy_37To",
   "drive_backup_folder_id": "1A_w-CNWLqsJpxQdqSc-a-VqzCE_3Ibtv",
-  "updated_at": "2026-12-12T06:45:00Z",
+  "updated_at": "2026-12-12T07:25:00Z",
   "completed_count": 15,
   "total_files": 16,
   "files": [
@@ -272,7 +272,13 @@
       "file_id": "1aJ4fMRFC4c3juoPSAqikTqko8HsNbeCC",
       "title": "学而思-希望学-高中数学知识手册 (学而思) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
       "size_mb": 20.7,
-      "status": "pending"
+      "status": "in_progress",
+      "completed_batches": [
+        "p01_第一部分八大知识图谱总纲与第1章集合与常用逻辑用语（part01 原书P2-P20）",
+        "p02_第2章等式与不等式、第3章函数概念与性质及第4章幂函数（part01 原书P21-P27）"
+      ],
+      "entries": 12,
+      "note": "已完成 part01（PDF P1-P30，原书 P2-P27：第一部分八大知识图谱总纲、第1章集合与逻辑、第2章等式与不等式、第3章函数概念性质、第4章幂函数，共2辑12条）；待继续 part02（P31-P60）与 part03（P61-P88）。"
     },
     {
       "order": 13,
