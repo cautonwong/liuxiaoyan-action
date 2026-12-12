@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T01:38:00Z",
-  "total_books": 201,
-  "total_entries": 2476,
+  "updated_at": "2026-12-12T02:25:00Z",
+  "total_books": 204,
+  "total_entries": 2494,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -2012,6 +2012,36 @@
       "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p15.json",
       "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p15.csv",
       "csv_bytes": 9850
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p16",
+      "name": "高中语文基础知识手册（林玉山）第16辑（第二编文言文·第一章词语完结：18个文言虚词3–18、推断四法与高考虚词技巧，原书P210-P228）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part03_p181-270.pdf（原书 P210-P228）",
+      "drive_file_id": "1D7eKWyISVeaWntSkgNYiOjj1FUmdToNB",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p16.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p16.csv",
+      "csv_bytes": 10760
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p17",
+      "name": "高中语文基础知识手册（林玉山）第17辑（第二编文言文·第二章文言句子全章：特殊句式、固定句式、断句八法与翻译方略，原书P229-P242）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part03_p181-270.pdf（原书 P229-P242）",
+      "drive_file_id": "1D7eKWyISVeaWntSkgNYiOjj1FUmdToNB",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p17.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p17.csv",
+      "csv_bytes": 8686
+    },
+    {
+      "id": "cn_linyushan_gz_yuwen_p18",
+      "name": "高中语文基础知识手册（林玉山）第18辑（第三编文学文化·第一章文学常识：中国古代重要作家作品先秦至明代全辑，原书P243-P254）",
+      "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part03_p181-270.pdf（原书 P243-P254）",
+      "drive_file_id": "1D7eKWyISVeaWntSkgNYiOjj1FUmdToNB",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p18.json",
+      "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p18.csv",
+      "csv_bytes": 11807
     }
   ]
 }
