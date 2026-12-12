@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T09:49:00Z",
+  "updated_at": "2026-12-12T14:42:00Z",
   "total_books": 225,
-  "total_entries": 2620,
+  "total_entries": 2666,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -11,7 +11,7 @@
       "count": 113,
       "csv_path": "wordbooks/chinese/cn_xes_gk_yuwen.csv",
       "godot_json_path": "godot/data/books/cn_xes_gk_yuwen.json",
-      "csv_bytes": 21213
+      "csv_bytes": 21099
     },
     {
       "id": "cn_bianxiezu_yuwen_p1",
@@ -21,7 +21,7 @@
       "count": 64,
       "csv_path": "wordbooks/chinese/cn_bianxiezu_yuwen_p1.csv",
       "godot_json_path": "godot/data/books/cn_bianxiezu_yuwen_p1.json",
-      "csv_bytes": 17461
+      "csv_bytes": 17414
     },
     {
       "id": "cn_lixilan_zx_yuwen_p1",
@@ -31,7 +31,7 @@
       "count": 64,
       "csv_path": "wordbooks/chinese/cn_lixilan_zx_yuwen_p1.csv",
       "godot_json_path": "godot/data/books/cn_lixilan_zx_yuwen_p1.json",
-      "csv_bytes": 14016
+      "csv_bytes": 13951
     },
     {
       "id": "cn_caoweinian_gz_yuwen_p1",
@@ -41,7 +41,7 @@
       "count": 82,
       "csv_path": "wordbooks/chinese/cn_caoweinian_gz_yuwen_p1.csv",
       "godot_json_path": "godot/data/books/cn_caoweinian_gz_yuwen_p1.json",
-      "csv_bytes": 19351
+      "csv_bytes": 19268
     },
     {
       "id": "cn_caoweinian_cz_yuwen_p1",
@@ -51,7 +51,7 @@
       "count": 47,
       "csv_path": "wordbooks/chinese/cn_caoweinian_cz_yuwen_p1.csv",
       "godot_json_path": "godot/data/books/cn_caoweinian_cz_yuwen_p1.json",
-      "csv_bytes": 13273
+      "csv_bytes": 13243
     },
     {
       "id": "cn_zhangrenxian_cz_yuwen_p1",
@@ -61,7 +61,7 @@
       "count": 29,
       "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p1.csv",
       "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p1.json",
-      "csv_bytes": 8668
+      "csv_bytes": 8638
     },
     {
       "id": "cn_wuzhiqiang_gz_yuwen_p1",
@@ -71,7 +71,7 @@
       "count": 27,
       "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p1.csv",
       "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p1.json",
-      "csv_bytes": 8037
+      "csv_bytes": 8009
     },
     {
       "id": "cn_xuejinxing_gz_yuwen_p1",
@@ -328,10 +328,10 @@
       "name": "高中语文记忆手册·高考字音多音字与易误读成语",
       "source_pdf": "记忆知识手册 高中语文 (吴志强/郭良东主编) 第一部分·一及二（P1-P64）",
       "drive_file_id": "1WJ4jFksWmSvnL0IgykZv-HAOAY6qfjWR",
-      "count": 18,
+      "count": 19,
       "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p2.csv",
       "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p2.json",
-      "csv_bytes": 16811
+      "csv_bytes": 16845
     },
     {
       "id": "cn_caoweinian_cz_yuwen_p2",
@@ -1208,10 +1208,10 @@
       "name": "新课标初中语文基础知识手册·第1辑（第一章 语音全解与易错字多音字，原书P1-P29）",
       "source_pdf": "初中语文基础知识手册 新课标 (丁越编著)_part01_p1-25.pdf & part02_p26-50.pdf（原书 P1-P29）",
       "drive_file_id": "1-8irCgQbwg2XxexDmY84Djra2GChewg1",
-      "count": 11,
+      "count": 12,
       "godot_json_path": "godot/data/books/cn_dingyue_cz_yuwen_p01.json",
       "csv_path": "wordbooks/chinese/cn_dingyue_cz_yuwen_p01.csv",
-      "csv_bytes": 12092
+      "csv_bytes": 12194
     },
     {
       "id": "cn_dingyue_cz_yuwen_p02",
@@ -1418,30 +1418,30 @@
       "name": "中小学基础知识手册丛书·初中语文第02辑（语音纠错与易错字音成语集录 + 第二部分汉字：七体六书·笔画笔顺·偏旁部首·检字法·同音形近错别字与多音字A-M，原书P9-P33）",
       "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part02_p26-50.pdf（原书 P9-P33）",
       "drive_file_id": "1MEIX8-RpdnUdBynJMoujRtg1kRZ9itlD",
-      "count": 12,
+      "count": 16,
       "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p02.json",
       "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p02.csv",
-      "csv_bytes": 16877
+      "csv_bytes": 17151
     },
     {
       "id": "cn_congshu_cz_yuwen_p03",
       "name": "中小学基础知识手册丛书·初中语文第03辑（第二部分汉字续：多音多义字M-Z·现代汉语2500常用字难点巧记·百家姓注音上，原书P34-P58）",
       "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part03_p51-75.pdf（原书 P34-P58）",
       "drive_file_id": "1L6Ki2OAQcJXf3riW-siKhIRFgZkkQMWN",
-      "count": 4,
+      "count": 6,
       "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p03.json",
       "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p03.csv",
-      "csv_bytes": 6135
+      "csv_bytes": 6275
     },
     {
       "id": "cn_congshu_cz_yuwen_p04",
       "name": "中小学基础知识手册丛书·初中语文第04辑（百家姓注音下 + 第三部分词语：词类构词·词义语境义·同反义词·词的色彩·成语熟语·异形词与近义词辨析，原书P59-P83）",
       "source_pdf": "初中语文基础知识手册 (《中小学基础知识手册丛书》编写组编, Yue guo qi zhu bian etc.)_part04_p76-100.pdf（原书 P59-P83）",
       "drive_file_id": "15X33Tl0Avd3UNnCK5VdCbES7LQRrv1wX",
-      "count": 10,
+      "count": 11,
       "godot_json_path": "godot/data/books/cn_congshu_cz_yuwen_p04.json",
       "csv_path": "wordbooks/chinese/cn_congshu_cz_yuwen_p04.csv",
-      "csv_bytes": 13246
+      "csv_bytes": 13324
     },
     {
       "id": "cn_congshu_cz_yuwen_p05",
@@ -1678,10 +1678,10 @@
       "name": "高中语文基础知识手册（曹慰年主编）第8辑（四大文学体裁全解：古今诗歌与六流派·散文·小说·戏剧 + 历代名言警句279则精选汇编，原书P256-P290）",
       "source_pdf": "高中语文基础知识手册 (Pdg2Pic, 曹慰年主编)_part02_p151-300.pdf（原书 P256-P290）",
       "drive_file_id": "1po3eeW_j90dKA9s3SFnj5IjbuDknUlcE",
-      "count": 7,
+      "count": 9,
       "godot_json_path": "godot/data/books/cn_caoweinian_gz_yuwen_p8.json",
       "csv_path": "wordbooks/chinese/cn_caoweinian_gz_yuwen_p8.csv",
-      "csv_bytes": 13617
+      "csv_bytes": 13839
     },
     {
       "id": "cn_caoweinian_cz_yuwen_p6",
@@ -1718,20 +1718,20 @@
       "name": "新课标初中语文必备知识手册（张仁贤主编）第7辑（新课标初中必背古诗词34首精注·必背文言文15篇核心考点·古代汉语考试指导与备考方略，原书P85-P123）",
       "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编)_part01_p1-181.pdf（原书 P85-P123）",
       "drive_file_id": "1L5YxW3mXqOytcJFwtJHCIcxv9CbtzYau",
-      "count": 7,
+      "count": 10,
       "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p7.json",
       "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p7.csv",
-      "csv_bytes": 16606
+      "csv_bytes": 17354
     },
     {
       "id": "cn_zhangrenxian_cz_yuwen_p8",
       "name": "新课标初中语文必备知识手册（张仁贤主编）第8辑（文学常识：四大文学样式与其他七样式·古今中外重要作家与作品全览，原书P124-P151）",
       "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编)_part01_p1-181.pdf（原书 P124-P151）",
       "drive_file_id": "1L5YxW3mXqOytcJFwtJHCIcxv9CbtzYau",
-      "count": 7,
+      "count": 10,
       "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p8.json",
       "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p8.csv",
-      "csv_bytes": 15133
+      "csv_bytes": 15530
     },
     {
       "id": "cn_zhangrenxian_cz_yuwen_p9",
@@ -1768,10 +1768,10 @@
       "name": "新课标初中语文必备知识手册（张仁贤主编）第12辑（写作常用素材大全：名人逸事/名言警句/古诗文名句/典故歇后语，原书P310-P342）",
       "source_pdf": "新课标初中语文必备知识手册 (张仁贤主编)_part02_p182-362.pdf（原书 P310-P342）",
       "drive_file_id": "1mOeUSeMX9mOwcZBJr-hMUE9Rz06tK4Bx",
-      "count": 6,
+      "count": 7,
       "godot_json_path": "godot/data/books/cn_zhangrenxian_cz_yuwen_p12.json",
       "csv_path": "wordbooks/chinese/cn_zhangrenxian_cz_yuwen_p12.csv",
-      "csv_bytes": 12685
+      "csv_bytes": 12783
     },
     {
       "id": "cn_wuzhiqiang_gz_yuwen_p10",
@@ -1788,10 +1788,10 @@
       "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第11辑（文学常识：中国古今作家·外国作家·名胜与作者对联36副，原书P259-P284）",
       "source_pdf": "记忆知识手册 高中语文 (吴志强，郭良东主编)_part02_p159-316.pdf（原书 P259-P284）",
       "drive_file_id": "1SbExJtiGIcEqDBgZ4wZcok_KyHZ3eyHY",
-      "count": 6,
+      "count": 9,
       "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p11.json",
       "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p11.csv",
-      "csv_bytes": 12340
+      "csv_bytes": 12602
     },
     {
       "id": "cn_wuzhiqiang_gz_yuwen_p12",
@@ -1808,30 +1808,30 @@
       "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第13辑（易混字辨析·双音词与成语易错字·标点全解与难点·高考真题词，原书P62-P97）",
       "source_pdf": "记忆知识手册 高中语文 (吴志强，郭良东主编)_part01_p1-158.pdf（原书 P62-P97）",
       "drive_file_id": "1xUdiY4sgzeEVuJ4mTab6tA6qzWYLdYbM",
-      "count": 6,
+      "count": 10,
       "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p13.json",
       "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p13.csv",
-      "csv_bytes": 14093
+      "csv_bytes": 14756
     },
     {
       "id": "cn_wuzhiqiang_gz_yuwen_p14",
       "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第14辑（常见熟语大全：198高频成语·199经典惯用语·古今中外227格言，原书P97-P129）",
       "source_pdf": "记忆知识手册 高中语文 (吴志强，郭良东主编)_part01_p1-158.pdf（原书 P97-P129）",
       "drive_file_id": "1xUdiY4sgzeEVuJ4mTab6tA6qzWYLdYbM",
-      "count": 6,
+      "count": 14,
       "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p14.json",
       "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p14.csv",
-      "csv_bytes": 17075
+      "csv_bytes": 18238
     },
     {
       "id": "cn_wuzhiqiang_gz_yuwen_p15",
       "name": "记忆知识手册 高中语文（吴志强、郭良东主编）第15辑（易混近义词辨析九大维度与A–F高频近义实词全辨，原书P130-P145）",
       "source_pdf": "记忆知识手册 高中语文 (吴志强，郭良东主编)_part01_p1-158.pdf（原书 P130-P145）",
       "drive_file_id": "1xUdiY4sgzeEVuJ4mTab6tA6qzWYLdYbM",
-      "count": 6,
+      "count": 8,
       "godot_json_path": "godot/data/books/cn_wuzhiqiang_gz_yuwen_p15.json",
       "csv_path": "wordbooks/chinese/cn_wuzhiqiang_gz_yuwen_p15.csv",
-      "csv_bytes": 12638
+      "csv_bytes": 13034
     },
     {
       "id": "cn_zyb_cz_yuwen",
@@ -1868,20 +1868,20 @@
       "name": "高中语文基础知识手册（林玉山）第1辑（第一编现代汉语·第一章语音：汉语拼音规则与各类易误读字集录，原书P1-P12）",
       "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part01_p1-90.pdf（原书 P1-P12）",
       "drive_file_id": "1ZB-QFEi2-UE0Eq0I0Vqg-75UwdW6RcRt",
-      "count": 6,
+      "count": 7,
       "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen.json",
       "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen.csv",
-      "csv_bytes": 9306
+      "csv_bytes": 9380
     },
     {
       "id": "cn_linyushan_gz_yuwen_p2",
       "name": "高中语文基础知识手册（林玉山）第2辑（第一编现代汉语·第二章汉字：演变六书、易错字词成语、异形词与易混字，原书P13-P27）",
       "source_pdf": "高中语文基础知识手册 (LIN YU SHAN)_part01_p1-90.pdf（原书 P13-P27）",
       "drive_file_id": "1ZB-QFEi2-UE0Eq0I0Vqg-75UwdW6RcRt",
-      "count": 6,
+      "count": 16,
       "godot_json_path": "godot/data/books/cn_linyushan_gz_yuwen_p2.json",
       "csv_path": "wordbooks/chinese/cn_linyushan_gz_yuwen_p2.csv",
-      "csv_bytes": 16805
+      "csv_bytes": 17851
     },
     {
       "id": "cn_linyushan_gz_yuwen_p3",
