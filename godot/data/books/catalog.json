@@ -1336,5 +1336,23 @@
     "name": "学而思高中数学知识手册第02辑（第2章等式与不等式、第3章函数概念性质及第4章幂函数，原书P21-P27）",
     "count": 6,
     "source_tag": "cn_xes_gk_math_p02"
+  },
+  {
+    "id": "cn_xes_gk_math_p03",
+    "name": "学而思高中数学知识手册第03辑（第4章指数对数函数与第5章三角函数基础及图象性质，原书P28-P35）",
+    "count": 6,
+    "source_tag": "cn_xes_gk_math_p03"
+  },
+  {
+    "id": "cn_xes_gk_math_p04",
+    "name": "学而思高中数学知识手册第04辑（第5章三角恒等变换与图象变换、第6章解三角形及第7章平面向量，原书P36-P44）",
+    "count": 6,
+    "source_tag": "cn_xes_gk_math_p04"
+  },
+  {
+    "id": "cn_xes_gk_math_p05",
+    "name": "学而思高中数学知识手册第05辑（第8章立体几何、第9章空间向量与第10章直线方程开篇，原书P45-P57）",
+    "count": 6,
+    "source_tag": "cn_xes_gk_math_p05"
   }
 ]

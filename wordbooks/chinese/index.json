@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T07:25:00Z",
-  "total_books": 218,
-  "total_entries": 2578,
+  "updated_at": "2026-12-12T08:31:00Z",
+  "total_books": 221,
+  "total_entries": 2596,
   "books": [
     {
       "id": "cn_xes_gk_yuwen",
@@ -2182,6 +2182,36 @@
       "godot_json_path": "godot/data/books/cn_xes_gk_math_p02.json",
       "csv_path": "wordbooks/chinese/cn_xes_gk_math_p02.csv",
       "csv_bytes": 5842
+    },
+    {
+      "id": "cn_xes_gk_math_p03",
+      "name": "学而思高中数学知识手册第03辑（第4章指数对数函数与第5章三角函数基础及图象性质，原书P28-P35）",
+      "source_pdf": "学而思-希望学-高中数学知识手册 (学而思) (z-library.sk, 1lib.sk, z-lib.sk)_part02_p31-60.pdf（原书 P28-P35）",
+      "drive_file_id": "18T3LOT9qK0nhhD1QLJ7g71GLMhevwQ47",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_xes_gk_math_p03.json",
+      "csv_path": "wordbooks/chinese/cn_xes_gk_math_p03.csv",
+      "csv_bytes": 5968
+    },
+    {
+      "id": "cn_xes_gk_math_p04",
+      "name": "学而思高中数学知识手册第04辑（第5章三角恒等变换与图象变换、第6章解三角形及第7章平面向量，原书P36-P44）",
+      "source_pdf": "学而思-希望学-高中数学知识手册 (学而思) (z-library.sk, 1lib.sk, z-lib.sk)_part02_p31-60.pdf（原书 P36-P44）",
+      "drive_file_id": "18T3LOT9qK0nhhD1QLJ7g71GLMhevwQ47",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_xes_gk_math_p04.json",
+      "csv_path": "wordbooks/chinese/cn_xes_gk_math_p04.csv",
+      "csv_bytes": 5713
+    },
+    {
+      "id": "cn_xes_gk_math_p05",
+      "name": "学而思高中数学知识手册第05辑（第8章立体几何、第9章空间向量与第10章直线方程开篇，原书P45-P57）",
+      "source_pdf": "学而思-希望学-高中数学知识手册 (学而思) (z-library.sk, 1lib.sk, z-lib.sk)_part02_p31-60.pdf（原书 P45-P57）",
+      "drive_file_id": "18T3LOT9qK0nhhD1QLJ7g71GLMhevwQ47",
+      "count": 6,
+      "godot_json_path": "godot/data/books/cn_xes_gk_math_p05.json",
+      "csv_path": "wordbooks/chinese/cn_xes_gk_math_p05.csv",
+      "csv_bytes": 6169
     }
   ]
 }
