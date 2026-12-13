@@ -2,6 +2,7 @@ extends RefCounted
 const T=preload("res://scripts/design_tokens.gd")
 const Q=preload("res://scripts/choice_ui.gd")
 const CUSTOM=preload("res://scripts/custom_book_ui.gd")
+const BOOK_LIB=preload("res://scripts/book_library.gd")
 var enabled=false
 var canvas=Vector2(360,780)
 var portrait=true
@@ -131,56 +132,13 @@ func build(h) -> void:
 func plan_area() -> Rect2:
 	return Rect2(floor(canvas.x*0.36),58,canvas.x-floor(canvas.x*0.36)-24,320)
 
-static func book_subject(id:String) -> String:
-	if id in ["zk","gk","cet4","cet6","ky"]:return "english"
-	if id.find("yuwen")>=0:return "yuwen"
-	if id.find("math")>=0:return "math"
-	return "other"
-
-static func subject_books(h,subject:String) -> Array:
-	return h.data.books.filter(func(book):return book_subject(str(book.id))==subject)
-
-static func page_books(h,subject:String,page:int) -> Array:
-	var books=subject_books(h,subject)
-	var start=maxi(0,page*BOOK_PAGE_SIZE)
-	return books.slice(start,mini(start+BOOK_PAGE_SIZE,books.size()))
-
-static func page_count(h,subject:String) -> int:
-	return maxi(1,int(ceil(float(subject_books(h,subject).size())/BOOK_PAGE_SIZE)))
-
-static func book_page_of(h,id:String) -> int:
-	var books=subject_books(h,book_subject(id))
-	for i in books.size():
-		if books[i].id==id:return int(i/BOOK_PAGE_SIZE)
-	return 0
-
-static func book_by_id(h,id:String) -> Dictionary:
-	for book in h.data.books:
-		if book.id==id:return book
-	return {}
-
-static func book_part(id:String) -> String:
-	var at=id.rfind("_p")
-	if at>=0:
-		var suffix=id.substr(at+2)
-		if suffix.is_valid_int():return "P"+str(int(suffix))
-	return ""
-
-static func short_book_label(book:Dictionary) -> String:
-	var id=str(book.id);var name=str(book.name);var part=book_part(id)
-	var short=name
-	var cut=short.find("第")
-	if cut>0:short=short.substr(0,cut)
-	var paren=short.find("（")
-	if paren>0:
-		var close=short.find("）",paren)
-		if close>paren:short=short.substr(paren+1,close-paren-1)
-	else:
-		var dot=short.find("·")
-		if dot>0:short=short.substr(0,dot)
-	var max_base=3 if not part.is_empty() else 6
-	if short.length()>max_base:short=short.substr(0,max_base)
-	return short+("·"+part if not part.is_empty() else "")
+static func book_subject(book_or_id) -> String:return BOOK_LIB.book_subject(book_or_id)
+static func subject_books(h,subject:String) -> Array:return BOOK_LIB.subject_books(h,subject)
+static func page_books(h,subject:String,page:int) -> Array:return BOOK_LIB.page_books(h,subject,page)
+static func page_count(h,subject:String) -> int:return BOOK_LIB.page_count(h,subject)
+static func book_page_of(h,id:String) -> int:return BOOK_LIB.book_page_of(h,id)
+static func book_by_id(h,id:String) -> Dictionary:return BOOK_LIB.book_by_id(h,id)
+static func short_book_label(book:Dictionary) -> String:return BOOK_LIB.short_book_label(book,true)
 
 func book_rect(index:int) -> Rect2:
 	var r=plan_area();var width=(r.size.x-6*(BOOK_PAGE_SIZE-1))/BOOK_PAGE_SIZE
@@ -209,17 +167,20 @@ func build_plan(h) -> void:
 		draft_difficulty=h.data.study.settings.get("difficulty","all")
 		var previous=h.data.study.settings.get("mobileAnswerMode",h.data.study.settings.get("answerMode","choose_meaning"))
 		draft_mode=previous if previous in PHONE_MODES else "choose_meaning"
-		draft_subject=book_subject(draft_book);draft_page=book_page_of(h,draft_book)
+		var current_book=book_by_id(h,draft_book)
+		draft_subject=book_subject(current_book if not current_book.is_empty() else draft_book);draft_page=book_page_of(h,draft_book)
 	var r=plan_area();var x=r.position.x;var area=r.size.x
 	var active=not h.state().is_empty() and h.state().get("outcome")==null
+	if draft_book=="custom" and draft_subject!="other":
+		draft_subject="other";draft_page=0
 	draft_page=clampi(draft_page,0,page_count(h,draft_subject)-1)
 	for i in BOOK_SUBJECTS.size():
 		var key=BOOK_SUBJECTS[i][0]
-		button(h,BOOK_SUBJECTS[i][1],Rect2(x+i*58,52,56,30),func():set_subject(h,key),draft_subject==key,start_pending,"MobileSubject_"+key).add_theme_font_size_override("font_size",13)
-	var nav_x=x+BOOK_SUBJECTS.size()*58+6
+		button(h,BOOK_SUBJECTS[i][1],Rect2(x+i*54,52,52,30),func():set_subject(h,key),draft_subject==key,start_pending,"MobileSubject_"+key).add_theme_font_size_override("font_size",13)
+	var nav_x=x+BOOK_SUBJECTS.size()*54+6
 	var pages=page_count(h,draft_subject)
 	button(h,"‹",Rect2(nav_x,52,24,30),func():turn_draft_page(h,-1),false,start_pending or draft_page<=0,"MobileBookPrev").add_theme_font_size_override("font_size",16)
-	button(h,"›",Rect2(nav_x+58,52,24,30),func():turn_draft_page(h,1),false,start_pending or draft_page>=pages-1,"MobileBookNext").add_theme_font_size_override("font_size",16)
+	button(h,"›",Rect2(nav_x+62,52,24,30),func():turn_draft_page(h,1),false,start_pending or draft_page>=pages-1,"MobileBookNext").add_theme_font_size_override("font_size",16)
 	button(h,"自定义词书",Rect2(r.end.x-110,52,110,30),func():h.custom_book_ui.open(h),false,active or start_pending,"EditCustomBook").add_theme_font_size_override("font_size",14)
 	var available=0
 	var selected=book_by_id(h,draft_book)
@@ -459,9 +420,12 @@ func draw_plan(h) -> void:
 	h.bar(Rect2(28,372,x-58,3),h.data.study.today.count,draft_goal,MINT)
 	h.panel(Rect2(x-12,58,area+24,328),T.SURFACE,T.EDGE)
 	var books=page_books(h,draft_subject,draft_page)
+	if books.is_empty():
+		h.panel(Rect2(x,86,area,62),Color(T.INK,0.55),T.EDGE)
+		h.text_at("暂无%s词书，可点右上角「自定义词书」导入" % BOOK_LIB.SUBJECT_LABELS.get(draft_subject,"其他"),x+12,122,13,T.MUTED,area-24)
 	for i in books.size():
 		var book=books[i];var card=book_rect(i);var chosen=book.id==draft_book
-		var subject=book_subject(str(book.id))
+		var subject=book_subject(book)
 		var map=str(BOOK_MAPS.get(book.id,""))
 		if map.is_empty():map=str({"yuwen":"city","math":"spaceport","other":"valley"}.get(subject,"dam"))
 		var texture=h.textures["scene_"+map]
@@ -471,8 +435,8 @@ func draw_plan(h) -> void:
 		var label=BOOK_LABELS.get(book.id,book.name) if subject=="english" else short_book_label(book)
 		h.text_at(label,card.position.x+6,card.position.y+(38 if subject=="english" else 34),18 if subject=="english" else 12,T.TEXT,card.size.x-10)
 		h.text_at("%d 词" % CUSTOM.count(book,draft_difficulty),card.position.x+6,card.position.y+(55 if subject=="english" else 53),13 if subject=="english" else 11,MINT if chosen else T.MUTED,card.size.x-10)
-	var nav_x=x+BOOK_SUBJECTS.size()*58+6
-	h.text_at("%d/%d" % [draft_page+1,page_count(h,draft_subject)],nav_x+26,72,11,T.MUTED,32)
+	var nav_x=x+BOOK_SUBJECTS.size()*54+6
+	h.text_at("%d/%d" % [draft_page+1,page_count(h,draft_subject)],nav_x+26,72,11,T.MUTED,36)
 	h.text_at("训练方式",x,200,13,T.MUTED)
 	h.text_at("每轮词数",x,270,15,T.TEXT)
 	h.text_at("每日目标",x+(area-24)/2+24,270,15,T.TEXT)

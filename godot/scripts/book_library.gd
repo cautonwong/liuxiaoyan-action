@@ -8,15 +8,59 @@ const NOTES={"zk":"初中阶段常用词汇","gk":"高中阶段常用词汇","ce
 const PAGE_SIZE=5
 const SUBJECTS=[["english","英语"],["yuwen","语文"],["math","数学"],["other","其他"]]
 const SUBJECT_LABELS={"english":"英语","yuwen":"语文","math":"数学","other":"其他"}
+const UNNUMBERED_P1=["cn_boer_cz_yuwen","cn_zyb_cz_yuwen","cn_linyushan_gz_yuwen"]
+const HANDBOOK_LABELS={
+	"cn_xes_gk_yuwen":"学而思高语",
+	"cn_bianxiezu_yuwen":"编写组语文",
+	"cn_lixilan_zx_yuwen":"李锡澜中语",
+	"cn_caoweinian_gz_yuwen":"曹慰年高语",
+	"cn_caoweinian_cz_yuwen":"曹慰年初语",
+	"cn_zhangrenxian_cz_yuwen":"张仁贤初语",
+	"cn_wuzhiqiang_gz_yuwen":"吴志强高语",
+	"cn_xuejinxing_gz_yuwen":"薛金星高语",
+	"cn_zyb_cz_math":"作业帮初数",
+	"cn_boer_cz_yuwen":"博尔初语",
+	"cn_denghuachang_shiyong":"实用语文",
+	"cn_dingyue_cz_yuwen":"丁越初语",
+	"cn_congshu_cz_yuwen":"丛书初语",
+	"cn_zyb_cz_yuwen":"作业帮初语",
+	"cn_linyushan_gz_yuwen":"林玉山高语",
+	"cn_xes_gk_math":"学而思高数",
+}
+const MOBILE_LABELS={
+	"cn_xes_gk_yuwen":"学而思语",
+	"cn_bianxiezu_yuwen":"编写组",
+	"cn_lixilan_zx_yuwen":"李锡澜",
+	"cn_caoweinian_gz_yuwen":"曹高语",
+	"cn_caoweinian_cz_yuwen":"曹初语",
+	"cn_zhangrenxian_cz_yuwen":"张仁贤",
+	"cn_wuzhiqiang_gz_yuwen":"吴志强",
+	"cn_xuejinxing_gz_yuwen":"薛金星",
+	"cn_zyb_cz_math":"作业帮数",
+	"cn_boer_cz_yuwen":"博尔语",
+	"cn_denghuachang_shiyong":"实用语",
+	"cn_dingyue_cz_yuwen":"丁越语",
+	"cn_congshu_cz_yuwen":"丛书语",
+	"cn_zyb_cz_yuwen":"作业帮",
+	"cn_linyushan_gz_yuwen":"林玉山",
+	"cn_xes_gk_math":"学而思",
+}
 
-static func book_subject(id:String) -> String:
+static func book_subject(book_or_id) -> String:
+	var id=str(book_or_id.id) if book_or_id is Dictionary else str(book_or_id)
+	var name=str(book_or_id.get("name","")) if book_or_id is Dictionary else ""
 	if id in ["zk","gk","cet4","cet6","ky"]:return "english"
-	if id.find("yuwen")>=0:return "yuwen"
-	if id.find("math")>=0:return "math"
+	if id.find("math")>=0 or name.find("数学")>=0:return "math"
+	if id.find("yuwen")>=0 or id.find("shiyong")>=0 or name.find("语文")>=0:return "yuwen"
 	return "other"
 
+static func book_by_id(h,id:String) -> Dictionary:
+	for book in h.data.books:
+		if book.id==id:return book
+	return {}
+
 static func subject_books(h,subject:String) -> Array:
-	return h.data.books.filter(func(book):return book_subject(str(book.id))==subject)
+	return h.data.books.filter(func(book):return book_subject(book)==subject)
 
 static func page_books(h,subject:String,page:int) -> Array:
 	var books=subject_books(h,subject)
@@ -27,37 +71,55 @@ static func page_count(h,subject:String) -> int:
 	return maxi(1,int(ceil(float(subject_books(h,subject).size())/PAGE_SIZE)))
 
 static func book_page_of(h,id:String) -> int:
-	var books=subject_books(h,book_subject(id))
+	var target=book_by_id(h,id)
+	var subject=book_subject(target if not target.is_empty() else id)
+	var books=subject_books(h,subject)
 	for i in books.size():
 		if books[i].id==id:return int(i/PAGE_SIZE)
 	return 0
+
+static func book_base_id(id:String) -> String:
+	var at=id.rfind("_p")
+	if at>=0 and id.substr(at+2).is_valid_int():
+		return id.substr(0,at)
+	return id
 
 static func book_part(id:String) -> String:
 	var at=id.rfind("_p")
 	if at>=0:
 		var suffix=id.substr(at+2)
 		if suffix.is_valid_int():return "P"+str(int(suffix))
+	if id in UNNUMBERED_P1:return "P1"
 	return ""
 
-static func short_book_label(book:Dictionary) -> String:
+static func short_book_label(book:Dictionary,compact:bool=false) -> String:
 	var id=str(book.id);var name=str(book.name);var part=book_part(id)
+	var base_id=book_base_id(id)
+	var table=MOBILE_LABELS if compact else HANDBOOK_LABELS
+	if table.has(base_id):
+		var short_mapped=str(table[base_id])
+		return short_mapped+("·"+part if not part.is_empty() else "")
 	var short=name
 	var cut=short.find("第")
 	if cut>0:short=short.substr(0,cut)
 	var paren=short.find("（")
 	if paren>0:
 		var close=short.find("）",paren)
-		if close>paren:short=short.substr(paren+1,close-paren-1)
+		var inner=short.substr(paren+1,close-paren-1) if close>paren else ""
+		if inner.is_empty() or inner=="全册":short=short.substr(0,paren)
+		else:short=inner
 	else:
 		var dot=short.find("·")
 		if dot>0:short=short.substr(0,dot)
-	var max_base=5 if not part.is_empty() else 8
+	var max_base=(3 if not part.is_empty() else 6) if compact else (5 if not part.is_empty() else 8)
 	if short.length()>max_base:short=short.substr(0,max_base)
 	return short+("·"+part if not part.is_empty() else "")
 
 static func open(h) -> void:
 	var id=str(h.data.bookSettings.selected)
-	h.book_draft={"id":id,"batch":h.data.study.settings.batch,"goal":h.data.study.settings.goal,"difficulty":h.data.study.settings.get("difficulty","all"),"subject":book_subject(id),"page":book_page_of(h,id)}
+	var current=book_by_id(h,id)
+	var subject=book_subject(current if not current.is_empty() else id)
+	h.book_draft={"id":id,"batch":h.data.study.settings.batch,"goal":h.data.study.settings.goal,"difficulty":h.data.study.settings.get("difficulty","all"),"subject":subject,"page":book_page_of(h,id)}
 	h.book_setup_open=true;h.rebuild()
 
 static func close(h) -> void:
@@ -91,13 +153,16 @@ static func card_rect(index:int,total:int) -> Rect2:
 static func build(h) -> void:
 	h.button("返回今日计划",Rect2(1024,80,224,36),func():close(h)).add_theme_font_size_override("font_size",15)
 	h.button("自定义词书",Rect2(826,80,182,36),func():h.custom_book_ui.open(h),false,not h.state().is_empty() and h.state().get("outcome")==null).name="EditCustomBook"
+	if h.book_draft.get("id","")=="custom" and str(h.book_draft.get("subject",""))!="other":
+		h.book_draft["subject"]="other";h.book_draft["page"]=0
 	var subject=str(h.book_draft.get("subject","english"))
 	for i in SUBJECTS.size():
 		var key=SUBJECTS[i][0]
 		var b=h.button(SUBJECTS[i][1],Rect2(560+i*65,80,63,36),func():pick_subject(h,key),subject==key)
 		b.name="Subject_"+key;b.add_theme_font_size_override("font_size",15)
 	var pages=page_count(h,subject)
-	var page=int(h.book_draft.get("page",0))
+	var page=clampi(int(h.book_draft.get("page",0)),0,pages-1)
+	h.book_draft["page"]=page
 	var prev=h.button("‹",Rect2(560,118,32,30),func():turn_page(h,-1),false,page<=0)
 	prev.name="BookPagePrev";prev.add_theme_font_size_override("font_size",17)
 	var next=h.button("›",Rect2(784,118,32,30),func():turn_page(h,1),false,page>=pages-1)
@@ -130,14 +195,19 @@ static func draw(h) -> void:
 	h.text_at("选择词书",32,113,30,T.TEXT)
 	h.text_at("选定一本词书，把学习变成每天的行动。",222,111,14,T.MUTED)
 	var subject=str(h.book_draft.get("subject","english"))
-	var page=int(h.book_draft.get("page",0))
+	var pages=page_count(h,subject)
+	var page=clampi(int(h.book_draft.get("page",0)),0,pages-1)
 	var books=page_books(h,subject,page)
+	if books.is_empty():
+		h.panel(Rect2(CARD_ORIGIN,Vector2(1216,252)),T.SURFACE,T.EDGE)
+		h.text_at("暂无%s词书" % SUBJECT_LABELS.get(subject,"其他"),CARD_ORIGIN.x+32,CARD_ORIGIN.y+106,22,T.TEXT)
+		h.text_at("可点击右上角「自定义词书」导入本地 TXT / CSV / TSV / JSON 词表。",CARD_ORIGIN.x+32,CARD_ORIGIN.y+144,14,T.MUTED)
 	for i in books.size():
 		var book:Dictionary=books[i]
 		var selected=h.book_draft.id==book.id
 		var r=card_rect(i,PAGE_SIZE)
 		var x=r.position.x;var y=r.position.y
-		var book_subj=book_subject(str(book.id))
+		var book_subj=book_subject(book)
 		var english=book_subj=="english"
 		h.draw_rect(r,T.SURFACE)
 		h.draw_rect(Rect2(x,y,5,r.size.y),T.GREEN if selected else T.EDGE)
@@ -157,7 +227,6 @@ static func draw(h) -> void:
 		var sample:PackedStringArray=[]
 		for j in mini(3,book.preview.size()):sample.append(book.preview[j].word)
 		h.text_at(" · ".join(sample),x+13,y+224,12,T.MUTED,r.size.x-23,true)
-	var pages=page_count(h,subject)
 	h.text_at("第 %d / %d 页 · 共 %d 本" % [page+1,pages,subject_books(h,subject).size()],600,140,13,T.MUTED,176)
 	h.text_at("词汇难度",48,452,18,T.TEXT)
 	h.text_at("基础词按常用词频前 2000 名筛选",804,452,13,T.MUTED)

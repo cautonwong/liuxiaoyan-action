@@ -2,20 +2,35 @@ extends RefCounted
 
 const T=preload("res://scripts/design_tokens.gd")
 const CUSTOM=preload("res://scripts/custom_book_ui.gd")
+const BOOK_LIB=preload("res://scripts/book_library.gd")
 
 static func active(h) -> bool:
 	return h.data.get("stage") is Dictionary and h.data.stage.get("bossMode",false)
 
+static func boss_books(h) -> Array:
+	var result:Array=[]
+	for book in h.data.get("books",[]):
+		if int(book.get("count",0))>=100 or book.id=="custom":
+			result.append(book)
+	return result
+
 static func build(h) -> void:
 	var available=0
 	var difficulty=str(h.data.study.settings.get("difficulty","all"))
-	for i in h.data.get("books",[]).size():
-		var book=h.data.books[i]
-		var step=634.0/h.data.books.size()
+	for book in h.data.get("books",[]):
+		if h.data.bookSettings.selected==book.id:
+			available=CUSTOM.count(book,difficulty)
+	var eligible=boss_books(h)
+	var total=maxi(1,eligible.size())
+	var step=634.0/total
+	for i in eligible.size():
+		var book=eligible[i]
 		var selected=h.data.bookSettings.selected==book.id
-		if selected:available=CUSTOM.count(book,difficulty)
-		var label="自定义" if book.id=="custom" else str(book.name).replace("大学英语","").replace("英语","")
-		h.button(label,Rect2(592+i*step,208,step-8,44),func(): h.bridge.request("book_select",{"id":book.id}),selected).add_theme_font_size_override("font_size",16)
+		var subject=BOOK_LIB.book_subject(book)
+		var label="自定义" if book.id=="custom" else (str(book.name).replace("大学英语","").replace("英语","") if subject=="english" else BOOK_LIB.short_book_label(book))
+		var b=h.button(label,Rect2(592+i*step,208,step-8,44),func(): h.bridge.request("book_select",{"id":book.id}),selected)
+		b.tooltip_text=str(book.name)
+		b.add_theme_font_size_override("font_size",15 if total>=6 else 16)
 	h.button("中文默写",Rect2(592,296,304,44),func(): h.boss_recall=true;h.rebuild(),h.boss_recall)
 	h.button("看词练习",Rect2(912,296,306,44),func(): h.boss_recall=false;h.rebuild(),not h.boss_recall)
 	h.button("整备出战干员",Rect2(592,544,240,42),func(): h.go("spirits")).add_theme_font_size_override("font_size",16)
