@@ -81,7 +81,7 @@ static func draw(h) -> void:
 	h.panel(Rect2(32,134,804,54),T.SURFACE)
 	for book in h.data.books:
 		if book.id==h.data.bookSettings.selected:
-			h.text_at(book.name,48,168,21,T.GREEN)
+			h.text_at(preview_text(h,str(book.name),205,21),48,168,21,T.GREEN)
 			h.text_at("%d 词 · 已学 %d · 到期 %d" % [book.count,book.seen,book.get("due",0)],265,167,13,T.MUTED,324)
 	h.panel(Rect2(32,264,804,342),T.SURFACE)
 	h.panel(Rect2(864,134,384,472),T.SURFACE)
